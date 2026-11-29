@@ -43,17 +43,24 @@ def save_state(path, extensions):
         )
 
 
-def fetch_page(client, page, retries=3):
+def fetch_page(client, page, retries=6):
+    # the API sits behind Cloudflare and answers 503 in bursts; back off up to ~1 min
     for attempt in range(retries):
         try:
             r = client.get(API, params={"page": page, "limit": 500})
             if r.status_code == 200:
                 return r.json()
-            print(f"  HTTP {r.status_code}: store list p{page}", file=sys.stderr)
+            print(
+                f"  HTTP {r.status_code}: store list p{page}: "
+                f"{' '.join(r.text.split())[:200]}",
+                file=sys.stderr,
+            )
+            if r.status_code < 500 and r.status_code != 429:
+                return None  # retrying a 4xx won't help
         except Exception as e:
             print(f"  error ({e}): store list p{page}", file=sys.stderr)
         if attempt < retries - 1:
-            time.sleep(2 * (attempt + 1))
+            time.sleep(2 ** (attempt + 1))
     return None
 
 
