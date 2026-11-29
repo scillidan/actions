@@ -2,15 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>CTAN: New Packages</title>
   <id>urn:rss-preread:ctan-ann</id>
-  <updated>2026-11-28T14:48:22Z</updated>
+  <updated>2026-11-26T10:16:19Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/ctan-ann.xml" />
-  <entry>
-    <id>https://www.ctan.org/ctan-ann/id/81928164-3397-0527-541d-e0683c5a61f3@ctan.org</id>
-    <title>tongjithesis</title>
-    <link href="https://ctan.org/pkg/tongjithesis" />
-    <updated>2026-11-28T14:48:22Z</updated>
-    <summary type="html">LaTeX thesis template for Tongji University</summary>
-  </entry>
   <entry>
     <id>https://www.ctan.org/ctan-ann/id/d93f9f409f8c50c4@hogwart</id>
     <title>devicon</title>
@@ -136,13 +129,6 @@
     <link href="https://ctan.org/pkg/moeptikz" />
     <updated>2026-11-16T09:09:14Z</updated>
     <summary type="html">TikZ shapes for computer network diagrams</summary>
-  </entry>
-  <entry>
-    <id>https://www.ctan.org/ctan-ann/id/c5a8e273f38c7dcd@hogwart</id>
-    <title>katibmath</title>
-    <link href="https://ctan.org/pkg/katibmath" />
-    <updated>2026-11-16T09:08:56Z</updated>
-    <summary type="html">Arabic mathematical notation for XeLaTeX and LuaLaTeX</summary>
   </entry>
   <entry>
     <id>https://www.ctan.org/ctan-ann/id/ace9c38f-7073-8d58-27a0-4abfc7e5453e@ctan.org</id>

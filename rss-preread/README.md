@@ -16,7 +16,6 @@ from the feed file.
 | https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/terminal-trove.xml | https://terminaltrove.com/new.xml |
 | https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/fdroid-new-apps.xml | https://newapps.f-droid.othing.xyz/new_apps.en-US.xml |
 | https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/awesome-ratatui.xml | https://github.com/ratatui/awesome-ratatui/commits.atom |
-| https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/awesome-yazi.xml | https://github.com/AnirudhG07/awesome-yazi/commits.atom |
 | https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/awesome-neovim.xml | https://github.com/rockerBOO/awesome-neovim/commits.atom |
 | https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/ctan-ann.xml | https://www.ctan.org/ctan-ann/atom |
 | https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/typst-packages.xml | https://github.com/typst/packages/commits.atom |
@@ -32,13 +31,16 @@ instead.
 | terminal-trove | all | unchanged | tool repo from the page's JSON-LD (GitHub/Codeberg) | short summary |
 | fdroid-new-apps | all | unchanged | package page | short summary |
 | awesome-ratatui | `Add ...` commits | `Add xxx (#n)` → `xxx` | "Link to your project" URL | "Description" section |
-| awesome-yazi | `Add ...` commits | link text | URL of the added line | text after ` - ` |
 | awesome-neovim | `Add ...` commits | link text | URL of the added line | text after ` - ` |
 | ctan-ann | `New on CTAN:` | package name | `https://ctan.org/pkg/...` | `Summary description:` |
-| typst-packages | versions `1.0.0`, `0.1.0`, `0.0.1` | package name | Typst Universe search | none |
+| typst-packages | versions `1.0.0`, `0.1.0`, `0.0.1` | package name | `https://typst.app/universe/package/...` | none |
 
-CTAN entries whose title or summary contains `thesis`, `university`, `math`,
-`chemical`, `physics`, `letter` or `resume` are dropped.
+CTAN entries are dropped when the package title or its CTAN topics contain
+`thesis`, `university`, `math`, `chemical`, `physics`, `letter`, `resume`, `cv`
+or `unofficial`.
+
+Typst entries are dropped when the package name, description or categories
+match the same keywords plus `academic`.
 
 ## Local run
 

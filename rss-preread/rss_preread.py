@@ -40,29 +40,19 @@ UA = {
 }
 
 CTAN_EXCLUDE = (
-    r"\bchem(?:ical|istry)?\b",
-    r"\bletters?\b",
-    r"\bmath(?:s|ematical|ematics)?\b",
-    r"\bphysics\b",
-    r"\b(?:resume|résumé|curriculum\s+vitae|cv)\b",
-    r"\b(?:thesis|theses|dissertation)\b",
-    r"\buniversit(?:y|ies)\b",
-    r"\bunofficial\b",
+    # No leading word boundary: package names glue words ("tongjithesis").
+    r"chem(?:ical|istry)?\b",
+    r"letters?\b",
+    r"math(?:s|ematical|ematics)?\b",
+    r"physics\b",
+    r"(?:resume|résumé|curriculum\s+vitae|cv)\b",
+    r"(?:thesis|theses|dissertation)\b",
+    r"universit(?:y|ies)\b",
+    r"unofficial\b",
 )
-TYPST_EXCLUDE = (
-	  "academic",
-    "chemical",
-    "letter",
-    "maths",
-    "physics",
-    "resume",
-    "thesis",
-    "university",
-    "unofficial"
-)
+TYPST_EXCLUDE = CTAN_EXCLUDE + (r"\bacademic\b",)
 TYPST_FIRST_RELEASE = {"1.0.0", "0.1.0", "0.0.1"}
 
-YAZI_LINK = re.compile(r'^\s*<a href="(https?://[^"]+)">([^<]+)</a>\s*-\s*(.+)')
 NEOVIM_LINK = re.compile(r"^\s*-\s*\[([^\]]+)\]\((https?://[^)]+)\)\s*-\s*(.+)")
 
 
@@ -221,6 +211,10 @@ def source_known(known, link):
     return link in known or any(k.startswith(link + "#") for k in known)
 
 
+def matches_exclude(text, patterns):
+    return any(re.search(pattern, text, re.I) for pattern in patterns)
+
+
 # --- per-source handlers -------------------------------------------------
 
 
@@ -334,13 +328,6 @@ def handle_add_commits(feed, known, pattern, extract):
     return out
 
 
-def handle_awesome_yazi(feed, known):
-    # Patch line: <a href="url">name</a> - description
-    return handle_add_commits(
-        feed, known, YAZI_LINK, lambda m: (m.group(2), m.group(1), m.group(3))
-    )
-
-
 def handle_awesome_neovim(feed, known):
     # Patch line: - [name](url) - description
     return handle_add_commits(feed, known, NEOVIM_LINK, lambda m: m.groups())
@@ -372,11 +359,7 @@ def ctan_topics(page):
 
 
 def ctan_topics_excluded(page):
-    return any(
-        re.search(pattern, topic, re.I)
-        for topic in ctan_topics(page)
-        for pattern in CTAN_EXCLUDE
-    )
+    return matches_exclude(" ".join(ctan_topics(page)), CTAN_EXCLUDE)
 
 
 def handle_ctan(feed, known):
@@ -391,6 +374,8 @@ def handle_ctan(feed, known):
         description = re.search(r"Summary description:\s*(.+)", text)
         summary = description.group(1).strip() if description else ""
         title = re.sub(r"(?i)^new on ctan:\s*", "", e.title).strip()
+        if matches_exclude(title, CTAN_EXCLUDE):
+            continue
         todo.append((e, title, summary))
 
     announcements = get_many([e.link for e, _, _ in todo])
@@ -400,11 +385,7 @@ def handle_ctan(feed, known):
             r"https://ctan\.org/pkg/[A-Za-z0-9._\-]+",
             announcement or "",
         )
-        link = (
-            pkg.group(0)
-            if pkg
-            else f"https://ctan.org/pkg/{quote(title, safe='')}"
-        )
+        link = pkg.group(0) if pkg else f"https://ctan.org/pkg/{quote(title, safe='')}"
         packages.append((e, title, summary, link))
 
     pages = get_many([link for _, _, _, link in packages])
@@ -420,8 +401,20 @@ def handle_ctan(feed, known):
     return out
 
 
+def typst_meta(page):
+    """Description and category slugs from a Universe package page.
+
+    Disciplines are skipped on purpose: they tag subjects (mathematics,
+    physics), so a plotting library would be dropped along with theses.
+    """
+    desc = re.search(r'<meta name="description" content="([^"]*)"', page or "")
+    rows = re.findall(r"Categor(?:y|ies):</dt>\s*<dd[^>]*>(.*?)</dd>", page or "", re.S)
+    tags = re.findall(r"category=([a-z0-9\-]+)", " ".join(rows))
+    return " ".join([html.unescape(desc.group(1)) if desc else ""] + tags)
+
+
 def handle_typst_packages(feed, known):
-    out = []
+    todo = []
     for e in feed.entries:
         if source_known(known, e.link):
             continue
@@ -431,11 +424,23 @@ def handle_typst_packages(feed, known):
         if not match:
             continue
         pkg, version = match.group(1).strip(), match.group(2)
-        if any(word in pkg.lower() for word in TYPST_EXCLUDE):
-            continue
         if version not in TYPST_FIRST_RELEASE:
             continue
-        url = f"https://typst.app/universe/search/?q={quote(pkg, safe='')}"
+        if matches_exclude(pkg, TYPST_EXCLUDE):
+            continue
+        todo.append((e, pkg))
+
+    urls = [
+        f"https://typst.app/universe/package/{quote(pkg, safe='')}/" for _, pkg in todo
+    ]
+    pages = get_many(urls)
+    out = []
+    for (e, pkg), url, page in zip(todo, urls, pages):
+        if page is None:
+            # Fetch failure: leave the commit unprocessed so the next run retries it.
+            continue
+        if matches_exclude(f"{pkg} {typst_meta(page)}", TYPST_EXCLUDE):
+            continue
         out.append(build(e, e.link, pkg, url, ""))
     return out
 
@@ -458,12 +463,6 @@ FEEDS = [
         "https://github.com/ratatui/awesome-ratatui/commits.atom",
         "awesome-ratatui: New Additions",
         handle_awesome_ratatui,
-    ),
-    Feed(
-        "awesome-yazi",
-        "https://github.com/AnirudhG07/awesome-yazi/commits.atom",
-        "awesome-yazi: New Plugins",
-        handle_awesome_yazi,
     ),
     Feed(
         "awesome-neovim",
@@ -616,18 +615,6 @@ def selftest():
         "see https://github.com/ratatui/awesome-ratatui/x and https://github.com/v/c"
     ) == ("https://github.com/v/c")
 
-    yazi = '<a href="https://github.com/t/repo-status.yazi">repo-status.yazi</a> - Show status.'
-    m = YAZI_LINK.search(yazi)
-    assert m.groups() == (
-        "https://github.com/t/repo-status.yazi",
-        "repo-status.yazi",
-        "Show status.",
-    )
-    m = YAZI_LINK.search(
-        '  <a href="https://tangled.org/x/hxjump.yazi">hxjump.yazi</a> - Jump around'
-    )
-    assert m and m.group(1) == "https://tangled.org/x/hxjump.yazi"
-
     nvim = (
         "- [L/macscroll.nvim](https://github.com/L/macscroll.nvim) - macOS scrolling."
     )
@@ -646,6 +633,28 @@ def selftest():
         "ling-handout:0.1.0 (#6294)",
     )
     assert typst.groups() == ("ling-handout", "0.1.0")
+
+    page = (
+        '<meta name="description" content="Typeset &amp; publish documents.">'
+        "<dt>Categories:</dt><dd><ul>"
+        '<li><a href="https://typst.app/universe/search/?category=thesis">'
+        "Thesis</a></li></ul></dd>"
+        "<dt>Discipline:</dt><dd><ul>"
+        '<li><a href="https://typst.app/universe/search/?discipline=mathematics">'
+        "Mathematics</a></li></ul></dd>"
+        "<dt>Category:</dt><dd><ul>"
+        '<li><a href="https://typst.app/universe/search/?category=cv">'
+        "CV</a></li></ul></dd>"
+    )
+    # Disciplines stay out of the filter text.
+    assert typst_meta(page) == "Typeset & publish documents. thesis cv"
+    assert matches_exclude("tongjithesis", CTAN_EXCLUDE)
+    assert matches_exclude("katibmath", CTAN_EXCLUDE)
+    assert not matches_exclude("schemes", CTAN_EXCLUDE)
+    assert matches_exclude("thesis-template", TYPST_EXCLUDE)
+    assert matches_exclude("math-utils", TYPST_EXCLUDE)
+    assert not matches_exclude("yuhina", TYPST_EXCLUDE)
+    assert not matches_exclude("A chart library", TYPST_EXCLUDE)
 
     assert (
         merge(

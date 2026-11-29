@@ -7,205 +7,121 @@
   <entry>
     <id>https://github.com/typst/packages/commit/9a420ab26b3fcf2b04cbce5ed04441d398021780</id>
     <title>yuhina</title>
-    <link href="https://typst.app/universe/search/?q=yuhina" />
+    <link href="https://typst.app/universe/package/yuhina/" />
     <updated>2026-11-26T10:16:17Z</updated>
   </entry>
   <entry>
     <id>https://github.com/typst/packages/commit/9aa6087557a2cb9c38abacc2a5d46d43ae7ddb96</id>
     <title>ultraw</title>
-    <link href="https://typst.app/universe/search/?q=ultraw" />
+    <link href="https://typst.app/universe/package/ultraw/" />
     <updated>2026-11-26T10:10:47Z</updated>
   </entry>
   <entry>
     <id>https://github.com/typst/packages/commit/20f702b79993499b8a4fcdfebf3afbe94125fd70</id>
     <title>obelisk-estudos</title>
-    <link href="https://typst.app/universe/search/?q=obelisk-estudos" />
+    <link href="https://typst.app/universe/package/obelisk-estudos/" />
     <updated>2026-11-26T10:04:52Z</updated>
   </entry>
   <entry>
     <id>https://github.com/typst/packages/commit/3782a65eecc8099dbbc3432fb700dec00e9cf76d</id>
     <title>na-courbe</title>
-    <link href="https://typst.app/universe/search/?q=na-courbe" />
+    <link href="https://typst.app/universe/package/na-courbe/" />
     <updated>2026-11-25T10:09:20Z</updated>
-  </entry>
-  <entry>
-    <id>https://github.com/typst/packages/commit/a43279cbe8105db3d3182c7e2efce2dee8af066a</id>
-    <title>scholarline-cv</title>
-    <link href="https://typst.app/universe/search/?q=scholarline-cv" />
-    <updated>2026-11-24T10:02:26Z</updated>
   </entry>
   <entry>
     <id>https://github.com/typst/packages/commit/d1fd66cfa01d0655c8f7a3cea88545c4b8724b8a</id>
     <title>blue-ledger</title>
-    <link href="https://typst.app/universe/search/?q=blue-ledger" />
+    <link href="https://typst.app/universe/package/blue-ledger/" />
     <updated>2026-11-24T09:19:48Z</updated>
   </entry>
   <entry>
     <id>https://github.com/typst/packages/commit/2febc652e90c320b99a87aaa507e75992cabd5c5</id>
     <title>frosted-facts</title>
-    <link href="https://typst.app/universe/search/?q=frosted-facts" />
+    <link href="https://typst.app/universe/package/frosted-facts/" />
     <updated>2026-11-24T09:17:33Z</updated>
   </entry>
   <entry>
     <id>https://github.com/typst/packages/commit/bde4aaf4c80912c8876bd5b80360a7acc459fd92</id>
     <title>gairm-import</title>
-    <link href="https://typst.app/universe/search/?q=gairm-import" />
+    <link href="https://typst.app/universe/package/gairm-import/" />
     <updated>2026-11-20T11:07:11Z</updated>
   </entry>
   <entry>
     <id>https://github.com/typst/packages/commit/22702923b3f217575d7b3de2a5ff8da2ee77ea20</id>
     <title>sapling</title>
-    <link href="https://typst.app/universe/search/?q=sapling" />
+    <link href="https://typst.app/universe/package/sapling/" />
     <updated>2026-11-20T10:34:20Z</updated>
   </entry>
   <entry>
     <id>https://github.com/typst/packages/commit/b90a17ffeb3c632a0180d8a459b0065430551fef</id>
     <title>na-examen</title>
-    <link href="https://typst.app/universe/search/?q=na-examen" />
+    <link href="https://typst.app/universe/package/na-examen/" />
     <updated>2026-11-20T10:27:25Z</updated>
   </entry>
   <entry>
     <id>https://github.com/typst/packages/commit/8b4a66016382beea37ed537b3e09a857cda92e7b</id>
     <title>unimola</title>
-    <link href="https://typst.app/universe/search/?q=unimola" />
+    <link href="https://typst.app/universe/package/unimola/" />
     <updated>2026-11-19T16:11:46Z</updated>
-  </entry>
-  <entry>
-    <id>https://github.com/typst/packages/commit/24fd036ae9d0a4b29b44d251a30d6753a76e4c3a</id>
-    <title>aatts</title>
-    <link href="https://typst.app/universe/search/?q=aatts" />
-    <updated>2026-11-18T15:50:31Z</updated>
   </entry>
   <entry>
     <id>https://github.com/typst/packages/commit/eecd15cbf17de13c132eaeb1a6153bc7c90f089e</id>
     <title>dh-sheets</title>
-    <link href="https://typst.app/universe/search/?q=dh-sheets" />
+    <link href="https://typst.app/universe/package/dh-sheets/" />
     <updated>2026-11-18T15:48:16Z</updated>
-  </entry>
-  <entry>
-    <id>https://github.com/typst/packages/commit/73f2916e02844167ed9cecd7faaa813d2c295572</id>
-    <title>itemplate</title>
-    <link href="https://typst.app/universe/search/?q=itemplate" />
-    <updated>2026-11-18T13:02:05Z</updated>
   </entry>
   <entry>
     <id>https://github.com/typst/packages/commit/af8430d3f8ebab567736326362355b35fd6639f4</id>
     <title>karnaugh-express</title>
-    <link href="https://typst.app/universe/search/?q=karnaugh-express" />
+    <link href="https://typst.app/universe/package/karnaugh-express/" />
     <updated>2026-11-17T15:34:20Z</updated>
-  </entry>
-  <entry>
-    <id>https://github.com/typst/packages/commit/ed12087609a1155f99c342dde2199fb0a8c40c1e</id>
-    <title>academic-uiu-fydp</title>
-    <link href="https://typst.app/universe/search/?q=academic-uiu-fydp" />
-    <updated>2026-11-17T15:26:47Z</updated>
-  </entry>
-  <entry>
-    <id>https://github.com/typst/packages/commit/a0b00e4f6d708be7607bf8870772885ee7bb505c</id>
-    <title>ransom</title>
-    <link href="https://typst.app/universe/search/?q=ransom" />
-    <updated>2026-11-16T13:41:27Z</updated>
-  </entry>
-  <entry>
-    <id>https://github.com/typst/packages/commit/b9a67dd7ec42ebbf428eeab16446ead269819d26</id>
-    <title>pretty-cuni-thesis</title>
-    <link href="https://typst.app/universe/search/?q=pretty-cuni-thesis" />
-    <updated>2026-11-16T13:06:23Z</updated>
   </entry>
   <entry>
     <id>https://github.com/typst/packages/commit/9f8dbf8f41dc2048df1d87f83f0d7b218c0a5186</id>
     <title>thyme</title>
-    <link href="https://typst.app/universe/search/?q=thyme" />
+    <link href="https://typst.app/universe/package/thyme/" />
     <updated>2026-11-16T10:35:55Z</updated>
-  </entry>
-  <entry>
-    <id>https://github.com/typst/packages/commit/a645d83cb2bc3ccb25ecc4a55eb01b3bb1365928</id>
-    <title>unofficial-monash-touying</title>
-    <link href="https://typst.app/universe/search/?q=unofficial-monash-touying" />
-    <updated>2026-11-16T09:04:51Z</updated>
-  </entry>
-  <entry>
-    <id>https://github.com/typst/packages/commit/76fcf18ad1d1f5fed315dcca23c64d8a0c62f814</id>
-    <title>unofficial-monash-report</title>
-    <link href="https://typst.app/universe/search/?q=unofficial-monash-report" />
-    <updated>2026-11-13T09:19:38Z</updated>
   </entry>
   <entry>
     <id>https://github.com/typst/packages/commit/781b8674fb696b4972cf6d5c352a77907ff5d8e8</id>
     <title>pandect-apa7</title>
-    <link href="https://typst.app/universe/search/?q=pandect-apa7" />
+    <link href="https://typst.app/universe/package/pandect-apa7/" />
     <updated>2026-11-13T08:34:48Z</updated>
-  </entry>
-  <entry>
-    <id>https://github.com/typst/packages/commit/b5d64f0d303a896a9d00065d433851ac27c50c31</id>
-    <title>biznaga-uma-tfe</title>
-    <link href="https://typst.app/universe/search/?q=biznaga-uma-tfe" />
-    <updated>2026-11-13T08:33:27Z</updated>
-  </entry>
-  <entry>
-    <id>https://github.com/typst/packages/commit/2ad7210abb81ce5e8d43a52971af86d59cbe81dd</id>
-    <title>mtt-thesis</title>
-    <link href="https://typst.app/universe/search/?q=mtt-thesis" />
-    <updated>2026-11-12T14:30:48Z</updated>
   </entry>
   <entry>
     <id>https://github.com/typst/packages/commit/b49480f84ae55a1cfcd0f8192307938d352e381e</id>
     <title>based-schemes</title>
-    <link href="https://typst.app/universe/search/?q=based-schemes" />
+    <link href="https://typst.app/universe/package/based-schemes/" />
     <updated>2026-11-12T13:12:26Z</updated>
-  </entry>
-  <entry>
-    <id>https://github.com/typst/packages/commit/55d5191b3259d303701274c0f1ff2366d7ba0f13</id>
-    <title>sdu-smpl-slides</title>
-    <link href="https://typst.app/universe/search/?q=sdu-smpl-slides" />
-    <updated>2026-11-09T17:02:30Z</updated>
-  </entry>
-  <entry>
-    <id>https://github.com/typst/packages/commit/2f7a57461b0d02ad4b8572837f0469e91f23841b</id>
-    <title>milanovic-resume</title>
-    <link href="https://typst.app/universe/search/?q=milanovic-resume" />
-    <updated>2026-11-09T15:58:32Z</updated>
   </entry>
   <entry>
     <id>https://github.com/typst/packages/commit/c2e3ca3e0b274ba000f9ea92807e426d4415745f</id>
     <title>tl-modern-report</title>
-    <link href="https://typst.app/universe/search/?q=tl-modern-report" />
+    <link href="https://typst.app/universe/package/tl-modern-report/" />
     <updated>2026-11-09T15:37:53Z</updated>
-  </entry>
-  <entry>
-    <id>https://github.com/typst/packages/commit/954267d6a37f06c432c511b1e32f8f27b4b35697</id>
-    <title>pzai-expose-unofficial</title>
-    <link href="https://typst.app/universe/search/?q=pzai-expose-unofficial" />
-    <updated>2026-11-09T15:13:09Z</updated>
   </entry>
   <entry>
     <id>https://github.com/typst/packages/commit/cab83b27cd3f8aaf37371d2ae5c49a8f28f3ea15</id>
     <title>ling-handout</title>
-    <link href="https://typst.app/universe/search/?q=ling-handout" />
+    <link href="https://typst.app/universe/package/ling-handout/" />
     <updated>2026-11-06T11:41:00Z</updated>
   </entry>
   <entry>
     <id>https://github.com/typst/packages/commit/c2503842f7352011cba7004c49a8a22c3ba8ff70</id>
     <title>tysty</title>
-    <link href="https://typst.app/universe/search/?q=tysty" />
+    <link href="https://typst.app/universe/package/tysty/" />
     <updated>2026-11-06T11:32:26Z</updated>
   </entry>
   <entry>
     <id>https://github.com/typst/packages/commit/3015c6601c99eea9a6955c6ca42321fdb9c3ab90</id>
     <title>hortulus</title>
-    <link href="https://typst.app/universe/search/?q=hortulus" />
+    <link href="https://typst.app/universe/package/hortulus/" />
     <updated>2026-11-06T11:03:56Z</updated>
-  </entry>
-  <entry>
-    <id>https://github.com/typst/packages/commit/c208fed4f85ae588bab138083d549fada6598027</id>
-    <title>clear-mci</title>
-    <link href="https://typst.app/universe/search/?q=clear-mci" />
-    <updated>2026-11-06T10:02:37Z</updated>
   </entry>
   <entry>
     <id>https://github.com/typst/packages/commit/5da475198fccd7ab805a68759ef2bdcd1652a779</id>
     <title>idraaak-step-cards</title>
-    <link href="https://typst.app/universe/search/?q=idraaak-step-cards" />
+    <link href="https://typst.app/universe/package/idraaak-step-cards/" />
     <updated>2026-11-04T10:29:45Z</updated>
   </entry>
 </feed>
