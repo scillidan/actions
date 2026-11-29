@@ -2,8 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>awesome-neovim: New Plugins</title>
   <id>urn:rss-preread:awesome-neovim</id>
-  <updated>2026-11-26T18:40:16Z</updated>
+  <updated>2026-11-29T02:07:52Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/awesome-neovim.xml" />
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/5ab570892b9fd7b04fd686498df91906e8b032e4#https://github.com/j4flmao/themeforge_nvim</id>
+    <title>j4flmao/themeforge_nvim</title>
+    <link href="https://github.com/j4flmao/themeforge_nvim" />
+    <updated>2026-11-29T02:07:52Z</updated>
+    <summary type="html">Visual theme workbench to preview, blend, and tune editor colors without editing config files.</summary>
+  </entry>
   <entry>
     <id>https://github.com/rockerBOO/awesome-neovim/commit/5b28590a6892d2b13448ef59a6b6cd45e35b8c7a#https://github.com/drumandbytes/dbt-lens.nvim</id>
     <title>drumandbytes/dbt-lens.nvim</title>
