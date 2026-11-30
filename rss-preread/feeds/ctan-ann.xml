@@ -2,8 +2,29 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>CTAN: New Packages</title>
   <id>urn:rss-preread:ctan-ann</id>
-  <updated>2026-11-26T10:16:19Z</updated>
+  <updated>2026-11-29T08:25:40Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/ctan-ann.xml" />
+  <entry>
+    <id>https://www.ctan.org/ctan-ann/id/awvhhFvaoyMaiBuB@prptp</id>
+    <title>CodeHighlight</title>
+    <link href="https://ctan.org/pkg/codehighlight" />
+    <updated>2026-11-29T08:25:40Z</updated>
+    <summary type="html">Syntax highlighting of verbatim content</summary>
+  </entry>
+  <entry>
+    <id>https://www.ctan.org/ctan-ann/id/awvhXGmCp9iH8koS@prptp</id>
+    <title>CodeVerbatim</title>
+    <link href="https://ctan.org/pkg/codeverbatim" />
+    <updated>2026-11-29T08:25:00Z</updated>
+    <summary type="html">A flexible verbatim environment</summary>
+  </entry>
+  <entry>
+    <id>https://www.ctan.org/ctan-ann/id/0169f4d53ed84554@hogwart</id>
+    <title>texlive-pkgassist</title>
+    <link href="https://ctan.org/pkg/texlive-pkgassist" />
+    <updated>2026-11-29T07:41:30Z</updated>
+    <summary type="html">Install missing TeX Live packages while compiling LaTeX documents</summary>
+  </entry>
   <entry>
     <id>https://www.ctan.org/ctan-ann/id/d93f9f409f8c50c4@hogwart</id>
     <title>devicon</title>

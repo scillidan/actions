@@ -2,8 +2,29 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>awesome-neovim: New Plugins</title>
   <id>urn:rss-preread:awesome-neovim</id>
-  <updated>2026-11-29T02:07:52Z</updated>
+  <updated>2026-11-29T12:36:39Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/awesome-neovim.xml" />
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/6805c8c15fff6311c7c7287a8c41e962713f4cf1#https://github.com/Christian-SC26/rex-theme.nvim</id>
+    <title>Christian-SC26/rex-theme.nvim</title>
+    <link href="https://github.com/Christian-SC26/rex-theme.nvim" />
+    <updated>2026-11-29T12:36:39Z</updated>
+    <summary type="html">Two-way colorscheme sync with the Rex terminal on macOS, with separate dark and light themes and every Rex theme available as a colorscheme.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/eb579a6fed07f3178e4b1fb4188b6e8904ae76cd#https://github.com/monroedean/vimcoach</id>
+    <title>monroedean/vimcoach</title>
+    <link href="https://github.com/monroedean/vimcoach" />
+    <updated>2026-11-29T12:36:08Z</updated>
+    <summary type="html">Buffer-aware Vim motion and editing coach.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/4c6fd453c8616e4ab84bae6e7efd0e8386c8cad3#https://github.com/VerySpecificAccount/gliter.nvim/blob/main/doc/gliter.undotree.md</id>
+    <title>VerySpecificAccount/gliter.nvim#gliter.undotree</title>
+    <link href="https://github.com/VerySpecificAccount/gliter.nvim/blob/main/doc/gliter.undotree.md" />
+    <updated>2026-11-29T04:15:15Z</updated>
+    <summary type="html">Module of `gliter.nvim` for the built-in `:Undotree` viewer: a `&lt;Leader&gt;u` toggle, colors for every part of the tree, and a full-width bottom window showing the diff of each undo step.</summary>
+  </entry>
   <entry>
     <id>https://github.com/rockerBOO/awesome-neovim/commit/5ab570892b9fd7b04fd686498df91906e8b032e4#https://github.com/j4flmao/themeforge_nvim</id>
     <title>j4flmao/themeforge_nvim</title>
