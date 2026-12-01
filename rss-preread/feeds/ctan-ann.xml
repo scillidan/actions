@@ -2,8 +2,36 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>CTAN: New Packages</title>
   <id>urn:rss-preread:ctan-ann</id>
-  <updated>2026-11-29T08:25:40Z</updated>
+  <updated>2026-12-01T06:51:27Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/ctan-ann.xml" />
+  <entry>
+    <id>https://www.ctan.org/ctan-ann/id/94b69c3d-9de6-6b09-d89c-fa464106c8d9@ctan.org</id>
+    <title>kolam-tikz</title>
+    <link href="https://ctan.org/pkg/kolam-tikz" />
+    <updated>2026-12-01T06:51:27Z</updated>
+    <summary type="html">Coordinate-first TikZ grammar for pulli kolam</summary>
+  </entry>
+  <entry>
+    <id>https://www.ctan.org/ctan-ann/id/63ae62f2-96c2-0fab-99af-98127008f2cf@ctan.org</id>
+    <title>cadcube</title>
+    <link href="https://ctan.org/pkg/cadcube" />
+    <updated>2026-12-01T06:51:14Z</updated>
+    <summary type="html">Modular CAD Orientation Cube for LaTeX</summary>
+  </entry>
+  <entry>
+    <id>https://www.ctan.org/ctan-ann/id/ab5d9a81-c586-6cbc-b4f4-05f5ffe67db6@ctan.org</id>
+    <title>bookaspro</title>
+    <link href="https://ctan.org/pkg/bookaspro" />
+    <updated>2026-12-01T06:50:54Z</updated>
+    <summary type="html">Trim-and-bleed page geometry, proofing marks, and image</summary>
+  </entry>
+  <entry>
+    <id>https://www.ctan.org/ctan-ann/id/6fab8e48-3cc5-f35b-9cdc-51e97e8c96a9@ctan.org</id>
+    <title>beamer-lzu</title>
+    <link href="https://ctan.org/pkg/beamer-lzu" />
+    <updated>2026-11-30T06:13:37Z</updated>
+    <summary type="html">A Beamer theme for Lanzhou University presentations</summary>
+  </entry>
   <entry>
     <id>https://www.ctan.org/ctan-ann/id/awvhhFvaoyMaiBuB@prptp</id>
     <title>CodeHighlight</title>
