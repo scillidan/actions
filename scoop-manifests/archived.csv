@@ -20,7 +20,6 @@ extras,win-vind,2026-03-15,A Vim-oriented toy box that allows the user to operat
 extras,ds4windows,2026-03-05,Allows to get the best experience while using a DualShock 4 on PC.
 extras,structurizr-cli,2026-02-04,"A command line interface to push/pull workspaces to/from the Structurizr cloud service/on-premises installation, and export views to PlantUML, Mermaid, and WebSequenceDiagrams formats."
 extras,waterfox-classic,2025-12-19,"The 100% fresh, free-range, ethical browser (classic branch)"
-extras,modernflyouts,2025-11-15,"A replacement for the built-in audio flyout UI, with a Modern Fluent Design."
 extras,xjoy,2025-10-29,Gamepad driver for Nintendo Switch Joy-Cons that merges them into one controller.
 extras,picocrypt,2025-09-07,"A small encryption tool with a focus on security, simplicity, and reliability."
 extras,mu-editor,2025-08-31,"A small, simple editor for beginner Python programmers."

@@ -1,4 +1,6 @@
 name,added_date,description
+rust-gnullvm,2026-11-30,A language empowering everyone to build reliable and efficient software. (LLVM toolchain)
+wget-arm64,2026-11-30,"A command-line utility for retrieving files using HTTP, HTTPS, FTP, and FTPS protocols."
 agent-desktop,2026-11-27,Computer use CLI for AI agents.
 forgejo-cli,2026-11-27,CLI application for interacting with Forgejo
 forgit,2026-11-27,A utility tool powered by fzf for using git interactively.
@@ -837,7 +839,6 @@ gleam,2021-12-07,"A friendly language for building type-safe, scalable systems"
 nancy,2021-12-07,"A tool to check for vulnerabilities in Golang dependencies, powered by Sonatype OSS Index"
 mingw-nuwen,2021-12-02,"Nuwen's MinGW Distro with GCC, GDB, make, binutils, coreutils, 7zip and extra headers"
 netcoredbg,2021-12-02,NetCoreDbg is a managed code debugger with MI interface for CoreCLR.
-qr,2021-11-30,A command line for generating QR-code from console.
 sourcegraph-cli,2021-11-30,Command line interface to Sourcegraph
 diffsitter,2021-11-29,A tree-sitter based AST difftool to get meaningful semantic diffs
 get-iplayer,2021-11-26,Utility for downloading TV and radio programmes from BBC iPlayer and BBC Sounds

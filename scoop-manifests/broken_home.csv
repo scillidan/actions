@@ -63,7 +63,6 @@ extras,vcredist2013,https://support.microsoft.com/en-us/help/2977003/the-latest-
 extras,vitrite,http://www.vanmiddlesworth.org/vitrite/,Configures the level of transparency for almost any visible window.
 extras,webpicmd,https://docs.microsoft.com/en-us/iis/install/web-platform-installer,A little tool for deploying your favorite open-source web applications and all the necessary platform components required to get you up and running quickly and seamlessly.
 extras,wexond,https://wexond.net,"A privacy-focused, extensible and beautiful web browser"
-extras,xcas,https://www-fourier.ujf-grenoble.fr/~parisse/giac.html,Giac/Xcas is a free computer algebra system.
 extras,yubikey-piv-manager,https://developers.yubico.com/yubikey-piv-manager/,Graphical application for configuring a PIV-enabled YubiKey.
 extras,zeronet,https://zeronet.io/,Decentralized websites using Bitcoin crypto and BitTorrent network
 main,aptos-cli,https://aptosnetwork.com,Aptos is a layer 1 blockchain built to support the widespread use of blockchain through better technology and user experience. (CLI)

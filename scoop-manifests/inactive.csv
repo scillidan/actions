@@ -1,4 +1,5 @@
 bucket,name,latest_update,description
+extras,pcem,2021-11-28,An IBM PC compatibles emulator for Windows and Linux that specializes in running old os and software
 extras,horcrux,2021-11-24,A tool that splits files into encrypted fragments.
 extras,touchcursor,2021-11-24,Lets you use the home keys as cursor keys.
 extras,keepass-plugin-yafd,2021-11-14,Yet Another Favicon Downloader (YAFD for short) is a plugin for KeePass 2.x that allows you to quickly download favicons for your password entries.
@@ -76,7 +77,6 @@ extras,pixie,2020-11-14,It is a color picker with few extra goodies
 extras,portable-virtualbox,2020-11-14,A portable VirtualBox downloader and launcher written by Runar Buvik
 extras,posh-docker,2020-11-14,Powershell tab completion for Docker
 extras,pov-ray,2020-11-14,A high-quality tool for creating stunning three-dimensional graphics.
-extras,processing,2020-11-14,A flexible software sketchbook and a language for learning how to code within the context of the visual arts
 extras,pscolor,2020-11-14,Provides color highlighting for some basic PowerShell output.
 extras,ragel,2020-11-14,A finite-state machine compiler and a parser generator
 extras,ricochet,2020-11-14,Anonymous peer-to-peer instant messaging.
@@ -90,7 +90,6 @@ extras,joe,2020-11-13,A full featured terminal-based screen editor
 extras,metrogit,2020-11-13,Git visualization tool that's more than just git.
 extras,mplayer,2020-11-13,A multi-platform open source media player
 extras,mqtt-explorer,2020-11-13,A all-round MQTT client that provides a structured topic overview.
-extras,mremoteng,2020-11-13,"Tabbed, multi-protocol, remote connections manager"
 extras,msxml4,2020-11-13,Microsoft XML Core Services (MSXML) runtime library
 extras,keypirinha,2020-11-08,A fast launcher for keyboard ninjas on Windows.
 extras,snaptimer,2020-11-04,Windows Countdown Timer
@@ -224,6 +223,7 @@ extras,pocketsphinx,2019-07-28,"Lightweight speech recognition engine, specifica
 extras,sphinxtrain,2019-07-28,Open source acoustic model trainer.
 extras,sandman,2019-07-23,An application built with late night developers in mind.
 extras,markn,2019-02-07,Lightweight markdown viewer.
+main,qr,2021-11-30,A command line for generating QR-code from console.
 main,lftp,2021-11-24,"File transfer program supporting a number of network protocols(ftp, http, sftp, fish, torrent), mirroring, scripting, queueing and other features"
 main,aws-ecs,2021-10-21,"AWS ECS CLI enables users to run their applications on ECS/Fargate using the Docker Compose file format, quickly provision resources, push/pull images in ECR, and monitor running applications on ECS/Fargate."
 main,legit,2021-10-04,Complementary command-line interface for Git.

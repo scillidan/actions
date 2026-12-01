@@ -416,6 +416,7 @@ crip,2024-11-06,A CLI tool to extract server certificates
 betterbird,2024-11-01,"A fine-tuned version of Mozilla Thunderbird with new features, bug fixes and telemetry turned off"
 legcord,2024-10-31,A custom client designed to enhance your Discord experience while keeping everything lightweight.
 unigetui,2024-10-31,"GUI for the most common CLI package managers, such as WinGet, Scoop, Chocolatey, Pip, Npm, .NET Tool, PowerShell Gallery and more."
+xcas,2024-10-31,Giac/Xcas is a free computer algebra system.
 ocauxiliarytools,2024-10-29,A GUI-based Configurator for editing config.plist files for Acidanthera's OpenCore Boot Manager
 thunderbird-esr,2024-10-21,A free email application that’s easy to set up and customize (Extended Support Release)
 bambu-studio,2024-10-18,"Bambu Studio is an open-source, cutting-edge, feature-rich slicing software for BambuLab and other 3D printers"
@@ -1130,6 +1131,7 @@ webex,2022-01-12,Video and audio conferencing
 dosbox-staging,2022-01-11,A DOS/x86 emulator based on DOSBox which focuses on ease of use.
 win11dragdroptaskbarfix,2022-01-11,Fixes the missing 'Drag & Drop to the Taskbar' support in Windows 11.
 firemin,2022-01-10,Utility to reduce the memory usage of Firefox or other browsers
+modernflyouts,2022-01-10,"A replacement for the built-in audio flyout UI, with a Modern Fluent Design."
 openvpn-connect,2022-01-10,A flexible virtual private network (VPN) solution to secure data communications.
 registry-finder,2022-01-10,Registry Finder is an improved replacement for the built-in Windows registry editor
 wavebox-classic,2022-01-10,"Bring all your web communication tools together for faster, smarter working."
@@ -1961,6 +1963,7 @@ mpc-qt,2019-01-14,A clone of Media Player Classic reimplemented in Qt.
 mpv,2019-01-14,"A free, open source, and cross-platform media player"
 mpv-git,2019-01-14,"A free, open source, and cross-platform media player"
 mqtt-spy,2019-01-14,An open source desktop & command line utility intended to help you with monitoring activity on MQTT topics.
+mremoteng,2019-01-14,"Tabbed, multi-protocol, remote connections manager"
 msiafterburner,2019-01-14,"Overclocking utility for graphics cards. Main features include GPU/Shader/Memory clock adjustment, advanced fan speed and GPU voltage control."
 multicommander,2019-01-14,A multi-tabbed file manager and is an alternative to the standard Windows Explorer
 mupdf,2019-01-14,"A lightweight PDF, XPS, and E-book viewer"
@@ -1995,7 +1998,6 @@ opera,2019-01-14,"A fast, secure, easy-to-use browser."
 outlook-google-calendar-sync,2019-01-14,Sync your Outlook and Google calendars.
 paint.net,2019-01-14,Image and photo editor
 palemoon,2019-01-14,Mozilla-derived web browser focusing on efficiency and customization
-pcem,2019-01-14,An IBM PC compatibles emulator for Windows and Linux that specializes in running old os and software
 pci-z,2019-01-14,PCI-Z is designed for detecting unknown hardware on your Windows based PC
 pdfsam,2019-01-14,"A JavaFX desktop application to split, merge, rotate and perform other manipulations on PDF documents"
 persepolis,2019-01-14,Download manager & GUI for aria2.
@@ -2006,6 +2008,7 @@ plantuml,2019-01-14,"A tool to draw UML diagrams, using a simple and human reada
 posh-git,2019-01-14,A PowerShell module which provides Git/PowerShell integration.
 postman,2019-01-14,Complete API development environment.
 prime95,2019-01-14,Free Mersenne Prime Search Software
+processing,2019-01-14,A flexible software sketchbook and a language for learning how to code within the context of the visual arts
 protobuf,2019-01-14,Protocol compiler used to compile .proto files.
 psiphon3,2019-01-14,"A centrally managed, geographically diverse network of thousands of proxy servers, using a performance-oriented, single hop architecture, for Internet censorship circumvention"
 putty,2019-01-14,"A free implementation of SSH and Telnet, along with an xterm terminal emulator."
