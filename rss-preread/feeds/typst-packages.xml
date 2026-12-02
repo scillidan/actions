@@ -2,8 +2,44 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Typst Universe: New Packages</title>
   <id>urn:rss-preread:typst-packages</id>
-  <updated>2026-12-01T10:39:48Z</updated>
+  <updated>2026-12-02T09:14:45Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/typst-packages.xml" />
+  <entry>
+    <id>https://github.com/typst/packages/commit/0ae3892faa396f6384a136b079af2019b3b710b9</id>
+    <title>gintaras-saskaita</title>
+    <link href="https://typst.app/universe/package/gintaras-saskaita/" />
+    <updated>2026-12-02T09:14:45Z</updated>
+  </entry>
+  <entry>
+    <id>https://github.com/typst/packages/commit/bb064830ed78b572d77d990fbdceb5681a4f58c6</id>
+    <title>docbeacon</title>
+    <link href="https://typst.app/universe/package/docbeacon/" />
+    <updated>2026-12-02T09:02:52Z</updated>
+  </entry>
+  <entry>
+    <id>https://github.com/typst/packages/commit/bcb74931ff055a681a1285798bf3f3ec248de995</id>
+    <title>rangelog</title>
+    <link href="https://typst.app/universe/package/rangelog/" />
+    <updated>2026-12-01T17:09:27Z</updated>
+  </entry>
+  <entry>
+    <id>https://github.com/typst/packages/commit/d3dcb730628b971698d054bf6b84c60d14546c27</id>
+    <title>geonotes</title>
+    <link href="https://typst.app/universe/package/geonotes/" />
+    <updated>2026-12-01T16:56:17Z</updated>
+  </entry>
+  <entry>
+    <id>https://github.com/typst/packages/commit/c94da66a9da158116b8a3cdb1ec1df52a442dd37</id>
+    <title>sortes</title>
+    <link href="https://typst.app/universe/package/sortes/" />
+    <updated>2026-12-01T16:30:50Z</updated>
+  </entry>
+  <entry>
+    <id>https://github.com/typst/packages/commit/7a3e45b48c142b0150889aed85cd5e55b3f4d706</id>
+    <title>nlpict</title>
+    <link href="https://typst.app/universe/package/nlpict/" />
+    <updated>2026-12-01T16:28:56Z</updated>
+  </entry>
   <entry>
     <id>https://github.com/typst/packages/commit/978fd60d73326feed2d0886b3d49f07ee11d74e7</id>
     <title>party</title>

@@ -2,8 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>awesome-neovim: New Plugins</title>
   <id>urn:rss-preread:awesome-neovim</id>
-  <updated>2026-11-29T12:36:39Z</updated>
+  <updated>2026-12-01T18:43:32Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/awesome-neovim.xml" />
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/346980e6137d5fda06029e8886abe73c684b48de#https://github.com/gautambatra/perforated.nvim</id>
+    <title>gautambatra/perforated.nvim</title>
+    <link href="https://github.com/gautambatra/perforated.nvim" />
+    <updated>2026-12-01T18:43:32Z</updated>
+    <summary type="html">Perforce integration that provides most `p4` actions and `P4V`-like features such as diffing and time-lapse views.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/3e37ca7742d04d025acec564a66a7371dc6361e7#https://github.com/987poiuytrewq/direct.nvim</id>
+    <title>987poiuytrewq/direct.nvim</title>
+    <link href="https://github.com/987poiuytrewq/direct.nvim" />
+    <updated>2026-12-01T18:37:36Z</updated>
+    <summary type="html">Edit directory listings as text, with inline trees, on-disk undo/redo and built-in Git integration.</summary>
+  </entry>
   <entry>
     <id>https://github.com/rockerBOO/awesome-neovim/commit/6805c8c15fff6311c7c7287a8c41e962713f4cf1#https://github.com/Christian-SC26/rex-theme.nvim</id>
     <title>Christian-SC26/rex-theme.nvim</title>

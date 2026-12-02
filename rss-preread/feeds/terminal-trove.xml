@@ -2,8 +2,50 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Terminal Trove: New Tools</title>
   <id>urn:rss-preread:terminal-trove</id>
-  <updated>2026-11-25T00:00:00Z</updated>
+  <updated>2026-12-02T12:00:00Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/terminal-trove.xml" />
+  <entry>
+    <id>https://terminaltrove.com/feed/tinmop/</id>
+    <title>tinmop</title>
+    <link href="https://codeberg.org/cage/tinmop" />
+    <updated>2026-12-02T12:00:00Z</updated>
+    <summary type="html">A terminal client for the small web.</summary>
+  </entry>
+  <entry>
+    <id>https://terminaltrove.com/feed/tinhorn/</id>
+    <title>tinhorn</title>
+    <link href="https://github.com/puradox/tinhorn" />
+    <updated>2026-12-02T12:00:00Z</updated>
+    <summary type="html">A terminal dice roller. shake the dice, watch em' fly.</summary>
+  </entry>
+  <entry>
+    <id>https://terminaltrove.com/feed/lean-tui/</id>
+    <title>lean-tui</title>
+    <link href="https://codeberg.org/wvhulle/lean-tui" />
+    <updated>2026-12-02T12:00:00Z</updated>
+    <summary type="html">A terminal viewer for reading and viewing Lean 4 proofs as graphs.</summary>
+  </entry>
+  <entry>
+    <id>https://terminaltrove.com/feed/texo/</id>
+    <title>texo</title>
+    <link href="https://github.com/hexaquarks/texo" />
+    <updated>2026-12-02T12:00:00Z</updated>
+    <summary type="html">All-in-one terminal LaTeX editor and manager for resume documents.</summary>
+  </entry>
+  <entry>
+    <id>https://terminaltrove.com/feed/stax/</id>
+    <title>stax</title>
+    <link href="https://github.com/cesarferreira/stax" />
+    <updated>2026-12-02T12:00:00Z</updated>
+    <summary type="html">A fast stacked-branch workflow for Git.</summary>
+  </entry>
+  <entry>
+    <id>https://terminaltrove.com/feed/chronytop/</id>
+    <title>chronytop</title>
+    <link href="https://github.com/geerlingguy/chronytop" />
+    <updated>2026-12-02T12:00:00Z</updated>
+    <summary type="html">Monitor chrony NTP time servers in the terminal.</summary>
+  </entry>
   <entry>
     <id>https://terminaltrove.com/feed/sipnab/</id>
     <title>sipnab</title>
