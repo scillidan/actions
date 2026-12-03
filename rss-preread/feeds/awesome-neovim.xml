@@ -2,8 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>awesome-neovim: New Plugins</title>
   <id>urn:rss-preread:awesome-neovim</id>
-  <updated>2026-12-01T18:43:32Z</updated>
+  <updated>2026-12-03T19:32:46Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/awesome-neovim.xml" />
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/3e7ce8f85bdc85d19879d6b7ab62f570d4e3e2d3#https://github.com/tariksucu/converter-studio.nvim</id>
+    <title>tariksucu/converter-studio.nvim</title>
+    <link href="https://github.com/tariksucu/converter-studio.nvim" />
+    <updated>2026-12-03T19:32:46Z</updated>
+    <summary type="html">Convert the current file to another format with your locally installed tools or through the Converter Studio desktop app or cloud.</summary>
+  </entry>
   <entry>
     <id>https://github.com/rockerBOO/awesome-neovim/commit/346980e6137d5fda06029e8886abe73c684b48de#https://github.com/gautambatra/perforated.nvim</id>
     <title>gautambatra/perforated.nvim</title>

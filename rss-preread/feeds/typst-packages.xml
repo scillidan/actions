@@ -2,8 +2,38 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Typst Universe: New Packages</title>
   <id>urn:rss-preread:typst-packages</id>
-  <updated>2026-12-02T09:14:45Z</updated>
+  <updated>2026-12-03T16:42:11Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/typst-packages.xml" />
+  <entry>
+    <id>https://github.com/typst/packages/commit/0767623db0e5899df5b79e081b36d0335811020e</id>
+    <title>procrustes</title>
+    <link href="https://typst.app/universe/package/procrustes/" />
+    <updated>2026-12-03T16:42:11Z</updated>
+  </entry>
+  <entry>
+    <id>https://github.com/typst/packages/commit/16442f26f61619aa2be1f3dca9b6b750334219f0</id>
+    <title>punipo-text-lab</title>
+    <link href="https://typst.app/universe/package/punipo-text-lab/" />
+    <updated>2026-12-03T16:35:07Z</updated>
+  </entry>
+  <entry>
+    <id>https://github.com/typst/packages/commit/4646d58bd5a060497ecdca8e771687a47dc1b3e8</id>
+    <title>epiphany</title>
+    <link href="https://typst.app/universe/package/epiphany/" />
+    <updated>2026-12-03T16:14:02Z</updated>
+  </entry>
+  <entry>
+    <id>https://github.com/typst/packages/commit/237291b32163622efa0e5a2d348c3eb3b124150e</id>
+    <title>figment</title>
+    <link href="https://typst.app/universe/package/figment/" />
+    <updated>2026-12-03T16:06:11Z</updated>
+  </entry>
+  <entry>
+    <id>https://github.com/typst/packages/commit/bb86202916903b7597a04cdf9615d121b100d6a6</id>
+    <title>millefeuille</title>
+    <link href="https://typst.app/universe/package/millefeuille/" />
+    <updated>2026-12-03T07:57:45Z</updated>
+  </entry>
   <entry>
     <id>https://github.com/typst/packages/commit/0ae3892faa396f6384a136b079af2019b3b710b9</id>
     <title>gintaras-saskaita</title>
