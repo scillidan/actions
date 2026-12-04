@@ -223,6 +223,7 @@ extras,pocketsphinx,2019-07-28,"Lightweight speech recognition engine, specifica
 extras,sphinxtrain,2019-07-28,Open source acoustic model trainer.
 extras,sandman,2019-07-23,An application built with late night developers in mind.
 extras,markn,2019-02-07,Lightweight markdown viewer.
+main,sndcpy,2021-12-01,"Android audio forwarding (scrcpy, but for audio)"
 main,qr,2021-11-30,A command line for generating QR-code from console.
 main,lftp,2021-11-24,"File transfer program supporting a number of network protocols(ftp, http, sftp, fish, torrent), mirroring, scripting, queueing and other features"
 main,aws-ecs,2021-10-21,"AWS ECS CLI enables users to run their applications on ECS/Fargate using the Docker Compose file format, quickly provision resources, push/pull images in ECR, and monitor running applications on ECS/Fargate."

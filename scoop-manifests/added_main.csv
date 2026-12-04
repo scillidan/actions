@@ -1,4 +1,5 @@
 name,added_date,description
+verible,2026-12-04,"SystemVerilog developer tools, including a parser, linter, formatter, and language server."
 rust-gnullvm,2026-11-30,A language empowering everyone to build reliable and efficient software. (LLVM toolchain)
 wget-arm64,2026-11-30,"A command-line utility for retrieving files using HTTP, HTTPS, FTP, and FTPS protocols."
 agent-desktop,2026-11-27,Computer use CLI for AI agents.
@@ -958,7 +959,6 @@ ethr,2020-12-27,"Comprehensive Network Measurement Tool for TCP, UDP & ICMP"
 glab,2020-12-27,GitLab CLI
 jid,2020-12-27,JSON Incremental Digger. Drill down JSON interactively by using filtering queries like jq
 nali,2020-12-27,An offline tool for querying IP geographic information and CDN provider
-sndcpy,2020-12-27,"Android audio forwarding (scrcpy, but for audio)"
 pyenv,2020-12-18,Simple python version management tool for switching between multiple versions of Python.
 diun,2020-12-14,A CLI application to receive notifications when a Docker image is updated on a Docker registry
 kalk,2020-12-14,Command line calculator app.
