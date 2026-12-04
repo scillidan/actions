@@ -2,8 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>awesome-neovim: New Plugins</title>
   <id>urn:rss-preread:awesome-neovim</id>
-  <updated>2026-12-03T19:32:46Z</updated>
+  <updated>2026-12-04T10:59:05Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/awesome-neovim.xml" />
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/54c7d9d9c9b230eba6ec6cf839d3311d98b4376a#https://github.com/sontungexpt/mason-scout</id>
+    <title>sontungexpt/mason-scout</title>
+    <link href="https://github.com/sontungexpt/mason-scout" />
+    <updated>2026-12-04T10:59:05Z</updated>
+    <summary type="html">Discover and get recommendations for Mason packages based on your development workflow.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/70ef89e17de0c73aabf5c83308bc6f7e8aa65bd2#https://github.com/ga2631/csvsql.nvim</id>
+    <title>ga2631/csvsql.nvim</title>
+    <link href="https://github.com/ga2631/csvsql.nvim" />
+    <updated>2026-12-04T00:26:23Z</updated>
+    <summary type="html">Read-only, live-updating CSV/TSV table viewer with full SQL querying powered by DuckDB.</summary>
+  </entry>
   <entry>
     <id>https://github.com/rockerBOO/awesome-neovim/commit/3e7ce8f85bdc85d19879d6b7ab62f570d4e3e2d3#https://github.com/tariksucu/converter-studio.nvim</id>
     <title>tariksucu/converter-studio.nvim</title>

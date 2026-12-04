@@ -2,8 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>CTAN: New Packages</title>
   <id>urn:rss-preread:ctan-ann</id>
-  <updated>2026-12-01T19:01:36Z</updated>
+  <updated>2026-12-04T09:41:08Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/ctan-ann.xml" />
+  <entry>
+    <id>https://www.ctan.org/ctan-ann/id/axKKtMWkiccHB3BW@prptp</id>
+    <title>LuaTufte</title>
+    <link href="https://ctan.org/pkg/luatufte" />
+    <updated>2026-12-04T09:41:08Z</updated>
+    <summary type="html">A LuaLaTeX book class for scientific writing with a wide margin</summary>
+  </entry>
   <entry>
     <id>https://www.ctan.org/ctan-ann/id/482eeadb04fa3ee0@hogwart</id>
     <title>stickyflow</title>
