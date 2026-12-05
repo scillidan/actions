@@ -2,8 +2,14 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Typst Universe: New Packages</title>
   <id>urn:rss-preread:typst-packages</id>
-  <updated>2026-12-03T16:42:11Z</updated>
+  <updated>2026-12-04T12:54:49Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/typst-packages.xml" />
+  <entry>
+    <id>https://github.com/typst/packages/commit/ffca7da9db14337b026f498faf63d8179ad23504</id>
+    <title>mappa-mundi</title>
+    <link href="https://typst.app/universe/package/mappa-mundi/" />
+    <updated>2026-12-04T12:54:49Z</updated>
+  </entry>
   <entry>
     <id>https://github.com/typst/packages/commit/0767623db0e5899df5b79e081b36d0335811020e</id>
     <title>procrustes</title>
