@@ -1,4 +1,3 @@
-https://github.com/agent-sh/agnix
 https://github.com/rockydd/ascii_moon
 https://github.com/DanielCardonaRojas/codemark
 https://github.com/64bit/commandOK
