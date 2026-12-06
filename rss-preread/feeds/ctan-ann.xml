@@ -2,8 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>CTAN: New Packages</title>
   <id>urn:rss-preread:ctan-ann</id>
-  <updated>2026-12-04T17:46:07Z</updated>
+  <updated>2026-12-05T16:40:47Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/ctan-ann.xml" />
+  <entry>
+    <id>https://www.ctan.org/ctan-ann/id/53b0769e-166f-6b26-6e66-7514a2cec7e0@ctan.org</id>
+    <title>transcript</title>
+    <link href="https://ctan.org/pkg/transcript" />
+    <updated>2026-12-05T16:40:47Z</updated>
+    <summary type="html">Typesetting conversation transcripts</summary>
+  </entry>
+  <entry>
+    <id>https://www.ctan.org/ctan-ann/id/0c022567-fef7-435a-1798-a3fd1a6aa079@ctan.org</id>
+    <title>media9nf</title>
+    <link href="https://ctan.org/pkg/media9nf" />
+    <updated>2026-12-05T16:40:26Z</updated>
+    <summary type="html">Embed video and audio in PDF with the media9 interface,</summary>
+  </entry>
   <entry>
     <id>https://www.ctan.org/ctan-ann/id/axL8X2Lnn04trU91@prptp</id>
     <title>cubedraw</title>

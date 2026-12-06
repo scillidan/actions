@@ -2,8 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>awesome-ratatui: New Additions</title>
   <id>urn:rss-preread:awesome-ratatui</id>
-  <updated>2026-12-03T18:57:38Z</updated>
+  <updated>2026-12-05T18:34:49Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/awesome-ratatui.xml" />
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/4d3efb9f48dc3fbbc9cd60361cde2b8557c5a3c1</id>
+    <title>vaultbook-lite</title>
+    <link href="https://github.com/franvault/vaultbook-lite" />
+    <updated>2026-12-05T18:34:49Z</updated>
+    <summary type="html">Adds [vaultbook-lite](https://github.com/franvault/vaultbook-lite) under **Apps → Productivity and Planning → Finance and Markets** in alphabetical order.</summary>
+  </entry>
   <entry>
     <id>https://github.com/ratatui/awesome-ratatui/commit/c7570e5a87351e348de548b3f8f6d4b6cb48dc2b</id>
     <title>ratcn</title>
