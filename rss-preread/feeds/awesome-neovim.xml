@@ -2,8 +2,43 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>awesome-neovim: New Plugins</title>
   <id>urn:rss-preread:awesome-neovim</id>
-  <updated>2026-12-04T10:59:05Z</updated>
+  <updated>2026-12-07T03:49:36Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/awesome-neovim.xml" />
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/a61f6b237e4404c1f1bd996866bd9f066e6011aa#https://github.com/cxwx/cxMathPreview.nvim</id>
+    <title>cxwx/cxMathPreview.nvim</title>
+    <link href="https://github.com/cxwx/cxMathPreview.nvim" />
+    <updated>2026-12-07T03:49:36Z</updated>
+    <summary type="html">Render `$...$` math inside code comments as inline Unicode art; `$` in code stays untouched.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/12a86ff000cf65419e7d4ba26908a8b9643141bc#https://github.com/jo4086/snippet-picker.nvim</id>
+    <title>jo4086/snippet-picker.nvim</title>
+    <link href="https://github.com/jo4086/snippet-picker.nvim" />
+    <updated>2026-12-07T03:49:05Z</updated>
+    <summary type="html">Search and preview LuaSnip snippets with Snacks Picker, then expand or copy them.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/95a7bca023ccfd20e91e1176079932c74fc5a8d1#https://github.com/ello-lithuania/steadfast.nvim</id>
+    <title>ello-lithuania/steadfast.nvim</title>
+    <link href="https://github.com/ello-lithuania/steadfast.nvim" />
+    <updated>2026-12-07T03:48:42Z</updated>
+    <summary type="html">**_`[TS][LSP][Lua]`_** Four light colorschemes with warm paper backgrounds and one accent colour each, with every text colour at WCAG AA contrast.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/c0fd356b114e03becc4c043ca07bb8a72d4fd9f2#https://github.com/tnm-yes-anyidea/keyrics.nvim</id>
+    <title>tnm-yes-anyidea/keyrics</title>
+    <link href="https://github.com/tnm-yes-anyidea/keyrics.nvim" />
+    <updated>2026-12-07T03:44:56Z</updated>
+    <summary type="html">Practice typing speed based on favourite Song lyrics,powered by LRCLIB API.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/6be96ef06ab60617745c11ef4cbce52693eda9db#https://github.com/assetfeed/assetfeed.nvim</id>
+    <title>assetfeed/assetfeed.nvim</title>
+    <link href="https://github.com/assetfeed/assetfeed.nvim" />
+    <updated>2026-12-07T03:44:28Z</updated>
+    <summary type="html">Check selected lines or a buffer for AI writing and mark the flagged paragraphs as diagnostics.</summary>
+  </entry>
   <entry>
     <id>https://github.com/rockerBOO/awesome-neovim/commit/54c7d9d9c9b230eba6ec6cf839d3311d98b4376a#https://github.com/sontungexpt/mason-scout</id>
     <title>sontungexpt/mason-scout</title>
