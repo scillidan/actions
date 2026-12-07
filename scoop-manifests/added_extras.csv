@@ -1,4 +1,5 @@
 name,added_date,description
+git-knife,2026-12-05,"A clean desktop GUI for editing git commit metadata directly — message, author date, committer date, author name/email."
 media-tester,2026-11-24,"An utility designed to test any media (SD, microSD, thumb drives, memory sticks, etc.) and verify it stores the expected number of bytes."
 winc,2026-11-24,"A lighter, faster, more comfortable desktop editor"
 bitwarden-oss,2026-11-22,"Password management solutions for individuals, teams, and business organizations"
@@ -253,6 +254,7 @@ browseros,2026-01-10,"BrowserOS is an open-source chromium fork that runs AI age
 chatboxai,2026-01-10,"Powerful AI desktop client with support for ChatGPT, Claude and other LLMs."
 cpu-z-arm64,2026-01-10,ARM64 native version of CPU-Z.
 leetsolv,2026-01-10,"A CLI tool for DSA problem revision with spaced repetition, powered by a customized SuperMemo 2 algorithm."
+quicksfv,2026-01-10,QuickSFV is a small Windows program that checks file integrity using checksum files such as SFV.
 stack-wallet,2026-01-10,"An open source, non-custodial, and private multi-currency crypto wallet."
 tablacus-explorer,2026-01-10,A tabbed file manager with Add-on support.
 virgo,2026-01-10,Virtual desktops for Windows.
@@ -362,6 +364,7 @@ smartcontextmenu,2025-03-31,Smart context menu for all windows in the system.
 xan,2025-03-31,xan is a command line tool that can be used to process CSV files directly from the shell.
 yasb,2025-03-31,A highly configurable Windows status bar written in Python
 yoke,2025-03-25,A Helm-inspired infrastructure-as-code (IaC) package deployer
+cromite,2025-03-17,A Chromium fork based on Bromite with built-in support for ad blocking and an eye for privacy
 readest,2025-03-17,An open-source ebook reader designed for immersive and deep reading experiences
 babelpad,2025-03-13,Unicode Text Editor for Windows
 lazysql,2025-03-13,A cross-platform TUI database management tool written in Go.
@@ -651,6 +654,7 @@ qmplay2,2023-06-14,A video and audio player which can play most formats and code
 qflipper,2023-05-27,Graphical desktop application for updating Flipper Zero firmware.
 activitywatch,2023-05-23,Open-source automated time tracker
 icechat,2023-05-14,A full-featured graphical IRC client.
+apifox,2023-05-12,"All-in-one collaboration platform for API documentation, API debugging, API Mock and API test automation."
 dn-famitracker,2023-05-11,A fork of 0CC-FamiTracker that incorporates numerous fixes and features
 hideul,2023-05-02,A tiny utility designed to help you mask applications in the Add/Remove Programs of Windows.
 deew,2023-04-30,Dolby Encoding Engine Wrapper
@@ -711,6 +715,7 @@ ludwig,2023-04-15,A unique sentence search engine that assists with writing bett
 mullvad-browser,2023-04-15,"A privacy-focused web browser developed in collaboration between Mullvad VPN and the Tor Project, produced to minimize tracking and fingerprinting."
 pianobar,2023-04-15,Port of pianobar - console based pandora.com player
 processing4,2023-04-15,A flexible software sketchbook and a language for learning how to code.
+raven-reader,2023-04-15,An open source desktop news/RSS reader with flexible settings to optimize your experience.
 regiontoshare,2023-04-15,A helper app to share only a part of a screen via video conference apps.
 seafile-syncing-client,2023-04-15,Seafile desktop syncing client
 simplyserial,2023-04-15,A serial terminal that runs as a Windows console application.
@@ -804,7 +809,6 @@ slskd,2022-10-25,A modern client-server application for the Soulseek file sharin
 cinny,2022-10-24,"A simple, elegant and secure Matrix client protected by e2ee with the power of open source."
 pacaptr,2022-10-24,A wrapper for many package managers with pacman-style command syntax
 wpd,2022-10-24,"A small, yet powerful privacy dashboard app for Windows 10 and Windows 11."
-sidekick-browser,2022-10-21,"A work browser that is focused on productivity, speed, and security."
 privacy.sexy,2022-10-16,Enforce privacy & security on Windows.
 git-tower,2022-10-15,An easy to use GUI client for Git with powerful features.
 spotify-qt,2022-10-10,Lightweight Spotify client using Qt
@@ -953,7 +957,6 @@ quarto,2022-06-15,Open-source scientific and technical publishing system built o
 explorer-suite,2022-06-14,A suite of tools including a PE editor called CFF Explorer and a process viewer.
 opennetmeter,2022-06-13,A simple program to monitor your network/data usage.
 phoenix-protector,2022-06-13,Code obfuscator for .NET assemblies
-exeinfo-pe,2022-06-10,"EXE analyzer inspired by PEiD. Designed to detect exe signatures, compressor format and dump internal information."
 mpress,2022-06-10,High-performance executable packer for PE32+ and .NET
 sidebar-diagnostics,2022-06-10,A simple sidebar that displays hardware diagnostic information.
 arcwelder,2022-06-09,Arc welder simplifies gcode for Marlin and Klipper 3D Printer
@@ -1326,6 +1329,7 @@ pdfarranger,2020-11-29,PDF files editor
 scratch,2020-11-29,Educational drag-and-drop programming environment
 twine,2020-11-29,"Interactive, nonlinear story creator"
 vroid-studio,2020-11-29,3D character maker
+windiff,2020-11-28,"The omnipotent, omniscient, omnipresent diffing program"
 cfssl,2020-11-22,"Command line tool and an HTTP API server for signing, verifying, and bundling TLS certificates."
 chatty,2020-11-22,Twitch Chat Client
 freetube,2020-11-22,The private YouTube client
@@ -1428,7 +1432,6 @@ tftpd,2020-03-21,"Lightweight multi-threaded TFTP, DNS, SNTP, SYSLOG and DHCP se
 fsresizer,2020-03-18,An image converter and renaming tool
 color-cop,2020-03-06,Multi-purpose color picker for web designers and programmers
 azure-iot-explorer,2020-03-05,Azure IoT devices manager
-wizmouse,2020-03-05,Mouse enhancement utility that makes mouse wheel work on the window currently under the mouse pointer.
 picpick,2020-03-01,"A full-featured screen capture tool, intuitive image editor, color picker and more"
 fileoptimizer,2020-02-21,Lossless file size reduction utility
 instant-eyedropper,2020-02-21,Color picker and detection tool.
@@ -1463,7 +1466,6 @@ tern-subtitle-file-translator,2020-01-17,.srt .ass .vtt file translator
 xournalpp,2020-01-17,A handwriting notetaking software with PDF annotation support
 openoffice,2020-01-10,"Office software suite for word processing, spreadsheets, presentations, graphics, databases and more"
 aimp,2020-01-07,Audio player
-alldup,2020-01-07,Duplicate file remover
 q-dir,2020-01-07,A quad window file manager based on Windows File Explorer
 winscan2pdf,2020-01-07,Documents to PDF scanner
 age,2020-01-04,"A simple, modern and secure encryption tool with small explicit keys, no config options, and UNIX-style composability."
@@ -1511,8 +1513,8 @@ caffeine,2019-11-02,"Prevents PC from locking, sleeping or activating the screen
 ao,2019-10-30,"An unofficial, featureful, open source, community-driven, free Microsoft To-Do app."
 cabal,2019-10-30,P2p/decentralized/local-first chat platform.
 dadroitjsonviewer,2019-10-30,A JSON viewer that gives a new approach to process JSON Data files.
+musikcube,2019-10-30,"Terminal-based music player, audio engine, metadata indexer, and server."
 neatdownloadmanager,2019-10-30,A simple and lightweight GUI wrapped around a powerful and optimized Download-Engine
-openface,2019-10-30,Facial behavior analysis toolkit
 thonny,2019-10-30,Python IDE for beginners
 tixati,2019-10-30,BitTorrent client with advanced features
 veusz,2019-10-30,"Scientific plotting and graphing program, designed to produce publication-ready 2D and 3D plots."
@@ -1558,6 +1560,7 @@ filebot,2019-09-02,"Movies, TV Shows and Anime files organizer and renamer"
 linphone,2019-09-02,A free VoIP and video softphone based on the SIP protocol.
 megui,2019-09-02,MPEG-4 encoding/muxing solution.
 mumble,2019-09-02,Low-latency and high quality voice chat primarily intended for use while gaming.
+nextcloud,2019-09-02,"Desktop sync client for Nextcloud, a self-hosted productivity platform"
 pdf-xchange-editor,2019-09-02,A fast and feature-rich PDF viewer/editor.
 pencil,2019-09-02,GUI prototyping tool
 photodemon,2019-09-02,"Photo editor focused on pro-grade features, high performance, and maximum usability."
@@ -1569,7 +1572,6 @@ mypaint,2019-09-01,A simple drawing and painting program that works well with Wa
 color-sustainer,2019-08-25,An ICC profile enforcer.
 cpkeeper,2019-08-25,Apply and lock ICC profile files to keep monitors calibration even while running or quitting 3D fullscreen applications.
 onionshare,2019-08-25,Securely and anonymously send and receive files.
-wizfile,2019-08-25,An extremely fast file finder
 kubebox,2019-08-24,Terminal and Web console for Kubernetes.
 tinytask,2019-08-21,Windows automation app for recording and repeating actions.
 testmace,2019-08-16,A simple but powerful tool for API automation testing.
@@ -1664,7 +1666,6 @@ praat,2019-05-09,The scientific analysis of speech in phonetics
 listen1desktop,2019-05-07,One for all free music in China
 msbuild-structured-log-viewer,2019-05-06,"A logger for MSBuild that records a structured representation of executed targets, tasks, property and item values."
 streamlabs-chatbot,2019-05-06,Open Broadcaster Software for Gamers
-tagscanner,2019-05-06,TagScanner is a powerful tool for organizing and managing your music collection.
 i2pd,2019-05-03,End-to-End encrypted and anonymous Internet
 islc,2019-05-03,Utility that will monitor and clear the memory standby list when it is > 1000mb (1gb).
 marktext,2019-05-03,A simple and elegant markdown editor
@@ -1708,7 +1709,6 @@ lazarus,2019-03-25,A Delphi compatible cross-platform IDE for Rapid Application 
 basilisk,2019-03-21,A XUL-based web-browser demonstrating the Unified XUL Platform (UXP). This browser is a close twin to pre-Servo Firefox in how it operates.
 commandbox,2019-03-21,"A standalone, native tool for Windows, Mac, and Linux that will provide you with a Command Line Interface (CLI) for developer productivity, tool interaction, package management, embedded CFML server, application scaffolding, and some sweet ASCII art"
 dupeguru,2019-03-21,Duplicates file finder
-hammultiplayer,2019-03-21,Small and portable Multi-Medias Player.
 mediacreationtool,2019-03-21,Create your own Windows 10 installation media using either a USB flash drive or a DVD
 privoxy,2019-03-21,"a non-caching web proxy with advanced filtering capabilities for enhancing privacy, modifying web page data and HTTP headers, controlling access, and removing ads and other obnoxious Internet junk."
 pspad,2019-03-21,A text editor for developers
@@ -2096,7 +2096,6 @@ tortoisesvn,2019-01-14,"An Apache™ Subversion (SVN)® client, implemented as a
 totalcommander,2019-01-14,"Total Commander is a Shareware file manager for Windows® 95/98/ME/NT/2000/XP/Vista/7/8/8.1/10, and Windows® 3.1."
 transmission,2019-01-14,"A fast, easy, and free BitTorrent client."
 typora,2019-01-14,A minimal Markdown editor and reader
-ueli,2019-01-14,A keystroke launcher
 ungoogled-chromium,2019-01-14,"Google Chromium, sans integration with Google."
 universalpausebutton,2019-01-14,A pause button that pauses the unpausable. Handy for video game cut scenes especially
 uwamp,2019-01-14,Wamp Server with Apache MySQL PHP and SQLite.
@@ -2117,7 +2116,6 @@ winmerge,2019-01-14,"Differencing and merging tool, that compares both folders a
 winrar,2019-01-14,Powerful archive manager
 winscp,2019-01-14,"Copy files between a local computer and remote servers using FTP, FTPS, SCP, SFTP, WebDAV or S3 file transfer protocols."
 wireshark,2019-01-14,A network protocol analyzer that lets you see what's happening on your network at a microscopic level.
-wiztree,2019-01-14,A hard drive disk space analyser that finds the files and folders using the most space.
 wox,2019-01-14,"A full-featured launcher, access programs and web contents as you type."
 wslgit,2019-01-14,A small executable that forwards all arguments to git running inside Bash on Windows/Windows Subsystem for Linux (WSL)
 wsltty,2019-01-14,Mintty as a terminal for WSL (Windows Subsystem for Linux).

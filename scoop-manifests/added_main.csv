@@ -1,4 +1,11 @@
 name,added_date,description
+unity-cli,2026-12-06,Official standalone command-line tool for installing and managing Unity Editors and modules from a terminal.
+agentmesh,2026-12-05,Zero-trust local LLM gateway and P2P mesh for AI agents
+agnix,2026-12-05,The missing linter and lsp for AI coding assistants.
+goose-acp,2026-12-05,Agent Client Protocol (ACP) server for the goose AI agent.
+iodine,2026-12-05,Tunnel IPv4 data through a DNS server
+mq,2026-12-05,A jq-like Markdown query language for command-line processing.
+qoder-cli,2026-12-05,Terminal-native AI coding agent.
 verible,2026-12-04,"SystemVerilog developer tools, including a parser, linter, formatter, and language server."
 rust-gnullvm,2026-11-30,A language empowering everyone to build reliable and efficient software. (LLVM toolchain)
 wget-arm64,2026-11-30,"A command-line utility for retrieving files using HTTP, HTTPS, FTP, and FTPS protocols."
@@ -589,6 +596,7 @@ jwt-cli,2023-02-02,A super fast CLI tool to decode and encode JWTs built in Rust
 agg,2023-01-31,Asciinema GIF generator
 surrealdb,2023-01-29,"A scalable, distributed, collaborative, document-graph database, for the realtime web."
 winget-ps,2023-01-25,A PowerShell Module for the Windows Package Manager Client.
+rage,2023-01-21,"A simple, secure and modern encryption tool (and Rust library) with small explicit keys, no config options, and UNIX-style composability."
 rust-gnu,2023-01-20,A language empowering everyone to build reliable and efficient software. (GNU toolchain)
 rustup-gnu,2023-01-20,Manage multiple rust installations with ease
 d2,2023-01-17,A modern diagram scripting language that turns text to diagrams.
@@ -1084,7 +1092,6 @@ jabba,2019-12-24,Java Version Manager
 gsudo,2019-12-23,A Sudo for Windows
 k2tf,2019-12-22,Converts Kubernetes API Objects (in YAML format) into HashiCorp's Terraform configuration language.
 fx,2019-12-18,Terminal JSON viewer
-dmg2img,2019-12-17,Converts DMG image file to IMG.
 yori,2019-12-13,"CMD replacement shell that supports backquotes, job control, improves tab completion, file matching, aliases, command history, and more."
 shim,2019-12-04,Create shim for programs.
 topgrade,2019-12-04,"Upgrade everything, keep your system up to date by detecting which tools you use and run their appropriate package managers."
@@ -1509,7 +1516,6 @@ qaac,2019-04-22,A command line AAC/ALAC encoder frontend based on Apple encoder.
 qemu,2019-04-22,A generic and open source machine emulator and virtualizer.
 qpdf,2019-04-22,"A command-line program that does structural, content-preserving transformations on PDF files."
 qrencode,2019-04-22,Encode input data in a QR Code symbol
-r,2019-04-22,A free software environment for statistical computing and graphics.
 racket,2019-04-22,"A general-purpose, feature-rich programming language developed from Scheme Lisp, also the family of the core language and its dialects. It includes an extensive macro system for creating and implementing language constructs and dialects; eventspaces and custodians for resource management; units, modules and classes for programming in the large; paritial continuation; the first contract system for higher-order functions, and more."
 radare2,2019-04-22,UNIX-like reverse engineering framework and command-line toolset
 rclone,2019-04-22,Sync files and directories to and from multiple cloud / FTP / HTTP hosters.

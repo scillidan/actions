@@ -1,4 +1,7 @@
 bucket,name,archived_date,description
+extras,butane,2026-12-04,Translates Butane configs into Ignition configs.
+extras,devdocs,2026-12-04,A full-featured desktop app for DevDocs.io
+extras,ueli,2026-12-03,A keystroke launcher
 extras,silex-desktop,2026-11-26,Static WYSIWYG website builder
 extras,sorayomi,2026-11-22,A flutter manga reader compatible with Tachiyomi extensions and backups
 extras,reasonix-desktop,2026-11-12,"Reasonix Desktop, official GUI for Reasonix, a DeepSeek-native AI coding agent built to reduce API costs through aggressive context caching."
@@ -7,7 +10,6 @@ extras,chatall,2026-10-26,"Concurrently chat with ChatGPT, Bing Chat, bard, Alpa
 extras,hemmelig,2026-10-05,Share sensitive information securely with client-side encryption and self-destructing messages.
 extras,mesonlsp,2026-09-25,"An unofficial, unendorsed language server for meson written in C++."
 extras,pot,2026-09-07,A powerful text selection translation and OCR software
-extras,butane,2026-08-25,Translates Butane configs into Ignition configs.
 extras,wslinternals,2026-08-04,A collection of some nifty WSL-related utilities.
 extras,mtuner,2026-07-02,"A C/C++ memory profiler and memory leak finder for Windows, PlayStation 4 and 3, Android and other platforms."
 extras,bitsmanager,2026-06-11,Manager for BITS (Background Intelligent Transfer Service) for Windows.
@@ -53,7 +55,6 @@ extras,guiscrcpy,2023-12-29,"A simple, pluggable, graphical user interface for t
 extras,thisiswin11,2023-12-07,An all-rounder tool to set up and customize Windows 11
 extras,championify,2023-11-07,A little program that downloads all the recent item sets and imports them in to your League of Legends to use within game.
 extras,clash-verge,2023-11-03,A Clash GUI based on Tauri.
-extras,raven-reader,2023-09-28,An open source desktop news/RSS reader with flexible settings to optimize your experience.
 extras,roundedtb,2023-09-27,"A tool to add margins, rounded corners and segments to the taskbar"
 extras,abricotine,2023-08-30,Markdown editor with inline preview
 extras,jmkvpropedit,2023-07-31,A batch GUI for mkvpropedit (part of MKVToolNix) written in Java
@@ -74,7 +75,6 @@ extras,locale-emulator,2022-04-15,Yet Another System Region and Language Simulat
 extras,search-deflector,2022-04-03,A small program that forwards searches from Cortana to your preferred browser and search engine
 extras,pskubectlcompletion,2022-01-31,kubectl auto-completion for PowerShell
 extras,centertaskbar,2022-01-24,Centers Windows taskbar icons.
-extras,devdocs,2022-01-08,A full-featured desktop app for DevDocs.io
 extras,sourcetrail,2021-12-14,Interactive source code explorer
 extras,vott,2021-12-07,End to end Object Detection Models builder from Images and Videos
 extras,edex-ui,2021-10-22,A science fiction desktop running everywhere

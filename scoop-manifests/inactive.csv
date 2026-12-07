@@ -1,4 +1,5 @@
 bucket,name,latest_update,description
+extras,openface,2021-12-05,Facial behavior analysis toolkit
 extras,pcem,2021-11-28,An IBM PC compatibles emulator for Windows and Linux that specializes in running old os and software
 extras,horcrux,2021-11-24,A tool that splits files into encrypted fragments.
 extras,touchcursor,2021-11-24,Lets you use the home keys as cursor keys.
@@ -56,7 +57,6 @@ extras,beaker,2020-12-09,An experimental peer-to-peer Web browser
 extras,zeebe-modeler,2020-12-07,Desktop Application for modeling Zeebe Workflows with BPMN
 extras,i2p-zero-gui,2020-12-03,"Zero dependency, small footprint, cross-platform I2P Java Router with simple tunnel/socks controller and SAM interface"
 extras,dukto,2020-11-29,An easy file transfer tool designed for LAN use.
-extras,windiff,2020-11-28,"The omnipotent, omniscient, omnipresent diffing program"
 extras,darteditor,2020-11-23,"Tool for editing, debugging, and running Dart applications."
 extras,dartium,2020-11-23,A special build of Chromium that includes the Dart VM
 extras,dartium-content-shell,2020-11-23,A headless version of Dartium
