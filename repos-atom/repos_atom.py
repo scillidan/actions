@@ -26,7 +26,9 @@ def st_to_datetime(t) -> datetime.datetime:
 def load_processed(output_file: str) -> set:
     try:
         with open(output_file, "r", encoding="utf-8") as f:
-            return {normalize_url(line.split()[1]) for line in f if line.strip()}
+            return {
+                normalize_url(line.split()[1]) for line in f if len(line.split()) > 1
+            }
     except FileNotFoundError:
         return set()
 
