@@ -23,3 +23,10 @@ https://github.com/lllyasviel/stable-diffusion-webui-forge - releases
 
 https://github.com/cheusov/dictd - tags
 https://github.com/Dushistov/sdcv - tags
+
+https://github.com/chrisant996/clink-gizmos - commits
+https://github.com/shunsambongi/clink-zoxide - commits
+https://github.com/meiji163/gh-notify - commits
+https://github.com/HaywardMorihara/gh-tidy - commits
+https://github.com/simonthum/git-sync - commits
+https://github.com/paulirish/git-recent - commits
