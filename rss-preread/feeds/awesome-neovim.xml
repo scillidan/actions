@@ -2,8 +2,36 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>awesome-neovim: New Plugins</title>
   <id>urn:rss-preread:awesome-neovim</id>
-  <updated>2026-12-07T03:49:36Z</updated>
+  <updated>2026-12-08T21:03:04Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/awesome-neovim.xml" />
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/5918e17b02345fa538da5f7991ab5eb3d092fbef#https://github.com/alibi85/blade-runner.nvim</id>
+    <title>alibi85/blade-runner.nvim</title>
+    <link href="https://github.com/alibi85/blade-runner.nvim" />
+    <updated>2026-12-08T21:03:04Z</updated>
+    <summary type="html">**_`[TS][LSP][Lua]`_** Neon-noir dark colorscheme with optional selective bloom shaders.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/9165690a037e02efdb7449b29db6411305ddf0d7#https://github.com/sazardev/leader</id>
+    <title>sazardev/leader</title>
+    <link href="https://github.com/sazardev/leader" />
+    <updated>2026-12-08T12:04:28Z</updated>
+    <summary type="html">A fast, opinionated configuration with its own GPU window (Rust + wgpu), Zed-like menus, project sessions and an inline AI agent.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/52421338cfea7c8ca1ef249e1c3332af5c2c206b#https://github.com/mamb0z/project-manager.nvim</id>
+    <title>mamb0z/project-manager.nvim</title>
+    <link href="https://github.com/mamb0z/project-manager.nvim" />
+    <updated>2026-12-08T12:04:02Z</updated>
+    <summary type="html">Project sessions built on auto-session, opt-in per-project language servers, and workspace symbols and diagnostics across every server in the project.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/41443d10e0341a84ee99fcafdd836336f5b79a99#https://github.com/jaipandya/vimninja.nvim</id>
+    <title>jaipandya/vimninja.nvim</title>
+    <link href="https://github.com/jaipandya/vimninja.nvim" />
+    <updated>2026-12-08T12:03:28Z</updated>
+    <summary type="html">Coach that spots slow editing habits as you type and shows the faster Vim way, with lessons, a daily review and Vim golf.</summary>
+  </entry>
   <entry>
     <id>https://github.com/rockerBOO/awesome-neovim/commit/a61f6b237e4404c1f1bd996866bd9f066e6011aa#https://github.com/cxwx/cxMathPreview.nvim</id>
     <title>cxwx/cxMathPreview.nvim</title>

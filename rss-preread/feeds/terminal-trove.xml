@@ -2,8 +2,50 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Terminal Trove: New Tools</title>
   <id>urn:rss-preread:terminal-trove</id>
-  <updated>2026-12-02T12:00:00Z</updated>
+  <updated>2026-12-09T12:00:00Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/terminal-trove.xml" />
+  <entry>
+    <id>https://terminaltrove.com/feed/gitframe/</id>
+    <title>gitframe</title>
+    <link href="https://github.com/hiroaqii/gitframe" />
+    <updated>2026-12-09T12:00:00Z</updated>
+    <summary type="html">A terminal workspace for reviewing Git changes and exploring repository history.</summary>
+  </entry>
+  <entry>
+    <id>https://terminaltrove.com/feed/cfait/</id>
+    <title>cfait</title>
+    <link href="https://codeberg.org/trougnouf/cfait" />
+    <updated>2026-12-09T12:00:00Z</updated>
+    <summary type="html">A fast and powerful, offline-first terminal task manager.</summary>
+  </entry>
+  <entry>
+    <id>https://terminaltrove.com/feed/hostkeep/</id>
+    <title>hostkeep</title>
+    <link href="https://github.com/volodymyr-malishevskyi/hostkeep" />
+    <updated>2026-12-09T12:00:00Z</updated>
+    <summary type="html">Interactively edit and group /etc/hosts file entries safely in the terminal.</summary>
+  </entry>
+  <entry>
+    <id>https://terminaltrove.com/feed/terrahour/</id>
+    <title>terrahour</title>
+    <link href="https://github.com/ACoci86/terrahour" />
+    <updated>2026-12-09T12:00:00Z</updated>
+    <summary type="html">Live day and night terminal world clock with trading hours.</summary>
+  </entry>
+  <entry>
+    <id>https://terminaltrove.com/feed/runyte/</id>
+    <title>runyte</title>
+    <link href="https://github.com/runyte/runyte" />
+    <updated>2026-12-09T12:00:00Z</updated>
+    <summary type="html">A terminal workspace built around a modal text editor.</summary>
+  </entry>
+  <entry>
+    <id>https://terminaltrove.com/feed/bore/</id>
+    <title>bore</title>
+    <link href="https://github.com/ekzhang/bore" />
+    <updated>2026-12-09T00:00:00Z</updated>
+    <summary type="html">A minimal TCP tunnel for forwarding local ports to a remote server.</summary>
+  </entry>
   <entry>
     <id>https://terminaltrove.com/feed/tinmop/</id>
     <title>tinmop</title>

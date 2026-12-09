@@ -2,8 +2,14 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Typst Universe: New Packages</title>
   <id>urn:rss-preread:typst-packages</id>
-  <updated>2026-12-04T12:54:49Z</updated>
+  <updated>2026-12-08T09:24:04Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/typst-packages.xml" />
+  <entry>
+    <id>https://github.com/typst/packages/commit/552444fc315c09b27a3aa2ec1f28efa655eb08c4</id>
+    <title>bibtyp</title>
+    <link href="https://typst.app/universe/package/bibtyp/" />
+    <updated>2026-12-08T09:24:04Z</updated>
+  </entry>
   <entry>
     <id>https://github.com/typst/packages/commit/ffca7da9db14337b026f498faf63d8179ad23504</id>
     <title>mappa-mundi</title>
