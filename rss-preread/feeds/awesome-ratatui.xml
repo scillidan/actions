@@ -2,8 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>awesome-ratatui: New Additions</title>
   <id>urn:rss-preread:awesome-ratatui</id>
-  <updated>2026-12-05T18:34:49Z</updated>
+  <updated>2026-12-09T14:55:49Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/awesome-ratatui.xml" />
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/64007aba139de91e9ba992170c727ac37a8b4baf</id>
+    <title>molerat</title>
+    <link href="https://github.com/orhun/molerat" />
+    <updated>2026-12-09T14:55:49Z</updated>
+    <summary type="html">An accessibility &amp; agentic layer for Rust UI applications 🐀</summary>
+  </entry>
   <entry>
     <id>https://github.com/ratatui/awesome-ratatui/commit/4d3efb9f48dc3fbbc9cd60361cde2b8557c5a3c1</id>
     <title>vaultbook-lite</title>

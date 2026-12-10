@@ -2,8 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>awesome-neovim: New Plugins</title>
   <id>urn:rss-preread:awesome-neovim</id>
-  <updated>2026-12-08T21:03:04Z</updated>
+  <updated>2026-12-10T01:06:38Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/awesome-neovim.xml" />
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/4f8017a109b771f3f945ff94230e9baa78287001#https://github.com/pyman666/agent-buffer.nvim</id>
+    <title>pyman666/agent-buffer.nvim</title>
+    <link href="https://github.com/pyman666/agent-buffer.nvim" />
+    <updated>2026-12-10T01:06:38Z</updated>
+    <summary type="html">Run any CLI coding agent as a native terminal buffer.</summary>
+  </entry>
   <entry>
     <id>https://github.com/rockerBOO/awesome-neovim/commit/5918e17b02345fa538da5f7991ab5eb3d092fbef#https://github.com/alibi85/blade-runner.nvim</id>
     <title>alibi85/blade-runner.nvim</title>
