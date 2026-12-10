@@ -1,4 +1,5 @@
 bucket,name,latest_update,description
+extras,soundnode,2021-12-07,SoundCloud desktop application
 extras,openface,2021-12-05,Facial behavior analysis toolkit
 extras,pcem,2021-11-28,An IBM PC compatibles emulator for Windows and Linux that specializes in running old os and software
 extras,horcrux,2021-11-24,A tool that splits files into encrypted fragments.
@@ -146,7 +147,6 @@ extras,visualc,2020-08-30,The command-line compiler functions of VS 2010 C++.
 extras,vott,2020-08-30,End to end Object Detection Models builder from Images and Videos
 extras,weasel-pageant,2020-08-30,weasel-pageant allows you to use SSH keys held by PuTTY's Pageant in WSL
 extras,wifi-manager,2020-08-30,A little utility that shows you just the stuff you need to know about your Wifi profiles on Windows.
-extras,win-portacle,2020-08-30,"A Multi-platform Portable CLE (Common Lisp Environment), made up of Emacs, SBCL, QuickLisp, Git and more"
 extras,wincdemu,2020-08-30,CD/DVD/BD emulator - mounts optical disc images. 
 extras,winfile-original,2020-08-30,Original Windows File Manager (winfile) with minimal changes.
 extras,winpty,2020-08-30,A Windows software package providing an interface similar to a Unix pty-master for communicating with Windows console programs
@@ -223,6 +223,7 @@ extras,pocketsphinx,2019-07-28,"Lightweight speech recognition engine, specifica
 extras,sphinxtrain,2019-07-28,Open source acoustic model trainer.
 extras,sandman,2019-07-23,An application built with late night developers in mind.
 extras,markn,2019-02-07,Lightweight markdown viewer.
+main,prowiz,2021-12-08,Amiga music ripper
 main,sndcpy,2021-12-01,"Android audio forwarding (scrcpy, but for audio)"
 main,qr,2021-11-30,A command line for generating QR-code from console.
 main,lftp,2021-11-24,"File transfer program supporting a number of network protocols(ftp, http, sftp, fish, torrent), mirroring, scripting, queueing and other features"

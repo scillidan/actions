@@ -1,4 +1,6 @@
 name,added_date,description
+caesium-clt,2026-12-07,"Compress and convert JPEG, PNG and WebP images from the command line."
+dysk,2026-12-07,"A utility for listing filesystems, with customizable columns, filtering, and sorting."
 unity-cli,2026-12-06,Official standalone command-line tool for installing and managing Unity Editors and modules from a terminal.
 agentmesh,2026-12-05,Zero-trust local LLM gateway and P2P mesh for AI agents
 agnix,2026-12-05,The missing linter and lsp for AI coding assistants.
@@ -843,7 +845,6 @@ pcre2grep,2021-12-13,Regular expression pattern matching utility using the same 
 libxml2,2021-12-12,XML processor developed by The GNOME Project
 go-containerregistry,2021-12-09,CLIs for working with container registries
 poetry,2021-12-09,Dependency Management for Python
-prowiz,2021-12-09,Amiga music ripper
 gleam,2021-12-07,"A friendly language for building type-safe, scalable systems"
 nancy,2021-12-07,"A tool to check for vulnerabilities in Golang dependencies, powered by Sonatype OSS Index"
 mingw-nuwen,2021-12-02,"Nuwen's MinGW Distro with GCC, GDB, make, binutils, coreutils, 7zip and extra headers"

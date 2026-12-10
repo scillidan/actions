@@ -1,4 +1,6 @@
 name,added_date,description
+glab-tui,2026-12-07,A terminal user interface for GitLab and GitHub
+monolith-gui,2026-12-07,GUI tool for saving complete web pages as a single HTML file
 git-knife,2026-12-05,"A clean desktop GUI for editing git commit metadata directly — message, author date, committer date, author name/email."
 media-tester,2026-11-24,"An utility designed to test any media (SD, microSD, thumb drives, memory sticks, etc.) and verify it stores the expected number of bytes."
 winc,2026-11-24,"A lighter, faster, more comfortable desktop editor"
@@ -134,7 +136,7 @@ win-codexbar,2026-07-29,"Windows system-tray app that shows usage stats for AI c
 ente-photos,2026-07-27,"Open source, end-to-end encrypted photo and video storage app."
 psysonic,2026-07-23,A lean desktop music player for Subsonic-compatible servers.
 chiri,2026-07-22,Cross-platform CalDAV task management app
-uniclipboard,2026-07-22,Encrypted peer-to-peer clipboard sync between your devices
+uniclipboard,2026-07-22,Cross-device clipboard synchronization
 videosubfinder,2026-07-16,Extract hardcoded subtitles (hardsub) from video.
 markeron,2026-07-14,Lightweight open-source screen annotation tool with click-through mode.
 cockpit-tools,2026-07-13,A universal AI IDE account management tool.
@@ -2052,7 +2054,6 @@ snaketail,2019-01-14,A Windows tail utility for monitoring growing text log file
 snipaste,2019-01-14,"A snipping tool, which allows you to pin the screenshot back onto the screen."
 soapui,2019-01-14,A functional testing solution for APIs and web services.
 soulseekqt,2019-01-14,File sharing network.
-soundnode,2019-01-14,SoundCloud desktop application
 sourcetree,2019-01-14,Simple and powerful Git GUI
 speccy,2019-01-14,"Fast, lightweight, advanced system information tool for your PC."
 speedcrunch,2019-01-14,"A free, open-source high-precision scientific calculator. Built for STEM professionals, students and teachers."
@@ -2109,6 +2110,7 @@ vscode,2019-01-14,Lightweight but powerful source code editor
 waterfox,2019-01-14,"The 100% fresh, free-range, ethical browser"
 wavebox,2019-01-14,Wavebox 10. A distraction-free browser for fast and focused working across all web apps.
 webstorm,2019-01-14,Cross-Platform IDE for JavaScript by JetBrains.
+win-portacle,2019-01-14,"A Multi-platform Portable CLE (Common Lisp Environment), made up of Emacs, SBCL, QuickLisp, Git and more"
 winbox,2019-01-14,A small utility that allows administration of MikroTik RouterOS using a fast and simple GUI.
 windirstat,2019-01-14,A disk usage statistics viewer and cleanup tool.
 windows-iso-downloader,2019-01-14,"Easy and comfortable way to download genuine Windows 7, Windows 8.1 and Windows 10 disk images (ISO) directly from Microsoft's servers, as well as Office."
