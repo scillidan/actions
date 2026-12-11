@@ -9,7 +9,6 @@ https://github.com/nickgerace/gfold
 https://github.com/reemus-dev/gitnrs
 # https://codeberg.org/fishn/godl
 https://github.com/boyter/hashit
-https://github.com/sophice/ahk-keyboard-locker
 https://github.com/nnnkkk7/lazyactions
 https://github.com/lazynop/lazyenv
 https://github.com/M-Igashi/mp3rgain
@@ -35,7 +34,6 @@ https://github.com/liquidaty/zsv
 
 ## Later
 https://github.com/chojs23/ec
-https://github.com/rcieri/glab-tui
 https://github.com/kbrdn1/gwm-cli
 https://github.com/yutat23/lsoff
 https://github.com/FurqanHun/mpv-music
