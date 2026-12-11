@@ -2,8 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>awesome-ratatui: New Additions</title>
   <id>urn:rss-preread:awesome-ratatui</id>
-  <updated>2026-12-09T14:55:49Z</updated>
+  <updated>2026-12-11T04:31:07Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/awesome-ratatui.xml" />
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/a78f6b29134311bed6179284f812e88c31e37772</id>
+    <title>detect-terminal</title>
+    <link href="https://github.com/joshka/detect-terminal" />
+    <updated>2026-12-11T04:31:07Z</updated>
+    <summary type="html">A library that identifies the terminal, multiplexer, and likely color support from environment variables. It has no runtime dependencies and doesn't send escape-sequence queries to the terminal. Listed under Utilities.</summary>
+  </entry>
   <entry>
     <id>https://github.com/ratatui/awesome-ratatui/commit/64007aba139de91e9ba992170c727ac37a8b4baf</id>
     <title>molerat</title>

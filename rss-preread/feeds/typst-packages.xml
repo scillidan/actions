@@ -2,8 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Typst Universe: New Packages</title>
   <id>urn:rss-preread:typst-packages</id>
-  <updated>2026-12-08T09:24:04Z</updated>
+  <updated>2026-12-11T11:01:34Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/typst-packages.xml" />
+  <entry>
+    <id>https://github.com/typst/packages/commit/ab3fd551d6681c9170fc4e25711f377db87d7b02</id>
+    <title>checkmate-me</title>
+    <link href="https://typst.app/universe/package/checkmate-me/" />
+    <updated>2026-12-11T11:01:34Z</updated>
+  </entry>
+  <entry>
+    <id>https://github.com/typst/packages/commit/f8121132f4d1c043b2bab08e3cb8960afb301590</id>
+    <title>pure-slides</title>
+    <link href="https://typst.app/universe/package/pure-slides/" />
+    <updated>2026-12-11T10:42:52Z</updated>
+  </entry>
+  <entry>
+    <id>https://github.com/typst/packages/commit/726bbcc7210f7101faae0e1e09eab9a634ce9aac</id>
+    <title>liquilens</title>
+    <link href="https://typst.app/universe/package/liquilens/" />
+    <updated>2026-12-11T08:02:05Z</updated>
+  </entry>
+  <entry>
+    <id>https://github.com/typst/packages/commit/2712016c93da3fbd1e195c0775da917abe3200fd</id>
+    <title>jaunty-jais</title>
+    <link href="https://typst.app/universe/package/jaunty-jais/" />
+    <updated>2026-12-10T11:00:38Z</updated>
+  </entry>
   <entry>
     <id>https://github.com/typst/packages/commit/552444fc315c09b27a3aa2ec1f28efa655eb08c4</id>
     <title>bibtyp</title>
