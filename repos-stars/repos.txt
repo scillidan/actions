@@ -41,7 +41,6 @@ https://github.com/yutat23/lsoff
 https://github.com/FurqanHun/mpv-music
 https://github.com/wilfredinni/noodle
 https://github.com/tinesoft/spectatui
-https://github.com/RaphGL/Tuckr
 
 ## Cache
 https://github.com/tareqimbasher/cargo-seek
