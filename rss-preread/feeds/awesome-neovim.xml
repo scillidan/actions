@@ -2,8 +2,36 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>awesome-neovim: New Plugins</title>
   <id>urn:rss-preread:awesome-neovim</id>
-  <updated>2026-12-10T01:06:38Z</updated>
+  <updated>2026-12-12T10:56:39Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/awesome-neovim.xml" />
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/13fccf64b9e49f516e8a756f4cf69e8aacff6a8a#https://github.com/therestlesscat/agent-review.nvim</id>
+    <title>therestlesscat/agent-review.nvim</title>
+    <link href="https://github.com/therestlesscat/agent-review.nvim" />
+    <updated>2026-12-12T10:56:39Z</updated>
+    <summary type="html">PR-style code reviews for AI coding agents with side-by-side diffs, inline comments, and interactive review discussions.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/fd69f8c43cfb9d3e3a494b38d019f38df1021b0d#https://github.com/cosmicbuffalo/tweaker.nvim</id>
+    <title>cosmicbuffalo/tweaker.nvim</title>
+    <link href="https://github.com/cosmicbuffalo/tweaker.nvim" />
+    <updated>2026-12-12T10:56:24Z</updated>
+    <summary type="html">Tweak highlight groups live from a floating window, then bake your overrides into a standalone colorscheme.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/0e617f312c5a29ba3f43b7f99dfa312036873694#https://github.com/hebercosfer/telescope-controlk.nvim</id>
+    <title>hebercosfer/telescope-controlk.nvim</title>
+    <link href="https://github.com/hebercosfer/telescope-controlk.nvim" />
+    <updated>2026-12-12T10:55:24Z</updated>
+    <summary type="html">Qt Creator-style locator: one Telescope picker with prefixes for files, symbols, CMake targets and more.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/60b14d8430bf4966da91bdfee5b0502b749580bc#https://github.com/Ralpberry-Labs/neovim-starter-config</id>
+    <title>Ralpberry-Labs/neovim-starter-config</title>
+    <link href="https://github.com/Ralpberry-Labs/neovim-starter-config" />
+    <updated>2026-12-12T10:55:00Z</updated>
+    <summary type="html">Small, documented starter configuration in Lua using the built-in `vim.pack`, native LSP with Mason, blink.cmp, Telescope and Tree-sitter, with every line explained.</summary>
+  </entry>
   <entry>
     <id>https://github.com/rockerBOO/awesome-neovim/commit/4f8017a109b771f3f945ff94230e9baa78287001#https://github.com/pyman666/agent-buffer.nvim</id>
     <title>pyman666/agent-buffer.nvim</title>
