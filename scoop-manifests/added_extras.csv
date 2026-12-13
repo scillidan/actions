@@ -1,4 +1,5 @@
 name,added_date,description
+strata,2026-12-12,"Desktop app for chat, code and image input with OpenAI- and Anthropic-compatible localhost APIs."
 glab-tui,2026-12-07,A terminal user interface for GitLab and GitHub
 monolith-gui,2026-12-07,GUI tool for saving complete web pages as a single HTML file
 git-knife,2026-12-05,"A clean desktop GUI for editing git commit metadata directly — message, author date, committer date, author name/email."

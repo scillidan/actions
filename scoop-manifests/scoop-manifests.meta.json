@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-10T12:50:39Z",
+  "generated": "2026-12-13T11:31:56Z",
   "buckets": {
     "main": {
       "url": "https://github.com/ScoopInstaller/Main",
-      "added": 1609,
+      "added": 1622,
       "deprecated": 40,
       "archived": 51,
       "broken_home": 16,
@@ -11,7 +11,7 @@
     },
     "extras": {
       "url": "https://github.com/ScoopInstaller/Extras",
-      "added": 2138,
+      "added": 2139,
       "deprecated": 70,
       "archived": 98,
       "broken_home": 69,

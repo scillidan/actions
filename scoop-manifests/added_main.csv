@@ -1,4 +1,17 @@
 name,added_date,description
+alterx,2026-12-13,Fast and customizable subdomain wordlist generator using DSL
+chaos-client,2026-12-13,Go client to communicate with Chaos DB API
+droid-cli,2026-12-13,Factory's terminal-based AI coding agent
+opencodex,2026-12-13,Universal provider proxy for OpenAI Codex and Claude Code
+simple-acme,2026-12-13,A Simple ACME Client (fork of win-acme)
+subfinder,2026-12-13,Fast passive subdomain enumeration tool
+dnsx,2026-12-12,Fast and multi-purpose DNS toolkit
+mitos,2026-12-12,A fast and minimal modal text editor.
+moltis,2026-12-12,"Self-hosted AI assistant with a command-line interface, persistent memory and support for multiple model providers."
+nsh,2026-12-12,Command-line tools and runtimes for building Native Shell apps with TSX and Rust.
+readeck,2026-12-12,"Self-hosted bookmark manager for saving and reading web articles, images and videos."
+vestige,2026-12-12,A local-first guardrail and causal memory ledger for AI coding agents.
+zword,2026-12-12,The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.
 caesium-clt,2026-12-07,"Compress and convert JPEG, PNG and WebP images from the command line."
 dysk,2026-12-07,"A utility for listing filesystems, with customizable columns, filtering, and sorting."
 unity-cli,2026-12-06,Official standalone command-line tool for installing and managing Unity Editors and modules from a terminal.
@@ -172,7 +185,7 @@ beads,2026-06-14,"Distributed graph issue tracker for AI agents, powered by Dolt
 bencher,2026-06-14,A continuous benchmarking tool that tracks benchmark results over time and catches performance regressions in CI.
 fff,2026-06-14,"The fastest and the most accurate file search toolkit for AI agents, Neovim, Rust, C, and NodeJS."
 llamafile,2026-06-14,Distribute and run LLMs with a single file.
-rclip,2026-06-14,AI-Powered Semantic Photo Search for the Command Line.
+rclip,2026-06-14,"grep for images – local, offline image search for the terminal"
 wash,2026-06-14,"Wasm Shell (wash) is the comprehensive command-line tool for developing, building, and publishing WebAssembly components."
 bttf,2026-06-11,"A command line tool for datetime arithmetic, parsing, formatting and more."
 infracost,2026-06-11,"A CLI tool that estimates cloud costs from infrastructure as code such as Terraform, Terragrunt, and CloudFormation."
