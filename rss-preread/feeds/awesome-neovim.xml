@@ -2,8 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>awesome-neovim: New Plugins</title>
   <id>urn:rss-preread:awesome-neovim</id>
-  <updated>2026-12-12T10:56:39Z</updated>
+  <updated>2026-12-13T05:59:47Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/awesome-neovim.xml" />
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/727a297b6bf58c71b95d6a3b3ce5bf5e37004289#https://github.com/MikeClintonAI/zeroshot.nvim</id>
+    <title>MikeClintonAI/zeroshot.nvim</title>
+    <link href="https://github.com/MikeClintonAI/zeroshot.nvim" />
+    <updated>2026-12-13T05:59:47Z</updated>
+    <summary type="html">Rewrite visual selections in place using 996 tone and style presets (ZeroShot writing lenses) via Telescope, `fzf-lua`, or `vim.ui.select`, with optional local Ollama support.</summary>
+  </entry>
   <entry>
     <id>https://github.com/rockerBOO/awesome-neovim/commit/13fccf64b9e49f516e8a756f4cf69e8aacff6a8a#https://github.com/therestlesscat/agent-review.nvim</id>
     <title>therestlesscat/agent-review.nvim</title>
