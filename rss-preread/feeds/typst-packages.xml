@@ -2,8 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Typst Universe: New Packages</title>
   <id>urn:rss-preread:typst-packages</id>
-  <updated>2026-12-11T11:01:34Z</updated>
+  <updated>2026-12-14T09:43:10Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/typst-packages.xml" />
+  <entry>
+    <id>https://github.com/typst/packages/commit/e9bf8e43a9946bbc62c5a9c76f054d398ee006b8</id>
+    <title>jovial-jmis</title>
+    <link href="https://typst.app/universe/package/jovial-jmis/" />
+    <updated>2026-12-14T09:43:10Z</updated>
+  </entry>
+  <entry>
+    <id>https://github.com/typst/packages/commit/eacc74481e337c85997a1ce35684f4a654bc3d44</id>
+    <title>semi-report</title>
+    <link href="https://typst.app/universe/package/semi-report/" />
+    <updated>2026-12-14T09:04:41Z</updated>
+  </entry>
   <entry>
     <id>https://github.com/typst/packages/commit/ab3fd551d6681c9170fc4e25711f377db87d7b02</id>
     <title>checkmate-me</title>

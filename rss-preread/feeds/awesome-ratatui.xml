@@ -2,8 +2,99 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>awesome-ratatui: New Additions</title>
   <id>urn:rss-preread:awesome-ratatui</id>
-  <updated>2026-12-11T04:31:07Z</updated>
+  <updated>2026-12-13T19:58:59Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/awesome-ratatui.xml" />
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/9881bf61c1dfc43e49c6644e10c759ac40f3eaa0</id>
+    <title>hark</title>
+    <link href="https://github.com/junaydirfan/hark" />
+    <updated>2026-12-13T19:58:59Z</updated>
+    <summary type="html">hark (https://github.com/junaydirfan/hark): a terminal podcast player built with ratatui, for any public RSS feed, with its own audio engine (symphonia + Sonic + cpal). I maintain it.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/9a36c2ae1a7b082d748578b6839860ce651ad057</id>
+    <title>trill</title>
+    <link href="https://github.com/junaydirfan/trill" />
+    <updated>2026-12-13T19:58:48Z</updated>
+    <summary type="html">trill (https://github.com/junaydirfan/trill): a Spotify client built with ratatui that plays through Spotify's own player (Soloist). I maintain it.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/557fb91ab291437165ceb859951f579ae24249ef</id>
+    <title>Texo</title>
+    <link href="https://github.com/hexaquarks/texo" />
+    <updated>2026-12-13T19:56:47Z</updated>
+    <summary type="html">I built Texo to edit LaTeX resumes and preview the PDF side by side in the terminal. Its optional AI assistant can help tailor a resume to a job description.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/aa4864cc4cba6e55149d6a78ee6e8c13dd5244b3</id>
+    <title>matrix-rat</title>
+    <link href="https://github.com/tylerstyle/matrix-rat" />
+    <updated>2026-12-13T19:56:15Z</updated>
+    <summary type="html">A mouse-friendly, end-to-end encrypted Matrix client for the terminal, built with Ratatui. The browser app is the same Ratatui UI, drawn by Ratzilla; you can try it without an account in the demo: https://tergelius.de/matrix-rat/app/?demo</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/cc7607989cf2e3741933b4d55aafb9937592d5e9</id>
+    <title>oXySol</title>
+    <link href="https://github.com/beoArcha/oXyFlow.Solitaire" />
+    <updated>2026-12-13T19:53:01Z</updated>
+    <summary type="html">A solitaire collection for the terminal with Klondike, Spider, FreeCell, Pyramid and more, playable by keyboard or mouse. I maintain it and build it largely with AI assistance.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/0003d71447257bbe933555ec9514887bf2a29887</id>
+    <title>datui</title>
+    <link href="https://github.com/ratatui/awesome-ratatui/commit/0003d71447257bbe933555ec9514887bf2a29887" />
+    <updated>2026-12-13T19:52:12Z</updated>
+    <summary type="html">datui is a Ratatui application for browsing, querying, and charting tabular data in the terminal. It supports local files and partitioned Parquet on S3. The project currently has 140 GitHub stars, and its README.md include a demo and installation instructions.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/97f322e06752e667eef5e153be3fa107ec36adbb</id>
+    <title>agent-monitor</title>
+    <link href="https://github.com/danielfnfaria/agent-monitor_rust" />
+    <updated>2026-12-13T19:48:50Z</updated>
+    <summary type="html">Adds [agent-monitor](https://github.com/danielfnfaria/agent-monitor_rust) under **Apps → AI and Agents** (alphabetically between `agent-console` and `amtr`).</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/90b1f0fb55b7d49907aec55c8c63c8b9b24daa6a</id>
+    <title>Monospace</title>
+    <link href="https://github.com/andresmoschini/monospace" />
+    <updated>2026-12-13T19:47:54Z</updated>
+    <summary type="html">I've long been a fan of Monodraw — and going further back, the line-drawing tool in the old DOS Professional Write (PW) — so I started building a cross-platform ASCII and Unicode diagram editor for the terminal using Ratatui (`ratatui-core`, `ratatui-widgets`, `ratatui-crossterm`, `rat-widget`, and `rat-salsa`). Boxes, lines, and connectors draw into the same buffer: crossing strokes compose into junctions, adjacent boxes share borders, and connectors route themselves orthogonally and stay attached when shapes move. Diagrams are stored as JSON and exported as plain text so they diff cleanly with `git diff` and drop straight into a Markdown fence. It's still early and intentionally small in scope, developed in the open (`cargo install monospace`), and I'd love feedback from folks who try it.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/5b3c7975b143c77d389c2c003112c7c7f4d384c6</id>
+    <title>carrel</title>
+    <link href="https://github.com/VaHughes/carrel" />
+    <updated>2026-12-13T19:47:21Z</updated>
+    <summary type="html">A terminal markdown reader built on ratatui (a reader, not an editor). Running `carrel` with no arguments lists the markdown files around you; `carrel FILE` opens one. Search matches are stored as byte offsets into the text, so they stay put when the terminal resizes. It renders tables (as cards when narrow), syntax-highlighted code, footnotes, and mermaid and LaTeX as text art; links, headings and fold markers are clickable; and it works as a pager (`git config core.pager carrel`). Linux and macOS binaries, Homebrew, Fedora COPR, crates.io.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/9003a29d75183f62dd2a9e0e5ff24f9158f327c3</id>
+    <title>nfd2nfc</title>
+    <link href="https://github.com/ratatui/awesome-ratatui/commit/9003a29d75183f62dd2a9e0e5ff24f9158f327c3" />
+    <updated>2026-12-13T19:42:45Z</updated>
+    <summary type="html">Adds nfd2nfc, a macOS tool that watches folders and converts NFD (decomposed) filenames to NFC in the background, so Korean, Japanese, and accented names stay intact on Windows, Linux, and Git. The Ratatui TUI lets you manage watched folders, view service logs, and convert folders manually.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/8e0fdc2370b0ad55ed4a5d0aebd5d29ed97da919</id>
+    <title>Reformed Agent</title>
+    <link href="https://github.com/yungSNAT/reformed-agent" />
+    <updated>2026-12-13T19:42:12Z</updated>
+    <summary type="html">Reformed Agent is a Rust port of Hermes Agent that runs without Python or Node.js. Its terminal UI is built on Ratatui 0.30 ([`crates/hermes-cli/src/tui`](https://github.com/yungSNAT/reformed-agent/tree/main/crates/hermes-cli/src/tui)). Added to AI and Agents in alphabetical order.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/11c1e67df4e6dbd417ca33a4b8c2d0153e26b507</id>
+    <title>LangSpan</title>
+    <link href="https://github.com/Langspan/LangSpan.dev" />
+    <updated>2026-12-13T19:39:59Z</updated>
+    <summary type="html">A terminal interface for coordinating Claude Code and Codex agents in one Git checkout.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/81542c82bf5ba9d11953901d7240d2dc4319c213</id>
+    <title>glab-tui</title>
+    <link href="https://github.com/rcieri/glab-tui" />
+    <updated>2026-12-13T19:39:08Z</updated>
+    <summary type="html">A Rust/Ratatui terminal UI for GitLab and GitHub built on top of `glab` and `gh`. Browse and manage issues, merge/pull requests, CI pipelines, runners, and releases with a unified inspector, visual select mode, and bulk editing.</summary>
+  </entry>
   <entry>
     <id>https://github.com/ratatui/awesome-ratatui/commit/a78f6b29134311bed6179284f812e88c31e37772</id>
     <title>detect-terminal</title>
