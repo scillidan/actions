@@ -2,8 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Typst Universe: New Packages</title>
   <id>urn:rss-preread:typst-packages</id>
-  <updated>2026-12-14T09:43:10Z</updated>
+  <updated>2026-12-15T15:01:20Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/typst-packages.xml" />
+  <entry>
+    <id>https://github.com/typst/packages/commit/ae61c18684483d8d3e3a1acd3fff0d79aec9c31b</id>
+    <title>crisp-econ</title>
+    <link href="https://typst.app/universe/package/crisp-econ/" />
+    <updated>2026-12-15T15:01:20Z</updated>
+  </entry>
+  <entry>
+    <id>https://github.com/typst/packages/commit/a492012bd518dbadec2aa4e9e6617f8b31c4f1bf</id>
+    <title>fleuron</title>
+    <link href="https://typst.app/universe/package/fleuron/" />
+    <updated>2026-12-15T14:48:03Z</updated>
+  </entry>
+  <entry>
+    <id>https://github.com/typst/packages/commit/d268a43337cd807094dfcdb4fde34fb787a12899</id>
+    <title>flowchastic</title>
+    <link href="https://typst.app/universe/package/flowchastic/" />
+    <updated>2026-12-15T14:45:23Z</updated>
+  </entry>
+  <entry>
+    <id>https://github.com/typst/packages/commit/2033b39412a2c9bf891fb36c8e8a47e17ff610ac</id>
+    <title>smooth-pandoc</title>
+    <link href="https://typst.app/universe/package/smooth-pandoc/" />
+    <updated>2026-12-15T14:45:14Z</updated>
+  </entry>
   <entry>
     <id>https://github.com/typst/packages/commit/e9bf8e43a9946bbc62c5a9c76f054d398ee006b8</id>
     <title>jovial-jmis</title>
