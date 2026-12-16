@@ -1,5 +1,4 @@
 bucket,name,broken_home,description
-extras,alldup,https://alldup.de,Duplicate file remover
 extras,altair,https://altair.sirmuel.design,Feature-rich GraphQL Client
 extras,asuite,http://www.salvadorsoftware.com/asuite,Portable applications launcher
 extras,bloop,https://bloop.ai,"A code-search engine that uses GPT-4 to answer questions about your code. Search both your local and remote repositories with natural language, regex and filtered queries."
@@ -18,8 +17,10 @@ extras,glogg,https://glogg.bonnefon.org,"A fast, advanced log explorer"
 extras,gridea,https://gridea.dev/en/,A static blog writing client
 extras,hammultiplayer,http://hammultiplayer.org,Small and portable Multi-Medias Player.
 extras,harmony,https://getharmony.xyz/,Music player with a sleek UI
+extras,hibit-startup-manager,https://www.hibitsoft.ir/StartupManager.html,Manage applications that are loaded automatically when Windows starts up.
+extras,hibit-system-information,https://www.hibitsoft.ir/SystemInformation.html,Show detailed information about the configuration of your computer.
+extras,hibit-uninstaller,https://www.hibitsoft.ir/Uninstaller.html,"Completely uninstall stubborn software, windows apps & browser extension."
 extras,hxd,https://mh-nexus.de/en/hxd/,Hex and Disk Editor
-extras,lili,https://www.linuxliveusb.com,"LiLi creates portable, bootable and virtualized USB stick running Linux."
 extras,liteide,http://liteide.org,"Simple, open source, cross-platform Go IDE"
 extras,lunarvim,https://www.lunarvim.org/,"Lunarvim is a community-driven framework for neovim, written in lua. It is a full-featured IDE, with a focus on simplicity and ease of use."
 extras,manifold,https://manifold.net/,"Parallel GIS, ETL, data science and DBMS tool"
@@ -32,53 +33,55 @@ extras,openelement,https://openelement.uk/,A website editor that lets you have t
 extras,oranda,https://opensource.axo.dev/oranda/,Generate beautiful landing pages for your developer tools
 extras,oras,https://oras.land/cli/,OCI Registry As Storage (ORAS) is the de facto tool for working with OCI Artifacts that are stored in an OCI Registry
 extras,picotorrent,https://picotorrent.org,"A tiny, hackable BitTorrent client with low memory usage, high performance and a native user interface."
+extras,pipp,https://web.archive.org/web/20230604160403/https://sites.google.com/site/astropipp/home,An application designed for pre-processing planetary images before stacking them with image stacking software such as Registax.
 extras,potplayer,https://potplayer.daum.net,Highly customizable media player
 extras,privatezilla,https://www.builtbybel.com/ms-apps/privatezilla,Security and privacy checker for Windows 10
 extras,qmk-toolbox,https://qmk.fm/toolbox/,Toolbox to flash and manage keyboards running the QMK firmware.
 extras,quassel,https://quassel-irc.org,"Modern, cross-platform, distributed IRC client based on the Qt framework."
 extras,quickclipboard,https://quickclipboard.cn/en,"Efficient clipboard management tool with support for text, images, and file history."
-extras,rclone-manager,https://zarestia-dev.github.io/rclone-manager/,"A powerful, cross-platform GUI for managing Rclone remotes with style and ease."
 extras,reasonix-desktop,https://reasonix.io,"Reasonix Desktop, official GUI for Reasonix, a DeepSeek-native AI coding agent built to reduce API costs through aggressive context caching."
+extras,registry-finder,https://registry-finder.com/,Registry Finder is an improved replacement for the built-in Windows registry editor
 extras,ripme,https://github.com/ripmeapp2/ripme,Downloads image albums from various websites in bulk.
 extras,ryzen-controller,https://ryzencontroller.com/,Utility for tweaking AMD Ryzen laptops.
-extras,safebrowser,https://github.com/maidsafe/safe_browser,SAFE Browser Application
 extras,sidekick-browser,https://www.meetsidekick.com/,"A work browser that is focused on productivity, speed, and security."
 extras,sikulix,https://sikulix.github.io/,Visual Automation and Testing
 extras,simple-dnscrypt,https://simplednscrypt.org/,An easy to use GUI for dnscrypt-proxy
+extras,snipaste,https://www.snipaste.com/,"A snipping tool, which allows you to pin the screenshot back onto the screen."
 extras,snitch,https://aixisstudio.github.io/Snitch/,Open-source application firewall and network observer with Sigma rules
 extras,spytify,https://jwallet.github.io/spy-spotify/overview.html,Records Spotify while it plays without ads.
 extras,strokesplus,https://www.strokesplus.com,Mouse gesture recognition utility for Windows which allows you to create powerful mouse gestures that save you time.
 extras,svcat,https://svc-cat.io/,Service Catalog lets you provision cloud services directly from the comfort of native Kubernetes tooling.
-extras,tagscanner,https://www.xdlab.ru/en/,TagScanner is a powerful tool for organizing and managing your music collection.
 extras,taskbarx,https://chrisandriessen.nl/taskbarx,Center Windows taskbar icons with a variety of animations and options.
 extras,trojita,http://trojita.flaska.net/,IMAP e-mail client with lightweight GUI
 extras,tusk,https://klaussinani.tech/tusk/,Refined Evernote desktop app
 extras,ubports-installer,https://ubuntu-touch.io//ubuntu-touch.io,A friendly cross-platform Installer for Ubuntu Touch.
 extras,uget,https://ugetdm.com/,Open source download manager.
+extras,vapoursyntheditor,https://bitbucket.org/mystery_keeper/vapoursynth-editor/,An editor for editing and previewing VapourSynth scripts
 extras,vcredist2005,https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads,Microsoft Visual C++ Redistributable for Visual Studio 2005.
 extras,vcredist2008,https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads,Microsoft Visual C++ Redistributable for Visual Studio 2008.
 extras,vcredist2010,https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads,Microsoft Visual C++ Redistributable for Visual Studio 2010
 extras,vcredist2012,https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads,Microsoft Visual C++ Redistributable for Visual Studio 2012.
 extras,vcredist2013,https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads,Microsoft Visual C++ Redistributable for Visual Studio 2013.
+extras,visual-arm-emulator,https://salmanarif.bitbucket.io/visual/index.html,A highly visual ARM emulator
 extras,vitrite,http://www.vanmiddlesworth.org/vitrite/,Configures the level of transparency for almost any visible window.
+extras,webcopy,https://www.cyotek.com/cyotek-webcopy,Copy websites locally for offline browsing.
 extras,webpicmd,https://docs.microsoft.com/en-us/iis/install/web-platform-installer,A little tool for deploying your favorite open-source web applications and all the necessary platform components required to get you up and running quickly and seamlessly.
 extras,wexond,https://wexond.net,"A privacy-focused, extensible and beautiful web browser"
-extras,wizfile,https://antibody-software.com/wizfile/,An extremely fast file finder
-extras,wizmouse,https://antibody-software.com/wizmouse,Mouse enhancement utility that makes mouse wheel work on the window currently under the mouse pointer.
-extras,wiztree,https://www.diskanalyzer.com,A hard drive disk space analyser that finds the files and folders using the most space.
 extras,yubikey-piv-manager,https://developers.yubico.com/yubikey-piv-manager/,Graphical application for configuring a PIV-enabled YubiKey.
 extras,zeronet,https://zeronet.io/,Decentralized websites using Bitcoin crypto and BitTorrent network
 main,aptos-cli,https://aptosnetwork.com,Aptos is a layer 1 blockchain built to support the widespread use of blockchain through better technology and user experience. (CLI)
 main,byenow,https://iobureau.com/byenow/,Utility for folder removal
 main,dmg2img,https://web.archive.org/web/20260614071249id_/http://vu1tur.eu.org/tools/,Converts DMG image file to IMG.
+main,freepascal,https://www.freepascal.org,Professional Pascal compiler.
 main,hygen,https://www.hygen.io,The scalable code generator that saves you time
 main,kubeval,https://kubeval.instrumenta.dev,Kubernetes resource files linter
 main,lean-cli,https://leancloud.cn/docs/leanengine_cli.html,LeanEngine Command Line Tool
+main,pdftk,https://www.pdflabs.com/tools/pdftk-server/,A command-line tool for working with PDFs.
 main,pik,https://crates.io/crates/pik,A interactive tool that helps to find and kill process.
 main,plow,https://deepwiki.com/six-ddc/plow,A high-performance HTTP benchmarking tool that includes a real-time web UI and terminal display.
 main,postgrest,https://postgrest.org,REST API for any Postgres database
+main,procyon,https://bitbucket.org/mstrobel/procyon/,Java decompiler
 main,puppet-agent,https://puppetlabs.com,An open-core software configuration management tool.
-main,r,https://www.r-project.org,A free software environment for statistical computing and graphics.
 main,reasonix,https://reasonix.io,"Reasonix CLI, official CLI for Reasonix, a DeepSeek-native AI coding agent built to reduce API costs through aggressive context caching."
 main,sentinel,https://www.hashicorp.com/sentinel,"An embeddable policy as code framework to enable fine-grained, logic-based policy decisions."
 main,x265,https://www.x265.org,Encodes video or images into an H.265 / HEVC bitstream.

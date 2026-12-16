@@ -1,4 +1,5 @@
 bucket,name,latest_update,description
+extras,hourglass,2021-12-13,The simple countdown timer for Windows
 extras,soundnode,2021-12-07,SoundCloud desktop application
 extras,openface,2021-12-05,Facial behavior analysis toolkit
 extras,pcem,2021-11-28,An IBM PC compatibles emulator for Windows and Linux that specializes in running old os and software
@@ -223,6 +224,7 @@ extras,pocketsphinx,2019-07-28,"Lightweight speech recognition engine, specifica
 extras,sphinxtrain,2019-07-28,Open source acoustic model trainer.
 extras,sandman,2019-07-23,An application built with late night developers in mind.
 extras,markn,2019-02-07,Lightweight markdown viewer.
+main,diffutils,2021-12-13,A package of several programs related to finding differences between files
 main,prowiz,2021-12-08,Amiga music ripper
 main,sndcpy,2021-12-01,"Android audio forwarding (scrcpy, but for audio)"
 main,qr,2021-11-30,A command line for generating QR-code from console.

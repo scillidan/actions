@@ -1,4 +1,6 @@
 name,added_date,description
+zxc,2026-12-16,Asymmetric lossless compressor built for fast decompression
+weavon,2026-12-14,"A fast, single-binary document converter and publishing tool."
 alterx,2026-12-13,Fast and customizable subdomain wordlist generator using DSL
 chaos-client,2026-12-13,Go client to communicate with Chaos DB API
 droid-cli,2026-12-13,Factory's terminal-based AI coding agent
@@ -137,7 +139,6 @@ evernote-backup,2026-08-10,Backup & export all Evernote notes and notebooks
 gickup,2026-08-10,A tool that allows you to clone/mirror repositories from one host to another.
 atlas,2026-08-08,A language-agnostic tool for managing and migrating database schemas using modern DevOps principles.
 atlas-community,2026-08-08,A language-agnostic tool for managing and migrating database schemas using modern DevOps principles (Community Edition).
-druk,2026-08-08,"Terminal code editor with a file tree, tabs, search, git integration and syntax highlighting."
 mina-sshd,2026-08-08,A 100% pure java library to support the SSH protocols on both the client and server side.
 mcp-toolbox,2026-08-07,"MCP server that connects AI agents, IDEs and applications directly to databases."
 hayabusa,2026-08-06,Sigma-based threat hunting and fast forensics timeline generator for Windows event logs.
@@ -196,7 +197,6 @@ elinks,2026-06-05,Fork of elinks. ELinks is an advanced and well-established fea
 gmic-cli,2026-06-05,A full-featured open-source framework for digital image processing.
 microsoft-coreutils,2026-06-05,"A Microsoft-maintained build of uutils/coreutils, uutils/findutils."
 microsoft-coreutils-lean,2026-06-05,"A Microsoft-maintained build of uutils/coreutils, uutils/findutils."
-tabby-agent,2026-06-05,Self-hosted AI coding assistant.
 trdsql,2026-06-05,"CLI tool that can execute SQL queries on CSV, LTSV, JSON, YAML and TBLN. Can output to various formats."
 vsd,2026-06-05,A command-line utility for downloading streams from DASH .mpd manifests and HLS .m3u8 playlists.
 websocat,2026-06-05,"Command-line client for WebSockets, like netcat (or curl) for ws:// with advanced socat-like functions."
@@ -306,7 +306,6 @@ port-kill-console,2026-03-08,Port Kill helps you find and free ports and caches 
 g,2026-03-05,A command-line tool that provides convenient management and switching of multiple versions of the Go environment.
 ipatool,2026-03-03,A command line tool that allows searching and downloading app packages (known as ipa files) from the iOS App Store.
 llmfit,2026-03-03,"A terminal tool that right-sizes LLM models to your system's RAM, CPU, and GPU."
-openfang,2026-03-03,Open-source Agent Operating System.
 sshpass,2026-03-03,Windows version of sshpass - noninteractive ssh password provider
 vencord-installer-cli,2026-03-03,"A CLI tool for installing Vencord, a Discord client mod"
 leaf,2026-02-27,A versatile and efficient proxy framework.
@@ -866,7 +865,6 @@ sourcegraph-cli,2021-11-30,Command line interface to Sourcegraph
 diffsitter,2021-11-29,A tree-sitter based AST difftool to get meaningful semantic diffs
 get-iplayer,2021-11-26,Utility for downloading TV and radio programmes from BBC iPlayer and BBC Sounds
 offlineinsiderenroll,2021-11-24,A script to enable access to the Windows Insider Program on machines not signed in with Microsoft Account
-freepascal,2021-11-23,Professional Pascal compiler.
 mingw-winlibs,2021-11-23,GNU Compiler Collection (WinLibs build)
 ryzenadj,2021-11-21,Adjust power management settings for Mobile Raven Ridge Ryzen Processors
 tectonic,2021-11-20,"Tectonic is a modernized, complete, self-contained TeX/LaTeX engine, powered by XeTeX and TeXLive."
@@ -1097,7 +1095,6 @@ puppet-bolt,2020-01-14,Orchestration and agentless IT automation
 racket-minimal,2020-01-13,"Minimal Racket installation, without DrRacket/docs"
 broot,2020-01-12,A new way to see and navigate directory trees
 gobuster,2020-01-06,"A tool to brute-force URIs, DNS subdomains or Virtual Host names"
-procyon,2020-01-06,Java decompiler
 hexed,2020-01-03,Console-based hex editor
 isx,2020-01-03,InstallShield installer extractor. Continuation of 'ISXUnpack'.
 jojodiff,2020-01-03,Binary file diff utility
@@ -1310,7 +1307,6 @@ datamash,2019-04-22,"GNU datamash is a command-line program which performs basic
 ddev,2019-04-22,An open source tool that makes it simple to get local PHP development environments up and running in minutes
 deno,2019-04-22,A secure runtime for JavaScript and TypeScript
 dep,2019-04-22,Go dependency management tool
-diffutils,2019-04-22,A package of several programs related to finding differences between files
 digdag,2019-04-22,"A simple, open source, multi-cloud workflow engine that helps you to build, run, schedule, and monitor complex pipelines of tasks"
 direnv,2019-04-22,load or unload environment variables depending on the current directory
 dirhash,2019-04-22,DirHash is a Windows console program that computes the hash of a given directory content or a single file
@@ -1530,6 +1526,7 @@ qaac,2019-04-22,A command line AAC/ALAC encoder frontend based on Apple encoder.
 qemu,2019-04-22,A generic and open source machine emulator and virtualizer.
 qpdf,2019-04-22,"A command-line program that does structural, content-preserving transformations on PDF files."
 qrencode,2019-04-22,Encode input data in a QR Code symbol
+r,2019-04-22,A free software environment for statistical computing and graphics.
 racket,2019-04-22,"A general-purpose, feature-rich programming language developed from Scheme Lisp, also the family of the core language and its dialects. It includes an extensive macro system for creating and implementing language constructs and dialects; eventspaces and custodians for resource management; units, modules and classes for programming in the large; paritial continuation; the first contract system for higher-order functions, and more."
 radare2,2019-04-22,UNIX-like reverse engineering framework and command-line toolset
 rclone,2019-04-22,Sync files and directories to and from multiple cloud / FTP / HTTP hosters.

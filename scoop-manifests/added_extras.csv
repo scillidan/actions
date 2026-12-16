@@ -293,7 +293,7 @@ kmonad,2025-11-26,An advanced keyboard manager
 fladder,2025-11-22,A simple Jellyfin frontend built on top of Flutter.
 serverbox,2025-11-22,ServerBox - server status & toolbox
 cc-switch,2025-11-21,A desktop all-in-one assistant tool for AI coding agents.
-everywhere,2025-11-21,"A context-aware AI assistant for your desktop. Ready to respond intelligently, seamlessly integrating multiple LLMs and MCP tools."
+everywhere,2025-11-21,"On-screen aware AI assistant for your desktop. Uses current app context, multiple LLMs, and MCP tools to help you act across apps."
 proxypin,2025-11-21,"Open-source, free HTTP(S) traffic capture tool."
 deltapatcher,2025-11-20,GUI software for creating and applying xdelta patches
 tsshd,2025-11-20,A UDP-based SSH server with roaming support.
@@ -307,6 +307,7 @@ yaak,2025-10-24,"A fast, privacy-first API client for REST, GraphQL, SSE, WebSoc
 git-cola,2025-10-21,"A highly-caffeinated, powerful, and intuitive graphical user interface for Git"
 handy,2025-10-20,"A free, open source, and extensible speech-to-text application that works completely offline."
 symlinker,2025-10-20,"GUI for creating symbolic links, hard links, and directory junctions on Windows."
+rclone-manager,2025-10-18,"A powerful, cross-platform GUI for managing Rclone remotes with style and ease."
 seelen-ui,2025-10-18,Seelen UI is a fully customizable desktop environment for Windows 10/11.
 pdfgear,2025-10-16,"A free, cross-platform PDF application that allows you to read, edit, convert, and merge documents across devices without requiring registration."
 winutil,2025-10-14,"Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates."
@@ -834,9 +835,6 @@ wxdfast,2022-09-12,Multithreaded download manager
 openlens,2022-09-10,build of the open source portion of Lens
 restish,2022-09-10,Restish is a CLI for interacting with REST-ish HTTP APIs with some nice features built-in
 contour,2022-09-09,Modern C++ Terminal Emulator
-hibit-startup-manager,2022-09-09,Manage applications that are loaded automatically when Windows starts up.
-hibit-system-information,2022-09-09,Show detailed information about the configuration of your computer.
-hibit-uninstaller,2022-09-09,"Completely uninstall stubborn software, windows apps & browser extension."
 nheko,2022-09-09,Desktop client for Matrix using Qt and C++17.
 sd-card-formatter,2022-09-08,"The SD Memory Card Formatter formats SD Memory Card, SDHC Memory Card and SDXC Memory Card (respectively SD/SDHC/SDXC Cards) complying with the SD File System Specification created by the SD Association (SDA)."
 umlet,2022-09-05,Free UML Tool for Fast UML Diagrams
@@ -1139,7 +1137,6 @@ win11dragdroptaskbarfix,2022-01-11,Fixes the missing 'Drag & Drop to the Taskbar
 firemin,2022-01-10,Utility to reduce the memory usage of Firefox or other browsers
 modernflyouts,2022-01-10,"A replacement for the built-in audio flyout UI, with a Modern Fluent Design."
 openvpn-connect,2022-01-10,A flexible virtual private network (VPN) solution to secure data communications.
-registry-finder,2022-01-10,Registry Finder is an improved replacement for the built-in Windows registry editor
 wavebox-classic,2022-01-10,"Bring all your web communication tools together for faster, smarter working."
 yaffplayer,2022-01-10,A simple video player based on FFmpeg libraries.
 imdone,2022-01-09,Simple and powerful kanban board built on top of plain text markdown files or code.
@@ -1225,7 +1222,6 @@ vcredist2022,2021-12-14,Microsoft Visual C++ Redistributable for Visual Studio 2
 free-manga-downloader2,2021-12-13,"Active fork of Free Manga Downloader, an application for managing and downloading manga from various websites."
 pidgin,2021-12-13,"Universal instant messaging program supporting AIM, ICQ, Google Talk, Jabber/XMPP, MSN Messenger, Yahoo!, Bonjour, Gadu-Gadu, IRC, MXit, Novell GroupWise Messenger, Lotus Sametime, SILC, SIMPLE, MySpaceIM, and Zephyr"
 pyzo,2021-12-13,The Interactive editor for scientific Python
-webcopy,2021-12-13,Copy websites locally for offline browsing.
 eclipse-embedcpp,2021-12-08,Eclipse IDE for Embedded C and C++ Developers
 mucommander,2021-12-08,Dual-pane file manager
 gopher360,2021-12-06,App to turn a controller into a mouse and keyboard
@@ -1435,6 +1431,7 @@ tftpd,2020-03-21,"Lightweight multi-threaded TFTP, DNS, SNTP, SYSLOG and DHCP se
 fsresizer,2020-03-18,An image converter and renaming tool
 color-cop,2020-03-06,Multi-purpose color picker for web designers and programmers
 azure-iot-explorer,2020-03-05,Azure IoT devices manager
+wizmouse,2020-03-05,Mouse enhancement utility that makes mouse wheel work on the window currently under the mouse pointer.
 picpick,2020-03-01,"A full-featured screen capture tool, intuitive image editor, color picker and more"
 fileoptimizer,2020-02-21,Lossless file size reduction utility
 instant-eyedropper,2020-02-21,Color picker and detection tool.
@@ -1469,6 +1466,7 @@ tern-subtitle-file-translator,2020-01-17,.srt .ass .vtt file translator
 xournalpp,2020-01-17,A handwriting notetaking software with PDF annotation support
 openoffice,2020-01-10,"Office software suite for word processing, spreadsheets, presentations, graphics, databases and more"
 aimp,2020-01-07,Audio player
+alldup,2020-01-07,Duplicate file remover
 q-dir,2020-01-07,A quad window file manager based on Windows File Explorer
 winscan2pdf,2020-01-07,Documents to PDF scanner
 age,2020-01-04,"A simple, modern and secure encryption tool with small explicit keys, no config options, and UNIX-style composability."
@@ -1482,7 +1480,6 @@ gedit,2019-12-23,A powerful general purpose text editor
 ngspice,2019-12-23,SPICE simulator for electric and electronic circuits
 qalculate,2019-12-21,Multi-purpose calculator
 chk,2019-12-20,GUI hash tool
-hourglass,2019-12-17,The simple countdown timer for Windows
 inky,2019-12-17,An editor for ink: inkle's narrative scripting language
 yapa,2019-12-14,A minimalistic desktop timer app for Pomodoro Technique users
 manictime,2019-12-09,A time tracking software
@@ -1575,6 +1572,7 @@ mypaint,2019-09-01,A simple drawing and painting program that works well with Wa
 color-sustainer,2019-08-25,An ICC profile enforcer.
 cpkeeper,2019-08-25,Apply and lock ICC profile files to keep monitors calibration even while running or quitting 3D fullscreen applications.
 onionshare,2019-08-25,Securely and anonymously send and receive files.
+wizfile,2019-08-25,An extremely fast file finder
 kubebox,2019-08-24,Terminal and Web console for Kubernetes.
 tinytask,2019-08-21,Windows automation app for recording and repeating actions.
 testmace,2019-08-16,A simple but powerful tool for API automation testing.
@@ -1669,6 +1667,7 @@ praat,2019-05-09,The scientific analysis of speech in phonetics
 listen1desktop,2019-05-07,One for all free music in China
 msbuild-structured-log-viewer,2019-05-06,"A logger for MSBuild that records a structured representation of executed targets, tasks, property and item values."
 streamlabs-chatbot,2019-05-06,Open Broadcaster Software for Gamers
+tagscanner,2019-05-06,TagScanner is a powerful tool for organizing and managing your music collection.
 i2pd,2019-05-03,End-to-End encrypted and anonymous Internet
 islc,2019-05-03,Utility that will monitor and clear the memory standby list when it is > 1000mb (1gb).
 marktext,2019-05-03,A simple and elegant markdown editor
@@ -1677,7 +1676,6 @@ ffqueue,2019-04-29,(Yet another) graphical user interface for FFMpeg with compre
 freecad,2019-04-29,A free and open-source multi-platform parametric 3D modeler.
 listary,2019-04-29,A revolutionary search utility.
 pritunl-client,2019-04-29,OpenVPN Client
-pipp,2019-04-28,An application designed for pre-processing planetary images before stacking them with image stacking software such as Registax.
 celestia,2019-04-21,Real-time 3D visualization of space
 windowsspyblocker,2019-04-20,Block spying and tracking on Windows
 gmkvextractgui,2019-04-17,A GUI for mkvextract utility (part of MKVToolNix) which incorporates most (if not all) functionality of mkvextract and mkvinfo utilities.
@@ -2052,7 +2050,6 @@ skaffold,2019-01-14,A command line tool that facilitates continuous development 
 slack,2019-01-14,Collaboration software
 smartty,2019-01-14,"Multi-tabbed SSH client that supports X11, copying files and directories with SCP on-the-fly and editing files in-place."
 snaketail,2019-01-14,A Windows tail utility for monitoring growing text log files.
-snipaste,2019-01-14,"A snipping tool, which allows you to pin the screenshot back onto the screen."
 soapui,2019-01-14,A functional testing solution for APIs and web services.
 soulseekqt,2019-01-14,File sharing network.
 sourcetree,2019-01-14,Simple and powerful Git GUI
@@ -2119,6 +2116,7 @@ winmerge,2019-01-14,"Differencing and merging tool, that compares both folders a
 winrar,2019-01-14,Powerful archive manager
 winscp,2019-01-14,"Copy files between a local computer and remote servers using FTP, FTPS, SCP, SFTP, WebDAV or S3 file transfer protocols."
 wireshark,2019-01-14,A network protocol analyzer that lets you see what's happening on your network at a microscopic level.
+wiztree,2019-01-14,A hard drive disk space analyser that finds the files and folders using the most space.
 wox,2019-01-14,"A full-featured launcher, access programs and web contents as you type."
 wslgit,2019-01-14,A small executable that forwards all arguments to git running inside Bash on Windows/Windows Subsystem for Linux (WSL)
 wsltty,2019-01-14,Mintty as a terminal for WSL (Windows Subsystem for Linux).
