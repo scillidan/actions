@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-# Authors: Hy3-preview🧙‍♂️, scillidan🤡
+# Authors: Hy3-preview🧙, scillidan🤡
 
 set -euo pipefail
 

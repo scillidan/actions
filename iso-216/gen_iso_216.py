@@ -13,7 +13,7 @@ Official rule (ISO 216:2007):
 
 Result is byte-for-byte identical to ISO 216 Table 1.
 
-Authors: Hy3-preview🧙‍♂️, scillidan🤡
+Authors: Hy3-preview🧙, scillidan🤡
 """
 
 import csv
