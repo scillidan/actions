@@ -2,8 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>CTAN: New Packages</title>
   <id>urn:rss-preread:ctan-ann</id>
-  <updated>2026-12-13T17:13:44Z</updated>
+  <updated>2026-12-16T08:44:05Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/ctan-ann.xml" />
+  <entry>
+    <id>https://www.ctan.org/ctan-ann/id/2b7377d2-6670-ecd4-4967-9f67f4ff3138@ctan.org</id>
+    <title>lltgetpos</title>
+    <link href="https://ctan.org/pkg/lltgetpos" />
+    <updated>2026-12-16T08:44:05Z</updated>
+    <summary type="html">\pdfsetmatrix-aware alternative of \savepos (and co.)</summary>
+  </entry>
+  <entry>
+    <id>https://www.ctan.org/ctan-ann/id/ayGHpH6yZBErPRoy@prptp</id>
+    <title>yinshui</title>
+    <link href="https://ctan.org/pkg/yinshui" />
+    <updated>2026-12-15T18:32:04Z</updated>
+    <summary type="html">Chinese TrueType fonts in the styles Song, Hei, Kai and Fangsong</summary>
+  </entry>
   <entry>
     <id>https://www.ctan.org/ctan-ann/id/E847D0DE-4FDA-463E-A4CF-798936EF3814@ctan.org</id>
     <title>comicdesign</title>

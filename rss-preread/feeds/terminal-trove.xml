@@ -2,8 +2,50 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Terminal Trove: New Tools</title>
   <id>urn:rss-preread:terminal-trove</id>
-  <updated>2026-12-09T12:00:00Z</updated>
+  <updated>2026-12-16T00:00:00Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/terminal-trove.xml" />
+  <entry>
+    <id>https://terminaltrove.com/feed/tokscale/</id>
+    <title>tokscale</title>
+    <link href="https://github.com/junhoyeo/tokscale" />
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary type="html">Track token usage across AI coding agents from your terminal.</summary>
+  </entry>
+  <entry>
+    <id>https://terminaltrove.com/feed/hop/</id>
+    <title>hop</title>
+    <link href="https://github.com/p-arndt/hop" />
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary type="html">Hop from server to server without ever leaving your terminal.</summary>
+  </entry>
+  <entry>
+    <id>https://terminaltrove.com/feed/grafatui/</id>
+    <title>grafatui</title>
+    <link href="https://github.com/fedexist/grafatui" />
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary type="html">A terminal monitor for Prometheus metrics and imported Grafana dashboards.</summary>
+  </entry>
+  <entry>
+    <id>https://terminaltrove.com/feed/dalfox/</id>
+    <title>dalfox</title>
+    <link href="https://github.com/hahwul/dalfox" />
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary type="html">A command-line web security scanner and utility focused on automation.</summary>
+  </entry>
+  <entry>
+    <id>https://terminaltrove.com/feed/gh-reponark/</id>
+    <title>gh-reponark</title>
+    <link href="https://github.com/admcpr/gh-reponark" />
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary type="html">Compare and audit settings across your GitHub repositories.</summary>
+  </entry>
+  <entry>
+    <id>https://terminaltrove.com/feed/calinator/</id>
+    <title>calinator</title>
+    <link href="https://github.com/smanookian/calinator" />
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary type="html">A terminal calendar with two-way sync for Google, Outlook, iCloud and CalDAV.</summary>
+  </entry>
   <entry>
     <id>https://terminaltrove.com/feed/gitframe/</id>
     <title>gitframe</title>
