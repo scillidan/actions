@@ -2,8 +2,36 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>awesome-ratatui: New Additions</title>
   <id>urn:rss-preread:awesome-ratatui</id>
-  <updated>2026-12-13T19:58:59Z</updated>
+  <updated>2026-12-16T23:32:02Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/awesome-ratatui.xml" />
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/b680b6e7d20b69335b321b8ee2336953018e63ae</id>
+    <title>Forge TUI to source control and collaboration</title>
+    <link href="https://github.com/ratatui/awesome-ratatui/commit/b680b6e7d20b69335b321b8ee2336953018e63ae" />
+    <updated>2026-12-16T23:32:02Z</updated>
+    <summary type="html">Adds Forge TUI, an open-source Rust/Ratatui terminal file manager and Git workspace. It includes code search, visual diffs, staging, and an embedded terminal. Project website: https://forge.runs-on.dev/en/. I maintain the project. This adds one listing to the relevant category.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/726a7e89279d9507d2c79344ff4e4db4b2ff59cf</id>
+    <title>Nexus Code to AI and Agents</title>
+    <link href="https://github.com/mikeholownych/nexus-code" />
+    <updated>2026-12-16T23:31:51Z</updated>
+    <summary type="html">Nexus Code shows each edit inline as the coding agent works. You can review two successive edits to the same file separately and steer the next step from the same terminal. - Screenshot: [Two edits to a TypeScript file in the Ratatui interface](https://raw.githubusercontent.com/mikeholownych/nexus-code/v1.4.0/docs/reviews/evidence/tui_diff/screens/02-narrow-during-editing.png)</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/47515bd89d834f7e726067b1d30e525f520b1b9e</id>
+    <title>tuitree</title>
+    <link href="https://github.com/jonathancostin/tuitree" />
+    <updated>2026-12-16T23:31:40Z</updated>
+    <summary type="html">A ratatui dashboard for Git worktrees and their GitHub PRs: ahead/behind, sync state, merge conflicts and PR review threads per branch, for when several coding agents each have their own worktree. Added under Source Control and Collaboration, alphabetical.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/eb6bd9d1e96b7e81970f0f8c24a8e889fe77c6ce</id>
+    <title>rustune</title>
+    <link href="https://github.com/dzulfikar08/rustune" />
+    <updated>2026-12-16T23:31:29Z</updated>
+    <summary type="html">I'm the author. rustune is a terminal music player built on ratatui 0.29 and crossterm (MIT). It plays a local library, searches and plays online audio through yt-dlp, shows synced lyrics from LRCLIB, plays Internet radio from Radio Browser, and draws classic Winamp `.wsz` skins in the terminal. Added to Music and Audio in alphabetical order; `npx awesome-lint` shows no new warnings.</summary>
+  </entry>
   <entry>
     <id>https://github.com/ratatui/awesome-ratatui/commit/9881bf61c1dfc43e49c6644e10c759ac40f3eaa0</id>
     <title>hark</title>
