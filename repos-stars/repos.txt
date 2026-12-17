@@ -25,7 +25,7 @@ https://github.com/brevity1swos/rgx
 https://github.com/thekarel/rum
 https://github.com/Guilherme-Costa-Dev/rusted_ascii_filter
 https://github.com/kackerx/sqlmux
-https://github.com/kl/sub-batch
+https://github.com/kl/sub-batch/
 https://github.com/Supervertaler/Supervertaler-Workbench
 https://github.com/koorchik/swarmy
 https://github.com/allisonhere/tidemail
@@ -43,7 +43,6 @@ https://github.com/tinesoft/spectatui
 
 ## Cache
 https://github.com/tareqimbasher/cargo-seek
-https://github.com/andrewmd5/dawn
 https://github.com/7sDream/fontfor
 https://github.com/kyu08/fzf-make
 https://github.com/flozz/yoga-image-optimizer
