@@ -2,8 +2,38 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Typst Universe: New Packages</title>
   <id>urn:rss-preread:typst-packages</id>
-  <updated>2026-12-15T16:14:36Z</updated>
+  <updated>2026-12-17T21:34:29Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/typst-packages.xml" />
+  <entry>
+    <id>https://github.com/typst/packages/commit/79ca744634eda36955e40465f7e0699ada33a84d</id>
+    <title>classmates</title>
+    <link href="https://typst.app/universe/package/classmates/" />
+    <updated>2026-12-17T21:34:29Z</updated>
+  </entry>
+  <entry>
+    <id>https://github.com/typst/packages/commit/5839164c0dca76a80a8dfdad783630d3d324deb1</id>
+    <title>plumbing</title>
+    <link href="https://typst.app/universe/package/plumbing/" />
+    <updated>2026-12-17T17:38:52Z</updated>
+  </entry>
+  <entry>
+    <id>https://github.com/typst/packages/commit/554384376873b105a0ad7dc3bc65d8c76b01a4f7</id>
+    <title>platen</title>
+    <link href="https://typst.app/universe/package/platen/" />
+    <updated>2026-12-17T15:23:56Z</updated>
+  </entry>
+  <entry>
+    <id>https://github.com/typst/packages/commit/7ec5bce2ca2b587aa715036d4a3ccd0da85e4cb3</id>
+    <title>zoetrope</title>
+    <link href="https://typst.app/universe/package/zoetrope/" />
+    <updated>2026-12-17T15:20:50Z</updated>
+  </entry>
+  <entry>
+    <id>https://github.com/typst/packages/commit/83ba79b8b39d89bcda6863cdde149a8db98b6cac</id>
+    <title>daily-scoop</title>
+    <link href="https://typst.app/universe/package/daily-scoop/" />
+    <updated>2026-12-17T09:14:44Z</updated>
+  </entry>
   <entry>
     <id>https://github.com/typst/packages/commit/e3223de3577a51156f363269433ed8daa2d0ffd2</id>
     <title>mules</title>

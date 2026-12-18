@@ -2,8 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>awesome-neovim: New Plugins</title>
   <id>urn:rss-preread:awesome-neovim</id>
-  <updated>2026-12-13T05:59:47Z</updated>
+  <updated>2026-12-17T19:01:10Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/awesome-neovim.xml" />
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/f1eec9a59592a343b06fa9fd243e330b244c6fb9#https://github.com/folke/sidekick.nvim</id>
+    <title>folke/sidekick.nvim</title>
+    <link href="https://github.com/folke/sidekick.nvim" />
+    <updated>2026-12-17T19:01:10Z</updated>
+    <summary type="html">AI sidekick with Copilot Next Edit Suggestions and an integrated terminal for AI CLI tools.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/e0701610e31d034a7198ea2441b4a9fb2df229b6#https://github.com/ice345/markdown-table-wrap.nvim</id>
+    <title>ice345/markdown-table-wrap.nvim</title>
+    <link href="https://github.com/ice345/markdown-table-wrap.nvim" />
+    <updated>2026-12-17T19:00:03Z</updated>
+    <summary type="html">Render wide Markdown tables with wrapped cells in full-document, inline, or floating views, without rewriting the source.</summary>
+  </entry>
   <entry>
     <id>https://github.com/rockerBOO/awesome-neovim/commit/727a297b6bf58c71b95d6a3b3ce5bf5e37004289#https://github.com/MikeClintonAI/zeroshot.nvim</id>
     <title>MikeClintonAI/zeroshot.nvim</title>
