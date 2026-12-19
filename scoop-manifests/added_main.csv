@@ -1,4 +1,6 @@
 name,added_date,description
+dawn,2026-12-17,A distraction-free writing environment with live markdown rendering.
+dcg,2026-12-17,A high-performance hook for AI coding agents that blocks destructive commands before they execute.
 zxc,2026-12-16,Asymmetric lossless compressor built for fast decompression
 weavon,2026-12-14,"A fast, single-binary document converter and publishing tool."
 alterx,2026-12-13,Fast and customizable subdomain wordlist generator using DSL

@@ -1,4 +1,6 @@
 name,added_date,description
+misterdownloadmanager,2026-12-18,The ultimate open-source download manager
+rscode,2026-12-16,A native code editor built with Rust and GPUI that runs Visual Studio Code extensions.
 strata,2026-12-12,"Desktop app for chat, code and image input with OpenAI- and Anthropic-compatible localhost APIs."
 glab-tui,2026-12-07,A terminal user interface for GitLab and GitHub
 monolith-gui,2026-12-07,GUI tool for saving complete web pages as a single HTML file
@@ -653,7 +655,6 @@ netradio,2023-06-15,Plays internet radio streams and manages your favorite stati
 sonic-pi,2023-06-15,A code-based music creation and performance tool.
 universal-android-debloater,2023-06-15,A GUI to debloat non-rooted android devices using ADB.
 kanata,2023-06-14,A software keyboard remapper.
-kanata-cmd,2023-06-14,"A software keyboard remapper, compiled with cmd support (Deprecated, please use `extras/kanata` instead)."
 qmplay2,2023-06-14,A video and audio player which can play most formats and codecs.
 qflipper,2023-05-27,Graphical desktop application for updating Flipper Zero firmware.
 activitywatch,2023-05-23,Open-source automated time tracker
@@ -1539,7 +1540,6 @@ tumblthree,2019-10-21,A Tumblr Backup Application
 winauth,2019-10-21,Authenticator for a wide variety of websites and services
 xnviewmp,2019-10-21,"Photo viewer, image resizer & batch converter"
 clavier-plus,2019-10-14,Keyboard shortcuts manager
-gog-galaxy-plugin-downloader,2019-10-14,GOG Galaxy 2.0 plugin downloader
 http-downloader,2019-10-14,A download manager for the HTTP(S) and FTP(S) protocols.
 snappy-driver-installer-origin,2019-10-14,Device drivers installer and updater
 deadbeef,2019-09-29,DeaDBeeF (as in 0xDEADBEEF) is a modular cross-platform audio player.
@@ -1844,7 +1844,7 @@ elasticsearch,2019-01-14,"Distributed, RESTful Search Engine"
 emacs,2019-01-14,"An extensible, customizable, free/libre text editor."
 enpass,2019-01-14,A cross-platform password management app to securely store passwords and other credentials in a virtual vault locked with a master password.
 enso,2019-01-14,A feature-rich descendant of Enso Community Edition
-etcher,2019-01-14,"balenaEtcher lets you flash OS images to SD cards & USB drives, safely and easily."
+etcher,2019-01-14,"Flash OS images to SD cards & USB drives, safely and easily."
 everything,2019-01-14,Locate files and folders by name instantly.
 executor,2019-01-14,Multipurpose launcher and more advanced and customizable freeware Windows run replacement and more.
 fastcopy,2019-01-14,The Fastest copy/backup software.

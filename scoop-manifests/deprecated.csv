@@ -1,4 +1,5 @@
 bucket,name,deprecated_date,description
+extras,kanata-cmd,2026-12-17,"A software keyboard remapper, compiled with cmd support."
 extras,vncviewer,2026-11-20,Control VNC enabled computers.
 extras,altsendme,2026-11-01,A peer-to-peer file transfer tool that sends files directly without using cloud storage.
 extras,sqlitestudio,2026-11-01,A SQLite database manager.

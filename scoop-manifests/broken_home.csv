@@ -51,7 +51,6 @@ extras,snitch,https://aixisstudio.github.io/Snitch/,Open-source application fire
 extras,spytify,https://jwallet.github.io/spy-spotify/overview.html,Records Spotify while it plays without ads.
 extras,strokesplus,https://www.strokesplus.com,Mouse gesture recognition utility for Windows which allows you to create powerful mouse gestures that save you time.
 extras,svcat,https://svc-cat.io/,Service Catalog lets you provision cloud services directly from the comfort of native Kubernetes tooling.
-extras,taskbarx,https://chrisandriessen.nl/taskbarx,Center Windows taskbar icons with a variety of animations and options.
 extras,trojita,http://trojita.flaska.net/,IMAP e-mail client with lightweight GUI
 extras,tusk,https://klaussinani.tech/tusk/,Refined Evernote desktop app
 extras,ubports-installer,https://ubuntu-touch.io//ubuntu-touch.io,A friendly cross-platform Installer for Ubuntu Touch.
@@ -70,6 +69,7 @@ extras,wexond,https://wexond.net,"A privacy-focused, extensible and beautiful we
 extras,yubikey-piv-manager,https://developers.yubico.com/yubikey-piv-manager/,Graphical application for configuring a PIV-enabled YubiKey.
 extras,zeronet,https://zeronet.io/,Decentralized websites using Bitcoin crypto and BitTorrent network
 main,aptos-cli,https://aptosnetwork.com,Aptos is a layer 1 blockchain built to support the widespread use of blockchain through better technology and user experience. (CLI)
+main,bore,http://bore.pub,"A modern, simple TCP tunnel that exposes local ports to a remote server, bypassing standard NAT connection firewalls."
 main,byenow,https://iobureau.com/byenow/,Utility for folder removal
 main,dmg2img,https://web.archive.org/web/20260614071249id_/http://vu1tur.eu.org/tools/,Converts DMG image file to IMG.
 main,freepascal,https://www.freepascal.org,Professional Pascal compiler.
