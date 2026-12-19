@@ -2,8 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>awesome-neovim: New Plugins</title>
   <id>urn:rss-preread:awesome-neovim</id>
-  <updated>2026-12-17T19:01:10Z</updated>
+  <updated>2026-12-19T02:43:48Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/awesome-neovim.xml" />
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/1a8eacdb4c60e0da92dc5cd0049cff4d8b70db6c#https://github.com/pyeprog/termode.nvim</id>
+    <title>pyeprog/termode.nvim</title>
+    <link href="https://github.com/pyeprog/termode.nvim" />
+    <updated>2026-12-19T02:43:48Z</updated>
+    <summary type="html">Full editing and LSP support for shell commands, including support for multiple sessions, automatic CWD synchronization, and opening files from the shell.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/065db7e5ce650715e4cdcf6b25f0211f8f39c6ed#https://github.com/GeorgeKiritsis/folio.nvim</id>
+    <title>GeorgeKiritsis/folio.nvim</title>
+    <link href="https://github.com/GeorgeKiritsis/folio.nvim" />
+    <updated>2026-12-19T01:09:20Z</updated>
+    <summary type="html">Edit Jupyter notebooks with Vim motions, and run cells on a Jupyter kernel.</summary>
+  </entry>
   <entry>
     <id>https://github.com/rockerBOO/awesome-neovim/commit/f1eec9a59592a343b06fa9fd243e330b244c6fb9#https://github.com/folke/sidekick.nvim</id>
     <title>folke/sidekick.nvim</title>

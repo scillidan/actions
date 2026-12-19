@@ -2,8 +2,14 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Typst Universe: New Packages</title>
   <id>urn:rss-preread:typst-packages</id>
-  <updated>2026-12-17T21:34:29Z</updated>
+  <updated>2026-12-18T09:04:59Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/typst-packages.xml" />
+  <entry>
+    <id>https://github.com/typst/packages/commit/051282b54f4ffc9e100724d9e73bf6dada6548e1</id>
+    <title>tidy-quote</title>
+    <link href="https://typst.app/universe/package/tidy-quote/" />
+    <updated>2026-12-18T09:04:59Z</updated>
+  </entry>
   <entry>
     <id>https://github.com/typst/packages/commit/79ca744634eda36955e40465f7e0699ada33a84d</id>
     <title>classmates</title>
