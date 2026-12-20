@@ -2,8 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>CTAN: New Packages</title>
   <id>urn:rss-preread:ctan-ann</id>
-  <updated>2026-12-17T06:31:03Z</updated>
+  <updated>2026-12-19T19:21:48Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/ctan-ann.xml" />
+  <entry>
+    <id>https://www.ctan.org/ctan-ann/id/41434E8B-87EC-4D73-A50A-FF4516459F6F@ctan.org</id>
+    <title>varvar</title>
+    <link href="https://ctan.org/pkg/varvar" />
+    <updated>2026-12-19T19:21:48Z</updated>
+    <summary type="html">Easy named variables and records for LaTeX form documents</summary>
+  </entry>
   <entry>
     <id>https://www.ctan.org/ctan-ann/id/5db8af95-ae85-defc-550b-e05d1c6bd95a@ctan.org</id>
     <title>lua-otf-translit</title>

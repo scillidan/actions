@@ -2,8 +2,29 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>awesome-neovim: New Plugins</title>
   <id>urn:rss-preread:awesome-neovim</id>
-  <updated>2026-12-19T02:43:48Z</updated>
+  <updated>2026-12-19T20:01:17Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/awesome-neovim.xml" />
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/735a44f73889b6d37d26dafde92b8db08ccc6fc5#https://github.com/sontungexpt/witch-colors</id>
+    <title>sontungexpt/witch-colors</title>
+    <link href="https://github.com/sontungexpt/witch-colors" />
+    <updated>2026-12-19T20:01:17Z</updated>
+    <summary type="html">Modern performance colorizer lazy by design.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/18dee9c7bd4e5a690df8c906a1db3016dbf81a64#https://github.com/mathiasbrito/aineo</id>
+    <title>mathiasbrito/aineo</title>
+    <link href="https://github.com/mathiasbrito/aineo" />
+    <updated>2026-12-19T12:39:35Z</updated>
+    <summary type="html">A workspace for Claude in Neovim. Write code, find issues, fix and get code explanations and more in a feature-rich plugin.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/d8cae592efdcad19edc3d79d70f54ebeaca7e5c8#https://github.com/pyman666/loong.nvim</id>
+    <title>pyman666/loong.nvim</title>
+    <link href="https://github.com/pyman666/loong.nvim" />
+    <updated>2026-12-19T11:09:29Z</updated>
+    <summary type="html">**_`[TS][LSP][L/D][Lua]`_** Traditional Chinese Han-style colorscheme.</summary>
+  </entry>
   <entry>
     <id>https://github.com/rockerBOO/awesome-neovim/commit/1a8eacdb4c60e0da92dc5cd0049cff4d8b70db6c#https://github.com/pyeprog/termode.nvim</id>
     <title>pyeprog/termode.nvim</title>
