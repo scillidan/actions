@@ -158,7 +158,6 @@ extras,wsl-terminal,2020-08-30,Terminal emulator for Windows Subsystem for Linux
 extras,wumgr,2020-08-30,Manage updates of Microsoft products.
 extras,mozbackup,2020-08-25,Create backups of profiles from Mozilla software.
 extras,keepass-plugin-sequencer,2020-08-24,Custom password generator algorithm plugin for KeePass 2.x to generate word sequences.
-extras,ldap-admin,2020-08-24,An LDAP client and administration tool for LDAP directory management.
 extras,leet,2020-08-24,Get your 1337 fix in PowerShell.
 extras,lighttable,2020-08-24,A customizable code editor that connects you to your creation with instant feedback.
 extras,lili,2020-08-24,"LiLi creates portable, bootable and virtualized USB stick running Linux."
@@ -225,6 +224,9 @@ extras,pocketsphinx,2019-07-28,"Lightweight speech recognition engine, specifica
 extras,sphinxtrain,2019-07-28,Open source acoustic model trainer.
 extras,sandman,2019-07-23,An application built with late night developers in mind.
 extras,markn,2019-02-07,Lightweight markdown viewer.
+main,i2p,2021-12-20,An anonymizing network.
+main,i2p-zero,2021-12-20,"Zero dependency, small footprint, cross-platform I2P Java Router with simple tunnel/socks controller and SAM interface"
+main,cfr,2021-12-19,Java decompiler
 main,diffutils,2021-12-13,A package of several programs related to finding differences between files
 main,prowiz,2021-12-08,Amiga music ripper
 main,sndcpy,2021-12-01,"Android audio forwarding (scrcpy, but for audio)"

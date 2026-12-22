@@ -1,4 +1,8 @@
 name,added_date,description
+openal-soft,2026-12-21,A software implementation of the OpenAL 3D audio API
+deskdive,2026-12-20,An open-source alternative to OpenAI Skydive that lets any AI model observe and control your desktop through a native MCP server.
+podlet,2026-12-20,"Podlet generates Podman Quadlet files from a Podman command, compose file, or existing object."
+skillshare,2026-12-19,"Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing."
 dawn,2026-12-17,A distraction-free writing environment with live markdown rendering.
 dcg,2026-12-17,A high-performance hook for AI coding agents that blocks destructive commands before they execute.
 zxc,2026-12-16,Asymmetric lossless compressor built for fast decompression
@@ -886,6 +890,7 @@ clink-flex-prompt,2021-11-10,Flexible customizable prompt for Clink
 oracle-instant-client,2021-11-10,Connect to a local or remote Oracle Database for development and production deployment.
 questdb,2021-11-10,"An open source SQL database designed to process time series data, faster."
 openocd,2021-11-09,OpenOCD is an open-source tool that allows debugging various ARM devices with GDB using a wide variety of JTAG programmers.
+cwrsync,2021-11-07,rsync is a file transfer program capable of efficient remote update via a fast differencing algorithm.
 cfsec,2021-11-05,A static analysis security scanner for CloudFormation code
 crc,2021-11-02,Manages a local OpenShift 4.x cluster optimized for testing and development purposes.
 powerline-go,2021-10-30,A Powerline style prompt for your shell
@@ -1199,7 +1204,6 @@ bt2qbt,2019-07-07,Cli tool for export from uTorrent/Bittorrent into qBittorrent.
 ccl,2019-07-07,Clozure Common Lisp
 m4,2019-07-07,UNIX macro processor (from GNUWin32)
 gifski,2019-07-05,GIF encoder based on libimagequant (pngquant).
-i2p,2019-07-05,An anonymizing network.
 monero-cli,2019-07-04,"The secure, private, untraceable cryptocurrency (CLI)"
 freebasic,2019-07-03,"BASIC compiler for Microsoft Windows, DOS and Linux"
 chronograf,2019-06-30,Open source monitoring and visualization UI for the TICK stack.
@@ -1217,7 +1221,6 @@ act,2019-06-27,Local Github actions runner.
 gsl-shell,2019-06-21,GSL library shell based on LuaJIT2
 openresty,2019-06-20,Dynamic web platform based on NGINX and LuaJIT.
 dnscrypt-proxy,2019-06-19,"A flexible DNS proxy, with support for encrypted DNS protocols"
-i2p-zero,2019-06-19,"Zero dependency, small footprint, cross-platform I2P Java Router with simple tunnel/socks controller and SAM interface"
 pandoc,2019-06-19,Universal markup converter
 pandoc-crossref,2019-06-19,Pandoc filter for cross-references
 stdiscosrv,2019-06-19,The Syncthing global discovery server
@@ -1280,7 +1283,6 @@ caddy,2019-04-22,HTTP/2 web server with automatic HTTPS
 cake,2019-04-22,Cake (C# Make) is a cross-platform build automation system with a C# DSL
 ccat,2019-04-22,Colorizing `cat` utility
 cdrtools,2019-04-22,"Burn and read CDs, DVDs, and Blu-ray discs"
-cfr,2019-04-22,Java decompiler
 chroma,2019-04-22,A general purpose syntax highlighter in pure Go
 chromedriver,2019-04-22,An open source tool for automated testing of webapps across many browsers
 cht,2019-04-22,"A command line client for https://cht.sh, working examples about various commands, APIs, ... Unified access to the best community driven documentation repositories of the world."

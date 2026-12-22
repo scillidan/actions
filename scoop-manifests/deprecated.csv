@@ -76,7 +76,6 @@ main,scoop-shim,2026-10-16,A Scoop helper program for shimming executables
 main,emplace,2026-09-27,Synchronizes installed packages on multiple machines.
 main,deepseek-tui,2026-09-01,Coding agent for DeepSeek models that runs in your terminal.
 main,matlab-mcp-core-server,2026-09-01,MCP (Model Context Protocol) server for MATLAB that enables AI-driven workflows.
-main,cwrsync,2026-05-25,rsync is a file transfer program capable of efficient remote update via a fast differencing algorithm.
 main,fat32format,2026-05-09,FAT32 format tool that supports volumes greater than 32 GB
 main,kcptun,2026-05-09,A Stable & Secure Tunnel based on KCP with N:M multiplexing and FEC.
 main,iroh,2025-09-11,A protocol for syncing & moving bytes
