@@ -2,8 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Typst Universe: New Packages</title>
   <id>urn:rss-preread:typst-packages</id>
-  <updated>2026-12-18T09:04:59Z</updated>
+  <updated>2026-12-21T16:34:16Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/typst-packages.xml" />
+  <entry>
+    <id>https://github.com/typst/packages/commit/8d042cf3e7662235bcd703a4fda02cc58be4a7fb</id>
+    <title>zebra-mark</title>
+    <link href="https://typst.app/universe/package/zebra-mark/" />
+    <updated>2026-12-21T16:34:16Z</updated>
+  </entry>
+  <entry>
+    <id>https://github.com/typst/packages/commit/ede6c580b043b4132382ece3242c1441e625dd07</id>
+    <title>kestrel-extarticle</title>
+    <link href="https://typst.app/universe/package/kestrel-extarticle/" />
+    <updated>2026-12-21T16:22:42Z</updated>
+  </entry>
+  <entry>
+    <id>https://github.com/typst/packages/commit/5b3b7c63a0d15906012225d84d1a0a53a3c20d2f</id>
+    <title>numerado</title>
+    <link href="https://typst.app/universe/package/numerado/" />
+    <updated>2026-12-21T15:44:17Z</updated>
+  </entry>
+  <entry>
+    <id>https://github.com/typst/packages/commit/21d4acbe581d6ce2bffa08866978f57755b0372e</id>
+    <title>brandloom</title>
+    <link href="https://typst.app/universe/package/brandloom/" />
+    <updated>2026-12-21T15:31:56Z</updated>
+  </entry>
   <entry>
     <id>https://github.com/typst/packages/commit/051282b54f4ffc9e100724d9e73bf6dada6548e1</id>
     <title>tidy-quote</title>

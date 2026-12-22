@@ -2,8 +2,127 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>awesome-ratatui: New Additions</title>
   <id>urn:rss-preread:awesome-ratatui</id>
-  <updated>2026-12-16T23:32:02Z</updated>
+  <updated>2026-12-21T10:28:36Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/awesome-ratatui.xml" />
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/079cfdf68b1b7bf82f3910052dcc9c5a57d7822e</id>
+    <title>sdrtop, shiki, and russ</title>
+    <link href="https://github.com/user-attachments/assets" />
+    <updated>2026-12-21T10:28:36Z</updated>
+    <summary type="html">Adds sdrtop, shiki and russ. All three narrowly missed the cut in the recent bulk additions, where they were rated "maybe" rather than "add", but I think they're worth including:</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/92d6c7fbf157f6ed00e39f63cd211ba5f5393195</id>
+    <title>9 projects to Science, Math, and Exploration</title>
+    <link href="https://github.com/001TMF/ProteinView" />
+    <updated>2026-12-21T10:24:53Z</updated>
+    <summary type="html">Adds 9 projects to the Science, Math, and Exploration section, from a bulk search for Ratatui projects that aren't in the list yet. Sources were the ratatui.rs showcase, GitHub topics, crates.io reverse dependencies, Reddit and the Ratatui Discord.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/f38261f8b94ba38e4e8aa1ec480fbaffc8597044</id>
+    <title>9 projects to Games and Entertainment</title>
+    <link href="https://github.com/raphamorim/gameboy" />
+    <updated>2026-12-21T10:24:22Z</updated>
+    <summary type="html">Adds 9 projects to the Games and Entertainment section, from a bulk search for Ratatui projects that aren't in the list yet. Sources were the ratatui.rs showcase, GitHub topics, crates.io reverse dependencies, Reddit and the Ratatui Discord.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/e1d208222b419fce2269ef439b38b9ccbf8c4b04</id>
+    <title>4 projects to Books, Video, and Creative Media</title>
+    <link href="https://github.com/Siriusmart/youtube-tui" />
+    <updated>2026-12-21T10:21:56Z</updated>
+    <summary type="html">Adds 4 projects to the Books, Video, and Creative Media section, from a bulk search for Ratatui projects that aren't in the list yet. Sources were the ratatui.rs showcase, GitHub topics, crates.io reverse dependencies, Reddit and the Ratatui Discord.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/6f23cbfeaa2d89a4bc36ceeefe212cc1cf2cd568</id>
+    <title>6 projects to Reading and Learning</title>
+    <link href="https://github.com/jrnxf/assets" />
+    <updated>2026-12-21T10:19:18Z</updated>
+    <summary type="html">Adds 6 projects to the Reading and Learning section, from a bulk search for Ratatui projects that aren't in the list yet. Sources were the ratatui.rs showcase, GitHub topics, crates.io reverse dependencies, Reddit and the Ratatui Discord.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/b7afbcfcf5e8da111e45efee49791d46f8080394</id>
+    <title>3 projects to Focus, Habits, and Time</title>
+    <link href="https://github.com/race604/clock-tui" />
+    <updated>2026-12-21T10:15:49Z</updated>
+    <summary type="html">Adds 3 projects to the Focus, Habits, and Time section, from a bulk search for Ratatui projects that aren't in the list yet. Sources were the ratatui.rs showcase, GitHub topics, crates.io reverse dependencies, Reddit and the Ratatui Discord.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/de3a8e3036a30c06e14c52f5e0b761831bb4ebfd</id>
+    <title>4 projects to Notes and Journaling</title>
+    <link href="https://github.com/erikjuhani/basalt" />
+    <updated>2026-12-21T10:15:31Z</updated>
+    <summary type="html">Adds 4 projects to the Notes and Journaling section, from a bulk search for Ratatui projects that aren't in the list yet. Sources were the ratatui.rs showcase, GitHub topics, crates.io reverse dependencies, Reddit and the Ratatui Discord.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/b46cd081df49bd7839425453400a619a1066331f</id>
+    <title>4 projects to Finance and Markets</title>
+    <link href="https://github.com/longbridge/longbridge-terminal" />
+    <updated>2026-12-21T10:15:25Z</updated>
+    <summary type="html">Adds 4 projects to the Finance and Markets section, from a bulk search for Ratatui projects that aren't in the list yet. Sources were the ratatui.rs showcase, GitHub topics, crates.io reverse dependencies, Reddit and the Ratatui Discord.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/313eb481213263c4b92f838c57d485739f7d2d0c</id>
+    <title>3 projects to Tasks, Projects, and Calendars</title>
+    <link href="https://github.com/smarzban/tsk" />
+    <updated>2026-12-21T10:15:22Z</updated>
+    <summary type="html">Adds 3 projects to the Tasks, Projects, and Calendars section, from a bulk search for Ratatui projects that aren't in the list yet. Sources were the ratatui.rs showcase, GitHub topics, crates.io reverse dependencies, Reddit and the Ratatui Discord.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/3a1acb63c4b05a93c41ce871349ba18427161076</id>
+    <title>3 projects to Security and Identity</title>
+    <link href="https://github.com/sbom-tool/sbom-tools" />
+    <updated>2026-12-21T10:13:20Z</updated>
+    <summary type="html">Adds 3 projects to the Security and Identity section, from a bulk search for Ratatui projects that aren't in the list yet. Sources were the ratatui.rs showcase, GitHub topics, crates.io reverse dependencies, Reddit and the Ratatui Discord.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/3721f489e5d634b842b53253731c4b334e33496f</id>
+    <title>4 projects to Hardware and Embedded</title>
+    <link href="https://github.com/rsadsb/adsb_deku" />
+    <updated>2026-12-21T10:13:06Z</updated>
+    <summary type="html">Adds 4 projects to the Hardware and Embedded section, from a bulk search for Ratatui projects that aren't in the list yet. Sources were the ratatui.rs showcase, GitHub topics, crates.io reverse dependencies, Reddit and the Ratatui Discord.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/cba8edb88fd0a138811348d750b9c6a57f7728b2</id>
+    <title>6 projects to OS, Storage, and Package Management</title>
+    <link href="https://github.com/tuigreet/tuigreet" />
+    <updated>2026-12-21T10:12:53Z</updated>
+    <summary type="html">Adds 6 projects to the OS, Storage, and Package Management section, from a bulk search for Ratatui projects that aren't in the list yet. Sources were the ratatui.rs showcase, GitHub topics, crates.io reverse dependencies, Reddit and the Ratatui Discord.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/1cdbac2b6a2d5918027af592936b2ff2f34ad1ae</id>
+    <title>20 projects to Monitoring, Diagnostics, and Logs</title>
+    <link href="https://github.com/matthart1983/syswatch" />
+    <updated>2026-12-21T10:08:59Z</updated>
+    <summary type="html">Adds 20 projects to the Monitoring, Diagnostics, and Logs section, from a bulk search for Ratatui projects that aren't in the list yet. Sources were the ratatui.rs showcase, GitHub topics, crates.io reverse dependencies, Reddit and the Ratatui Discord.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/14b6e920dafeac01f6debd0fc1626e51f8df189c</id>
+    <title>2 projects to Batch, Database, and Cluster Operations</title>
+    <link href="https://github.com/user-attachments/assets" />
+    <updated>2026-12-21T10:04:54Z</updated>
+    <summary type="html">Adds 2 projects to the Batch, Database, and Cluster Operations section, from a bulk search for Ratatui projects that aren't in the list yet. Sources were the ratatui.rs showcase, GitHub topics, crates.io reverse dependencies, Reddit and the Ratatui Discord.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/961b74714c9870c9526e06f3399d8df52a95c11b</id>
+    <title>4 projects to Containers and Orchestration</title>
+    <link href="https://github.com/nklmilojevic/sofka" />
+    <updated>2026-12-21T10:04:50Z</updated>
+    <summary type="html">Adds 4 projects to the Containers and Orchestration section, from a bulk search for Ratatui projects that aren't in the list yet. Sources were the ratatui.rs showcase, GitHub topics, crates.io reverse dependencies, Reddit and the Ratatui Discord.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/ede6ca7565449a14b6ec9daf308533939d53bc60</id>
+    <title>9 projects to Communications and Social</title>
+    <link href="https://github.com/beautifulrem/tdl-next" />
+    <updated>2026-12-21T10:04:44Z</updated>
+    <summary type="html">and low adoption; likely GUI-centric rather than Ratatui-focused. |</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/84e4020818356b15996bb6bac429da37e5b5100d</id>
+    <title>4 projects to Remote Access, APIs, and File Transfer</title>
+    <link href="https://github.com/quantumsheep/sshs" />
+    <updated>2026-12-21T10:04:27Z</updated>
+    <summary type="html">Adds 4 projects to the Remote Access, APIs, and File Transfer section, from a bulk search for Ratatui projects that aren't in the list yet. Sources were the ratatui.rs showcase, GitHub topics, crates.io reverse dependencies, Reddit and the Ratatui Discord.</summary>
+  </entry>
   <entry>
     <id>https://github.com/ratatui/awesome-ratatui/commit/b680b6e7d20b69335b321b8ee2336953018e63ae</id>
     <title>Forge TUI to source control and collaboration</title>
