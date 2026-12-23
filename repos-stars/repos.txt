@@ -6,6 +6,7 @@ https://github.com/vaibhav-mattoo/cxt
 https://github.com/craigf-svg/envlens
 https://github.com/mikeleppane/envx
 https://github.com/nickgerace/gfold
+https://github.com/git-bahn/git-igitt
 https://github.com/reemus-dev/gitnrs
 # https://codeberg.org/fishn/godl
 https://github.com/boyter/hashit
