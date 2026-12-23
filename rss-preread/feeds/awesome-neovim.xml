@@ -2,8 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>awesome-neovim: New Plugins</title>
   <id>urn:rss-preread:awesome-neovim</id>
-  <updated>2026-12-21T18:34:29Z</updated>
+  <updated>2026-12-22T09:24:35Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/awesome-neovim.xml" />
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/40946993e4d634c6a9bcd8f0179c113ed5f03a4b#https://github.com/karawangdev/Karawang-theme</id>
+    <title>karawangdev/Karawang-theme</title>
+    <link href="https://github.com/karawangdev/Karawang-theme" />
+    <updated>2026-12-22T09:24:35Z</updated>
+    <summary type="html">**_`[TS][LSP][L/D][Lua]`_** Dual-climate colorscheme inspired by Karawang geography.</summary>
+  </entry>
   <entry>
     <id>https://github.com/rockerBOO/awesome-neovim/commit/4543f761867f06c7bc305a2e1f8a8469cb551d3e#https://github.com/neur1n/mcursor.nvim</id>
     <title>neur1n/mcursor.nvim</title>

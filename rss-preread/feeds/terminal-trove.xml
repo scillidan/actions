@@ -2,8 +2,50 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Terminal Trove: New Tools</title>
   <id>urn:rss-preread:terminal-trove</id>
-  <updated>2026-12-16T00:00:00Z</updated>
+  <updated>2026-12-23T00:00:00Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/terminal-trove.xml" />
+  <entry>
+    <id>https://terminaltrove.com/feed/forgejo-cli/</id>
+    <title>forgejo-cli</title>
+    <link href="https://codeberg.org/forgejo-contrib/forgejo-cli" />
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary type="html">A command-line client for interacting with Forgejo instances.</summary>
+  </entry>
+  <entry>
+    <id>https://terminaltrove.com/feed/teamtype/</id>
+    <title>teamtype</title>
+    <link href="https://github.com/teamtype/teamtype" />
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary type="html">Peer-to-peer collaborative editing of local text files.</summary>
+  </entry>
+  <entry>
+    <id>https://terminaltrove.com/feed/redis-pane/</id>
+    <title>redis-pane</title>
+    <link href="https://github.com/redis-pane/redis-pane" />
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary type="html">Manage both Redis and Valkey stores from your terminal.</summary>
+  </entry>
+  <entry>
+    <id>https://terminaltrove.com/feed/ttymap/</id>
+    <title>ttymap</title>
+    <link href="https://github.com/Kohei-Wada/ttymap" />
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary type="html">A terminal map viewer that renders OpenStreetMap tiles in 3D.</summary>
+  </entry>
+  <entry>
+    <id>https://terminaltrove.com/feed/mddog/</id>
+    <title>mddog</title>
+    <link href="https://github.com/qu8n/mddog" />
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary type="html">Read Markdown in your terminal like it's on GitHub or Obsidian.</summary>
+  </entry>
+  <entry>
+    <id>https://terminaltrove.com/feed/git-igitt/</id>
+    <title>git-igitt</title>
+    <link href="https://github.com/git-bahn/git-igitt" />
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary type="html">Interactive, cross-platform Git terminal application.</summary>
+  </entry>
   <entry>
     <id>https://terminaltrove.com/feed/tokscale/</id>
     <title>tokscale</title>
