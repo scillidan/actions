@@ -2,8 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>awesome-neovim: New Plugins</title>
   <id>urn:rss-preread:awesome-neovim</id>
-  <updated>2026-12-22T09:24:35Z</updated>
+  <updated>2026-12-23T13:35:43Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/awesome-neovim.xml" />
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/5578e975db1c96ae5b32c9b6ee2d9617ee7e8058#https://github.com/vishnupeas/patagonia.nvim</id>
+    <title>vishnupeas/patagonia.nvim</title>
+    <link href="https://github.com/vishnupeas/patagonia.nvim" />
+    <updated>2026-12-23T13:35:43Z</updated>
+    <summary type="html">**_`[TS][LSP][L/D][Lua]`_** Purple colorscheme with gold accents, with a matching lualine theme.</summary>
+  </entry>
   <entry>
     <id>https://github.com/rockerBOO/awesome-neovim/commit/40946993e4d634c6a9bcd8f0179c113ed5f03a4b#https://github.com/karawangdev/Karawang-theme</id>
     <title>karawangdev/Karawang-theme</title>
