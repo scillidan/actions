@@ -714,7 +714,6 @@ nixpacks,2022-06-24,Generate an OCI compliant image based off app source.
 detekt,2022-06-21,A static code analysis tool for the Kotlin programming language
 lego,2022-06-18,Let's Encrypt/ACME client and library written in Go
 reviewdog,2022-06-18,Automated code review tool integrated with any code analysis tools regardless of programming language.
-units,2022-06-17,Tool to convert quantities between different systems of measurement
 gitsign,2022-06-14,Keyless Git signing with Sigstore!
 pacparser,2022-06-14,A library to parse proxy auto-config (PAC) files
 static-web-server,2022-06-14,"A cross-platform, high-performance and asynchronous web server for static files-serving"
@@ -730,10 +729,8 @@ gameboosthd,2022-05-29,Maximize game performance by Dynamically adjust process p
 ktunnel,2022-05-29,CLI tool to expose your local resources to Kubernetes.
 srvany-ng,2022-05-28,"Run any Windows application as a Service. Drop-in compatible replacement for ""srvany.exe"" from the W2K3 Resource Kit."
 outwit,2022-05-27,"Command-line tools for accessing the Windows clipboard, registry, databases, document properties, and links."
-cvs,2022-05-26,Version control system
 vals,2022-05-26,Helm-like configuration values loader with support for various sources
 difftastic,2022-05-25,A structural diff that understands syntax
-bc,2022-05-23,Arbitrary precision numeric processing language
 awsqueue,2022-05-21,Simple queue lister for AWS SQS
 mandoc,2022-05-19,UNIX manpage compiler toolset
 watchman,2022-05-18,A file watching service by Facebook
@@ -788,7 +785,6 @@ vapoursynth,2022-02-09,A video processing framework with simplicity in mind
 jo,2022-02-07,A tool for creating JSON objects from CLI
 nerdctl,2022-02-05,Docker-compatible CLI for containerd
 gron,2022-02-03,Transform JSON into discrete assignments to make it easier to grep and see the absolute 'path'.
-gtypist,2022-02-01,A universal typing tutor allowing one to practise regularly.
 rizin,2022-02-01,UNIX-like reverse engineering framework and command-line toolset.
 aws-nuke,2022-01-31,Allows deleting all resources of an AWS account.
 go-swagger,2022-01-31,Golang implementation of Swagger 2.0 (OpenAPI 2.0)
@@ -850,11 +846,9 @@ b2,2021-12-25,Command-line tool that gives easy access to all of the capabilitie
 dotcover-clt,2021-12-23,JetBrains dotCover Command Line Tools that enable analysing code coverage outside of Visual Studio.
 dotmemory-clt,2021-12-23,JetBrains dotMemory Command Line Tools for profiling .NET memory usage from the command line.
 dotmemoryunit,2021-12-23,JetBrains dotMemory unit testing framework for testing .NET memory issues.
-dottrace-api,2021-12-23,JetBrains dotTrace Self-profiling API
 dottrace-clt,2021-12-23,JetBrains dotTrace Command Line Tools that enable analyzing performance of .NET applications outside of Visual Studio.
 osquery,2021-12-19,"SQL powered operating system instrumentation, monitoring, and analytics"
 everything-cli,2021-12-15,Command line interface to Everything (also known as ES).
-binutils,2021-12-14,GNU Binutils
 carvel-vendir,2021-12-14,"Carvel vendir is a tool that makes it easy to vendor portions of git repos, github releases, helm charts, docker image contents, etc. declaratively"
 htmlq,2021-12-14,"Like jq, but for HTML. (Uses CSS selectors to extract bits of content from HTML files)"
 libvips,2021-12-14,"A demand-driven, horizontally threaded image processing library"
@@ -1110,6 +1104,7 @@ jabba,2019-12-24,Java Version Manager
 gsudo,2019-12-23,A Sudo for Windows
 k2tf,2019-12-22,Converts Kubernetes API Objects (in YAML format) into HashiCorp's Terraform configuration language.
 fx,2019-12-18,Terminal JSON viewer
+dmg2img,2019-12-17,Converts DMG image file to IMG.
 yori,2019-12-13,"CMD replacement shell that supports backquotes, job control, improves tab completion, file matching, aliases, command history, and more."
 shim,2019-12-04,Create shim for programs.
 topgrade,2019-12-04,"Upgrade everything, keep your system up to date by detecting which tools you use and run their appropriate package managers."
@@ -1218,7 +1213,6 @@ terraform-provider-ibm,2019-06-29,The IBM Cloud provider is used to manage provi
 yq,2019-06-29,A portable command-line YAML processor
 ansicon,2019-06-28,Process ANSI escape sequences for Windows console programs.
 act,2019-06-27,Local Github actions runner.
-gsl-shell,2019-06-21,GSL library shell based on LuaJIT2
 openresty,2019-06-20,Dynamic web platform based on NGINX and LuaJIT.
 dnscrypt-proxy,2019-06-19,"A flexible DNS proxy, with support for encrypted DNS protocols"
 pandoc,2019-06-19,Universal markup converter
@@ -1307,7 +1301,6 @@ curl,2019-04-22,Command line tool and library for transferring data with URLs
 cygwin,2019-04-22,A large collection of GNU and Open Source tools which provide functionality similar to a Linux distribution on Windows.
 dark,2019-04-22,WiX (Windows Installer XML) Toolset Decompiler
 dart,2019-04-22,SDK for the Dart programming language
-datamash,2019-04-22,"GNU datamash is a command-line program which performs basic numeric, textual and statistical operations on input textual data files"
 ddev,2019-04-22,An open source tool that makes it simple to get local PHP development environments up and running in minutes
 deno,2019-04-22,A secure runtime for JavaScript and TypeScript
 dep,2019-04-22,Go dependency management tool
@@ -1330,6 +1323,7 @@ drone,2019-04-22,A self-service Continuous Delivery platform for busy developmen
 duplicacy,2019-04-22,A lock-free deduplication cloud backup tool
 dvc,2019-04-22,"Data & models versioning for ML projects, make them shareable and reproducible"
 edgedriver,2019-04-22,Close the loop on your developer cycle by automating testing of your website in Microsoft Edge (Chromium).
+editorconfig,2019-04-22,Maintain consistent coding styles for multiple developers working on the same project across various editors and IDEs.
 elixir,2019-04-22,A dynamic and functional programming language designed for building scalable and maintainable applications.
 elm,2019-04-22,Elm language compiler.
 erlang,2019-04-22,A programming language used to build massively scalable soft real-time systems with requirements on high availability.
@@ -1351,8 +1345,6 @@ force,2019-04-22,Force.com CLI tool
 fossil,2019-04-22,"A simple, high-reliability, distributed software configuration management system."
 fzf,2019-04-22,A general-purpose command-line fuzzy finder
 gawk,2019-04-22,Interprets a special-purpose programming language that makes it possible to handle simple data-reformatting jobs with just a few lines of code.
-gcc,2019-04-22,GNU Compiler Collection and binutils
-gdb,2019-04-22,GNU Debugger
 gdrive,2019-04-22,Google Drive CLI Client
 geckodriver,2019-04-22,WebDriver for the Firefox web browser.
 genact,2019-04-22,A nonsense activity generator
@@ -1373,7 +1365,6 @@ git-up,2019-04-22,A nicer 'git pull'
 git-with-openssh,2019-04-22,A free and open source distributed version control system.
 gitlab-runner,2019-04-22,Run your jobs and send the results back to GitLab
 gitversion,2019-04-22,Easy Semantic Versioning for projects using Git.
-global,2019-04-22,A source code tagging system that works the same way across diverse environments.
 glslang,2019-04-22,The official reference compiler front end for the OpenGL ES and OpenGL shading languages.
 gnirehtet,2019-04-22,Reverse tethering for Android (no root required)
 gnupg,2019-04-22,A complete and free implementation of the OpenPGP standard.
@@ -1388,8 +1379,6 @@ gradle,2019-04-22,An open-source build automation tool focused on flexibility an
 gradle-bin,2019-04-22,An open-source build automation tool focused on flexibility and performance. (Binaries only without documentation)
 grails,2019-04-22,A powerful Groovy-based web application framework for the JVM built on top of Spring Boot.
 graphviz,2019-04-22,Open source graph visualization software.
-grep,2019-04-22,Print lines matching a pattern.
-groovy,2019-04-22,"A powerful, optionally typed and dynamic language, with static-typing and static compilation capabilities, for the Java platform aimed at improving developer productivity thanks to a concise, familiar and easy to learn syntax."
 gzip,2019-04-22,Popular data compression program.
 hadolint,2019-04-22,Dockerfile linter
 handbrake-cli,2019-04-22,A video transcoder with extensive support for multiple formats. (CLI version)
@@ -1442,9 +1431,7 @@ lilypond,2019-04-22,A music engraving program devoted to producing the highest-q
 llvm,2019-04-22,Collection of modular and reusable compiler and toolchain technologies.
 lua-for-windows,2019-04-22,A 'batteries included environment' for the Lua scripting language on Windows.
 lynx,2019-04-22,Text web browser.
-lzip,2019-04-22,Lzip is a lossless data compressor with a user interface similar to the one of gzip or bzip2
 mailsend-go,2019-04-22,A multi-platform command line tool to send mail via SMTP protocol.
-make,2019-04-22,Build automation tool.
 mariadb,2019-04-22,Community developed fork of MySQL server.
 maven,2019-04-22,Software project management and comprehension tool
 mediainfo,2019-04-22,A convenient unified display of the most relevant technical and tag data for video and audio files.
@@ -1555,7 +1542,6 @@ sccache,2019-04-22,"Shared compilation cache used as a compiler wrapper to avoid
 scholdoc,2019-04-22,"Convert ScholarlyMarkdown documents into the HTML5, LaTeX, and Docx (OOML) formats."
 scons,2019-04-22,A software construction tool
 scrcpy,2019-04-22,Display and control your Android device
-sed,2019-04-22,sed (stream editor) is a non-interactive command-line text editor
 selenium,2019-04-22,A smart proxy server that allows Selenium tests to route commands to remote web browser instances
 seqcli,2019-04-22,Seq command-line client
 shasum,2019-04-22,An approximation of the Unix shasum command.

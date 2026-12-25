@@ -9,38 +9,43 @@ extras,buttercup,https://buttercup.pw/,Cross-Platform passwords & secrets vault
 extras,caprine,https://sindresorhus.com/caprine/,Elegant Facebook Messenger desktop app
 extras,ctypes,https://ystr.github.io/types/,"A file type manager for Windows that allows you to edit program associations, icons, context menus and a few other things."
 extras,dreamset,https://www.dreamset-editor.com/index.php,Satellite receivers settings editor
+extras,emacs,https://www.gnu.org/software/emacs/,"An extensible, customizable, free/libre text editor."
+extras,exe-explorer,https://www.mitec.cz/exe.html,"Executable File Explorer for OS/2, NE, PE32, PE32+ and VxD file types"
 extras,exeinfo-pe,http://www.exeinfo.xn.pl/,"EXE analyzer inspired by PEiD. Designed to detect exe signatures, compressor format and dump internal information."
 extras,falconx,https://chrisandriessen.nl/web/FalconX.html,Center Windows taskbar icons with a variety of animations and options.
 extras,firedm,https://github.com/firedm/FireDM,Multi-connections download manager
 extras,foto-mosaik-edda,https://fmedda.com/en/home,Photo mosaic picture maker
 extras,glogg,https://glogg.bonnefon.org,"A fast, advanced log explorer"
+extras,gnucash,https://www.gnucash.org/,Personal and small-business financial-accounting software
 extras,gridea,https://gridea.dev/en/,A static blog writing client
-extras,hammultiplayer,http://hammultiplayer.org,Small and portable Multi-Medias Player.
 extras,harmony,https://getharmony.xyz/,Music player with a sleek UI
 extras,hibit-startup-manager,https://www.hibitsoft.ir/StartupManager.html,Manage applications that are loaded automatically when Windows starts up.
 extras,hibit-system-information,https://www.hibitsoft.ir/SystemInformation.html,Show detailed information about the configuration of your computer.
 extras,hibit-uninstaller,https://www.hibitsoft.ir/Uninstaller.html,"Completely uninstall stubborn software, windows apps & browser extension."
+extras,hokus,https://www.hokuscms.com,A modern CMS for Hugo
 extras,hxd,https://mh-nexus.de/en/hxd/,Hex and Disk Editor
 extras,liteide,http://liteide.org,"Simple, open source, cross-platform Go IDE"
+extras,lmms,https://lmms.io/,Cross-platform music production software.
 extras,lunarvim,https://www.lunarvim.org/,"Lunarvim is a community-driven framework for neovim, written in lua. It is a full-featured IDE, with a focus on simplicity and ease of use."
 extras,manifold,https://manifold.net/,"Parallel GIS, ETL, data science and DBMS tool"
 extras,manifold-viewer,https://manifold.net/,"File viewer for Manifold - a parallel GIS, ETL, data science and DBMS tool"
 extras,masvis,https://www.lts.a.se/lts/masvis,Stereo audio analyzer for CD-ripping
+extras,mozbackup,http://mozbackup.jasnapaka.com,Create backups of profiles from Mozilla software.
 extras,oni,https://www.onivim.io/,"A retro-futuristic editor, combining Vim-style modal editing with the aesthetics and language features of modern editors."
 extras,onlyoffice-desktopeditors,https://www.onlyoffice.com/apps.aspx,"Office suite that combines text, spreadsheet and presentation editors allowing to create, view and edit documents."
 extras,openboard,https://www.openboard.ch/index.en.html,Interactive whiteboard for schools and universities
 extras,openelement,https://openelement.uk/,A website editor that lets you have total control. Modify any element and style the way you want.
 extras,oranda,https://opensource.axo.dev/oranda/,Generate beautiful landing pages for your developer tools
 extras,oras,https://oras.land/cli/,OCI Registry As Storage (ORAS) is the de facto tool for working with OCI Artifacts that are stored in an OCI Registry
+extras,pari-gp,https://pari.math.u-bordeaux.fr/,PARI/GP is a widely used computer algebra system designed for fast computations in number theory.
 extras,picotorrent,https://picotorrent.org,"A tiny, hackable BitTorrent client with low memory usage, high performance and a native user interface."
-extras,pipp,https://web.archive.org/web/20230604160403/https://sites.google.com/site/astropipp/home,An application designed for pre-processing planetary images before stacking them with image stacking software such as Registax.
 extras,potplayer,https://potplayer.daum.net,Highly customizable media player
 extras,privatezilla,https://www.builtbybel.com/ms-apps/privatezilla,Security and privacy checker for Windows 10
+extras,protege,https://protege.stanford.edu/,"Protege is a free, open-source ontology editor that supports the latest OWL 2.0 standard. Protege has a pluggable architecture, and many plugins for different functionalities are available."
 extras,qmk-toolbox,https://qmk.fm/toolbox/,Toolbox to flash and manage keyboards running the QMK firmware.
 extras,quassel,https://quassel-irc.org,"Modern, cross-platform, distributed IRC client based on the Qt framework."
 extras,quickclipboard,https://quickclipboard.cn/en,"Efficient clipboard management tool with support for text, images, and file history."
 extras,reasonix-desktop,https://reasonix.io,"Reasonix Desktop, official GUI for Reasonix, a DeepSeek-native AI coding agent built to reduce API costs through aggressive context caching."
-extras,registry-finder,https://registry-finder.com/,Registry Finder is an improved replacement for the built-in Windows registry editor
 extras,ripme,https://github.com/ripmeapp2/ripme,Downloads image albums from various websites in bulk.
 extras,ryzen-controller,https://ryzencontroller.com/,Utility for tweaking AMD Ryzen laptops.
 extras,sidekick-browser,https://www.meetsidekick.com/,"A work browser that is focused on productivity, speed, and security."
@@ -63,19 +68,32 @@ extras,vcredist2012,https://support.microsoft.com/en-us/help/2977003/the-latest-
 extras,vcredist2013,https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads,Microsoft Visual C++ Redistributable for Visual Studio 2013.
 extras,visual-arm-emulator,https://salmanarif.bitbucket.io/visual/index.html,A highly visual ARM emulator
 extras,vitrite,http://www.vanmiddlesworth.org/vitrite/,Configures the level of transparency for almost any visible window.
-extras,webcopy,https://www.cyotek.com/cyotek-webcopy,Copy websites locally for offline browsing.
 extras,webpicmd,https://docs.microsoft.com/en-us/iis/install/web-platform-installer,A little tool for deploying your favorite open-source web applications and all the necessary platform components required to get you up and running quickly and seamlessly.
 extras,wexond,https://wexond.net,"A privacy-focused, extensible and beautiful web browser"
+extras,wonderpen,https://www.tominlab.com/en/wonderpen,Professional writing app with a focused and fluid writing experience.
 extras,yubikey-piv-manager,https://developers.yubico.com/yubikey-piv-manager/,Graphical application for configuring a PIV-enabled YubiKey.
 extras,zeronet,https://zeronet.io/,Decentralized websites using Bitcoin crypto and BitTorrent network
 main,aptos-cli,https://aptosnetwork.com,Aptos is a layer 1 blockchain built to support the widespread use of blockchain through better technology and user experience. (CLI)
+main,bc,https://www.gnu.org/software/bc/bc.html,Arbitrary precision numeric processing language
+main,binutils,https://www.gnu.org/software/binutils/,GNU Binutils
 main,bore,http://bore.pub,"A modern, simple TCP tunnel that exposes local ports to a remote server, bypassing standard NAT connection firewalls."
 main,byenow,https://iobureau.com/byenow/,Utility for folder removal
-main,dmg2img,https://web.archive.org/web/20260614071249id_/http://vu1tur.eu.org/tools/,Converts DMG image file to IMG.
+main,cvs,https://www.nongnu.org/cvs,Version control system
+main,datamash,https://www.gnu.org/software/datamash/,"GNU datamash is a command-line program which performs basic numeric, textual and statistical operations on input textual data files"
+main,diffutils,https://www.gnu.org/software/diffutils/,A package of several programs related to finding differences between files
 main,freepascal,https://www.freepascal.org,Professional Pascal compiler.
+main,gcc,https://www.gnu.org/software/gcc/,GNU Compiler Collection and binutils
+main,gdb,https://www.gnu.org/software/gdb/,GNU Debugger
+main,global,https://www.gnu.org/software/global/,A source code tagging system that works the same way across diverse environments.
+main,grep,https://www.gnu.org/software/grep,Print lines matching a pattern.
+main,groovy,https://www.groovy-lang.org,"A powerful, optionally typed and dynamic language, with static-typing and static compilation capabilities, for the Java platform aimed at improving developer productivity thanks to a concise, familiar and easy to learn syntax."
+main,gsl-shell,https://www.nongnu.org/gsl-shell/,GSL library shell based on LuaJIT2
+main,gtypist,https://www.gnu.org/software/gtypist,A universal typing tutor allowing one to practise regularly.
 main,hygen,https://www.hygen.io,The scalable code generator that saves you time
 main,kubeval,https://kubeval.instrumenta.dev,Kubernetes resource files linter
 main,lean-cli,https://leancloud.cn/docs/leanengine_cli.html,LeanEngine Command Line Tool
+main,lzip,https://www.nongnu.org/lzip/lzip.html,Lzip is a lossless data compressor with a user interface similar to the one of gzip or bzip2
+main,make,https://www.gnu.org/software/make/,Build automation tool.
 main,pdftk,https://www.pdflabs.com/tools/pdftk-server/,A command-line tool for working with PDFs.
 main,pik,https://crates.io/crates/pik,A interactive tool that helps to find and kill process.
 main,plow,https://deepwiki.com/six-ddc/plow,A high-performance HTTP benchmarking tool that includes a real-time web UI and terminal display.
@@ -83,7 +101,9 @@ main,postgrest,https://postgrest.org,REST API for any Postgres database
 main,procyon,https://bitbucket.org/mstrobel/procyon/,Java decompiler
 main,puppet-agent,https://puppetlabs.com,An open-core software configuration management tool.
 main,reasonix,https://reasonix.io,"Reasonix CLI, official CLI for Reasonix, a DeepSeek-native AI coding agent built to reduce API costs through aggressive context caching."
+main,sed,https://www.gnu.org/software/sed,sed (stream editor) is a non-interactive command-line text editor
 main,sentinel,https://www.hashicorp.com/sentinel,"An embeddable policy as code framework to enable fine-grained, logic-based policy decisions."
+main,units,https://www.gnu.org/software/units/,Tool to convert quantities between different systems of measurement
 main,x265,https://www.x265.org,Encodes video or images into an H.265 / HEVC bitstream.
 main,xpdf-tools,https://www.xpdfreader.com,Several command-line utilities to read and extract data from PDF files
 main,xpdf-tools-lsp,https://www.xpdfreader.com/,All language support packages for xpdf-tools

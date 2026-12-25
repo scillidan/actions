@@ -1,4 +1,6 @@
 bucket,name,deprecated_date,description
+extras,ida-free,2026-12-24,A multi-processor disassembler and debugger that offers so many features it is hard to describe them all
+extras,qq-nt,2026-12-22,An instant messaging software service developed by Tencent
 extras,kanata-cmd,2026-12-17,"A software keyboard remapper, compiled with cmd support."
 extras,vncviewer,2026-11-20,Control VNC enabled computers.
 extras,altsendme,2026-11-01,A peer-to-peer file transfer tool that sends files directly without using cloud storage.

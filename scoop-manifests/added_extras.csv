@@ -411,7 +411,6 @@ notepad4,2024-12-12,Light-weight Scintilla based text editor for Windows
 novelwriter,2024-12-09,A markdown-like editor for novels
 grain,2024-12-07,A modern web staple. Grain is a new language that puts academic language features to work.
 pympress,2024-12-07,Pympress is a PDF presentation tool designed for dual-screen setups such as presentations and public talks.
-qq-nt,2024-11-30,An instant messaging software service developed by Tencent
 hiddify,2024-11-27,"A cross-platform auto-proxy client based on the Sing-box universal proxy toolchain, supporting protocols such as Sing-box, Xray, TUIC, Hysteria, Reality, Trojan, SSH, etc., and providing secure and flexible network access."
 pixelflasher,2024-11-27,Pixel phone flashing GUI utility with features
 wealthfolio,2024-11-18,A wealth management tool designed to help users track and manage their financial portfolios.
@@ -439,7 +438,6 @@ auto-screenshot,2024-10-04,Automatic screenshots at fixed time intervals
 zebar,2024-10-04,"Zebar is a tool for creating customizable and cross-platform taskbars, desktop widgets, and popups."
 angr-management,2024-10-01,"The official GUI for angr, an open-source binary analysis platform for Python"
 fricas,2024-10-01,FriCAS is a general purpose computer algebra system (CAS).
-pari-gp,2024-10-01,PARI/GP is a widely used computer algebra system designed for fast computations in number theory.
 netbird,2024-09-29,"Connect your devices into a secure WireGuard®-based overlay network with SSO, MFA and granular access controls."
 dra,2024-09-28,A command line tool to download release assets from GitHub
 ollama-full,2024-09-28,Get up and running with large language models locally.
@@ -611,7 +609,6 @@ windhawk,2024-01-16,Customization marketplace for Windows programs.
 clashtui,2024-01-15,A Mihomo (Clash.Meta)/sing-box TUI application
 hello-http,2024-01-15,"A cross-platform HTTP client desktop application for testing HTTP and REST APIs, WebSocket, GraphQL (including subscriptions) and gRPC endpoints."
 mqtt-cli,2024-01-15,MQTT CLI is a useful command line interface for connecting various MQTT clients supporting MQTT 5.0 and 3.1.1 
-protege,2024-01-15,"Protege is a free, open-source ontology editor that supports the latest OWL 2.0 standard. Protege has a pluggable architecture, and many plugins for different functionalities are available."
 whepfrom,2024-01-15,WHEP to RTP/RTSP tool.
 whipinto,2024-01-15,RTP/RTSP to WHIP tool.
 chdig,2024-01-14,Dig into ClickHouse with TUI interface.
@@ -857,7 +854,6 @@ hekasoft-backup-restore,2022-08-18,"Hekasoft Backup & Restore provides a reliabl
 kavita,2022-08-18,"Kavita is a fast, feature rich, cross platform reading server. Built with a focus for manga and the goal of being a full solution for all your reading needs."
 vortexdm,2022-08-18,Multi-connections download manager
 authpass,2022-08-15,Open-source password manager compatible with KeePass
-exe-explorer,2022-08-15,"Executable File Explorer for OS/2, NE, PE32, PE32+ and VxD file types"
 gtk-sharp,2022-08-15,Runtime library for Gtk-based applications on Microsoft .NET
 petools,2022-08-15,"Portable executable (PE) manipulation toolkit. Process Viewer and PE files Editor, Dumper, Rebuilder, Comparator, Analyzer are included."
 green-tunnel,2022-08-13,Anti-censorship utility designed to bypass the DPI (Deep Packet Inspection) system that is put in place by various ISPs to block access to certain websites.
@@ -892,7 +888,6 @@ vosviewer,2022-07-26,VOSviewer is a software tool for constructing and visualizi
 qrscan,2022-07-22,Scan a QR code in the terminal using the system camera or a given image
 xnview,2022-07-22,"Photo viewer, image resizer & batch converter"
 appflowy,2022-07-21,An open-source alternative to Notion. You are in charge of your data and customizations.
-houdoku,2022-07-20,Manga reader and library manager for the desktop
 irfanview-lean,2022-07-19,"A fast, compact and innovative graphic viewer (without PlugIns)"
 wechat,2022-07-19,Free messaging and calling app by Tencent
 caret,2022-07-16,"Caret: Markdown editor for Mac, Windows and Linux"
@@ -1110,7 +1105,6 @@ gephi,2022-01-24,Visualization and exploration software for all kinds of graphs 
 libreoffice,2022-01-24,"Powerful and free office suite, a successor to OpenOffice(.org)."
 kopiaui,2022-01-23,Fast and secure open source backup.
 propertree,2022-01-23,Cross platform GUI plist editor written in python.
-wonderpen,2022-01-23,Professional writing app with a focused and fluid writing experience.
 mdloader,2022-01-22,Massdrop Loader is used to read firmware from and write firmware to Massdrop keyboards
 monokle,2022-01-22,"K8s tool for creating, validating, debugging and managing manifests."
 smartsystemmenu,2022-01-22,A tool extends system menu of all windows in the system.
@@ -1138,6 +1132,7 @@ win11dragdroptaskbarfix,2022-01-11,Fixes the missing 'Drag & Drop to the Taskbar
 firemin,2022-01-10,Utility to reduce the memory usage of Firefox or other browsers
 modernflyouts,2022-01-10,"A replacement for the built-in audio flyout UI, with a Modern Fluent Design."
 openvpn-connect,2022-01-10,A flexible virtual private network (VPN) solution to secure data communications.
+registry-finder,2022-01-10,Registry Finder is an improved replacement for the built-in Windows registry editor
 wavebox-classic,2022-01-10,"Bring all your web communication tools together for faster, smarter working."
 yaffplayer,2022-01-10,A simple video player based on FFmpeg libraries.
 imdone,2022-01-09,Simple and powerful kanban board built on top of plain text markdown files or code.
@@ -1189,7 +1184,6 @@ syncplay,2021-12-27,"Solution to synchronize video playback across multiple inst
 wsa-pacman,2021-12-27,A GUI package manager and package installer for Windows Subsystem for Android (WSA)
 mongodb-compass,2021-12-26,"An interactive tool for querying, optimizing, and analyzing MongoDB data"
 activemq,2021-12-24,Multi-protocol and Java-based message broker
-compatibility-manager,2021-12-24,A Windows app for bulk editing compatibility settings
 scoop-completion,2021-12-24,A Scoop tab completion module for PowerShell
 superf4,2021-12-24,Force quit apps by pressing Ctrl-Alt-F4
 video-compare,2021-12-24,Split screen video comparison tool using FFmpeg and SDL2.
@@ -1223,6 +1217,7 @@ vcredist2022,2021-12-14,Microsoft Visual C++ Redistributable for Visual Studio 2
 free-manga-downloader2,2021-12-13,"Active fork of Free Manga Downloader, an application for managing and downloading manga from various websites."
 pidgin,2021-12-13,"Universal instant messaging program supporting AIM, ICQ, Google Talk, Jabber/XMPP, MSN Messenger, Yahoo!, Bonjour, Gadu-Gadu, IRC, MXit, Novell GroupWise Messenger, Lotus Sametime, SILC, SIMPLE, MySpaceIM, and Zephyr"
 pyzo,2021-12-13,The Interactive editor for scientific Python
+webcopy,2021-12-13,Copy websites locally for offline browsing.
 eclipse-embedcpp,2021-12-08,Eclipse IDE for Embedded C and C++ Developers
 mucommander,2021-12-08,Dual-pane file manager
 gopher360,2021-12-06,App to turn a controller into a mouse and keyboard
@@ -1303,7 +1298,6 @@ logbert,2021-02-14,"Advanced log message viewer for log4net, log4j and others"
 dockercompletion,2021-02-08,Docker command completion for PowerShell
 matterbridge,2021-02-08,Bridges between a growing number of protocols
 matterircd,2021-02-08,Connects to mattermost or slack using IRC-client.
-micmute,2021-02-08,Microphone controller using keyboard/mouse shortcuts
 scene-builder,2021-02-01,"A visual, drag n drop, layout tool for designing JavaFX application user interfaces."
 picgo,2021-01-20,Image uploader/manager
 syncthingtray,2021-01-20,Tray application for Syncthing
@@ -1676,6 +1670,7 @@ ffqueue,2019-04-29,(Yet another) graphical user interface for FFMpeg with compre
 freecad,2019-04-29,A free and open-source multi-platform parametric 3D modeler.
 listary,2019-04-29,A revolutionary search utility.
 pritunl-client,2019-04-29,OpenVPN Client
+pipp,2019-04-28,An application designed for pre-processing planetary images before stacking them with image stacking software such as Registax.
 celestia,2019-04-21,Real-time 3D visualization of space
 windowsspyblocker,2019-04-20,Block spying and tracking on Windows
 gmkvextractgui,2019-04-17,A GUI for mkvextract utility (part of MKVToolNix) which incorporates most (if not all) functionality of mkvextract and mkvinfo utilities.
@@ -1710,6 +1705,7 @@ lazarus,2019-03-25,A Delphi compatible cross-platform IDE for Rapid Application 
 basilisk,2019-03-21,A XUL-based web-browser demonstrating the Unified XUL Platform (UXP). This browser is a close twin to pre-Servo Firefox in how it operates.
 commandbox,2019-03-21,"A standalone, native tool for Windows, Mac, and Linux that will provide you with a Command Line Interface (CLI) for developer productivity, tool interaction, package management, embedded CFML server, application scaffolding, and some sweet ASCII art"
 dupeguru,2019-03-21,Duplicates file finder
+hammultiplayer,2019-03-21,Small and portable Multi-Medias Player.
 mediacreationtool,2019-03-21,Create your own Windows 10 installation media using either a USB flash drive or a DVD
 privoxy,2019-03-21,"a non-caching web proxy with advanced filtering capabilities for enhancing privacy, modifying web page data and HTTP headers, controlling access, and removing ads and other obnoxious Internet junk."
 pspad,2019-03-21,A text editor for developers
@@ -1841,7 +1837,6 @@ eclipse-rcp,2019-01-14,Eclipse IDE for RCP and RAP Developers
 eclipse-scout,2019-01-14,Eclipse IDE for Scout Developers
 eclipse-sdk,2019-01-14,Eclipse SDK
 elasticsearch,2019-01-14,"Distributed, RESTful Search Engine"
-emacs,2019-01-14,"An extensible, customizable, free/libre text editor."
 enpass,2019-01-14,A cross-platform password management app to securely store passwords and other credentials in a virtual vault locked with a master password.
 enso,2019-01-14,A feature-rich descendant of Enso Community Edition
 etcher,2019-01-14,"Flash OS images to SD cards & USB drives, safely and easily."
@@ -1880,7 +1875,6 @@ gimp,2019-01-14,GNU Image Manipulation Program
 gitextensions,2019-01-14,A graphical user interface for Git that allows you to control Git without using the commandline.
 github,2019-01-14,Extend your GitHub workflow beyond your browser.
 gitkraken,2019-01-14,A Git client which helps you track and manage changes to your code.
-gnucash,2019-01-14,Personal and small-business financial-accounting software
 godot,2019-01-14,"A feature-packed, cross-platform game engine to create 2D and 3D games from a unified interface."
 godot-mono,2019-01-14,"A feature-packed, cross-platform game engine to create 2D and 3D games from a unified interface."
 goldendict,2019-01-14,A feature-rich dictionary lookup program
@@ -1898,7 +1892,6 @@ honeyview,2019-01-14,A fast image viewer
 hosts-file-editor,2019-01-14,Easily edit and manage the hosts file
 hwinfo,2019-01-14,"Comprehensive Hardware Analysis, Monitoring and Reporting for Windows and DOS."
 hwmonitor,2019-01-14,"A hardware monitoring program that reads PC systems main health sensors : voltages, temperatures, fans speed."
-ida-free,2019-01-14,A multi-processor disassembler and debugger that offers so many features it is hard to describe them all
 idea,2019-01-14,Cross-Platform IDE for Java by JetBrains.
 ilspy,2019-01-14,.NET assembly browser and decompiler.
 imageglass,2019-01-14,"A lightweight, versatile image viewer"

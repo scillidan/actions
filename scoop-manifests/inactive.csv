@@ -1,4 +1,5 @@
 bucket,name,latest_update,description
+extras,compatibility-manager,2021-12-24,A Windows app for bulk editing compatibility settings
 extras,gog-galaxy-plugin-downloader,2021-12-17,GOG Galaxy 2.0 plugin downloader
 extras,hourglass,2021-12-13,The simple countdown timer for Windows
 extras,soundnode,2021-12-07,SoundCloud desktop application
@@ -224,6 +225,7 @@ extras,pocketsphinx,2019-07-28,"Lightweight speech recognition engine, specifica
 extras,sphinxtrain,2019-07-28,Open source acoustic model trainer.
 extras,sandman,2019-07-23,An application built with late night developers in mind.
 extras,markn,2019-02-07,Lightweight markdown viewer.
+main,dottrace-api,2021-12-23,JetBrains dotTrace Self-profiling API
 main,i2p,2021-12-20,An anonymizing network.
 main,i2p-zero,2021-12-20,"Zero dependency, small footprint, cross-platform I2P Java Router with simple tunnel/socks controller and SAM interface"
 main,cfr,2021-12-19,Java decompiler
@@ -246,7 +248,6 @@ main,opus-tools,2021-05-22,"Command-line utilities to encode, inspect, and decod
 main,buck,2021-04-01,A high-performance build tool.
 main,sigrok,2021-03-01,A command line utility for the sigrok software.
 main,vimtutor,2021-01-22,The vimtutor that comes with Vim for Windows doesn't work with Scoop. This one does.
-main,editorconfig,2021-01-14,Maintain consistent coding styles for multiple developers working on the same project across various editors and IDEs.
 main,gitignore,2021-01-14,Fetches .gitignore file templates from gitignore.io and writes them to standard output.
 main,gitomatic,2021-01-14,A tool to monitor git repositories and automatically pull & push changes.
 main,figlet,2021-01-13,Create large letters using ASCII art out of ordinary text.

@@ -1,4 +1,6 @@
 bucket,name,archived_date,description
+extras,micmute,2026-12-22,Microphone controller using keyboard/mouse shortcuts
+extras,houdoku,2026-12-19,Manga reader and library manager for the desktop
 extras,butane,2026-12-04,Translates Butane configs into Ignition configs.
 extras,devdocs,2026-12-04,A full-featured desktop app for DevDocs.io
 extras,ueli,2026-12-03,A keystroke launcher
@@ -97,9 +99,9 @@ extras,ssh-agent-wsl,2020-03-15,Use the Windows SSH agent from inside WSL
 extras,noty,2019-11-15,Autosaving sticky note with support for multiple notes without needing multiple windows.
 extras,yubikey-piv-manager,2019-03-12,Graphical application for configuring a PIV-enabled YubiKey.
 extras,notepad2-mod,2018-08-12,"A Notepad2 fork, a fast and light-weight Notepad-like text editor with syntax highlighting."
+main,openfang,2026-12-22,Open-source Agent Operating System.
 main,druk,2026-12-14,"Terminal code editor with a file tree, tabs, search, git integration and syntax highlighting."
 main,tabby-agent,2026-12-09,Self-hosted AI coding assistant.
-main,openfang,2026-12-07,Open-source Agent Operating System.
 main,localstack,2026-11-26,A fully functional local AWS cloud stack. Develop and test your cloud & Serverless apps offline.
 main,reasonix,2026-11-12,"Reasonix CLI, official CLI for Reasonix, a DeepSeek-native AI coding agent built to reduce API costs through aggressive context caching."
 main,armor,2026-09-27,"Uncomplicated, modern HTTP server"
