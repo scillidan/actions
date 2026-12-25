@@ -2,8 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>CTAN: New Packages</title>
   <id>urn:rss-preread:ctan-ann</id>
-  <updated>2026-12-22T19:00:20Z</updated>
+  <updated>2026-12-24T10:50:33Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/ctan-ann.xml" />
+  <entry>
+    <id>https://www.ctan.org/ctan-ann/id/ayz4-WKnhrG8jTGA@prptp</id>
+    <title>enumtable</title>
+    <link href="https://ctan.org/pkg/enumtable" />
+    <updated>2026-12-24T10:50:33Z</updated>
+    <summary type="html">Table whose rows are numbered automatically</summary>
+  </entry>
+  <entry>
+    <id>https://www.ctan.org/ctan-ann/id/ayzuZtziIx6a_Q8x@prptp</id>
+    <title>xcm-unicode</title>
+    <link href="https://ctan.org/pkg/xcm-unicode" />
+    <updated>2026-12-24T10:05:26Z</updated>
+    <summary type="html">Extended support for cm-unicode OTF fonts</summary>
+  </entry>
   <entry>
     <id>https://www.ctan.org/ctan-ann/id/ayrIxMJ8W8zFd1FD@prptp</id>
     <title>beamertheme-saiku</title>

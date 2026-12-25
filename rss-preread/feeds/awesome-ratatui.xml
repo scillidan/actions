@@ -2,8 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>awesome-ratatui: New Additions</title>
   <id>urn:rss-preread:awesome-ratatui</id>
-  <updated>2026-12-22T12:33:24Z</updated>
+  <updated>2026-12-25T02:09:55Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/awesome-ratatui.xml" />
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/f8dc395629b01ef55a3baae5d95f71be950c12ff</id>
+    <title>llmrace</title>
+    <link href="https://github.com/dfbustosus/llmrace" />
+    <updated>2026-12-25T02:09:55Z</updated>
+    <summary type="html">Adds [llmrace](https://github.com/dfbustosus/llmrace), which races cloud and local LLMs head-to-head, to Assistants, Chat, and Models.</summary>
+  </entry>
   <entry>
     <id>https://github.com/ratatui/awesome-ratatui/commit/e743ba0cfc8ec545935c7e668bec62ba23aabdc9</id>
     <title>the awesome.ratatui.rs site</title>
