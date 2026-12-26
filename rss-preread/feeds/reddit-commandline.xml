@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Reddit: r/commandline (New)</title>
+  <id>urn:rss-preread:reddit-commandline</id>
+  <updated>2026-12-26T12:41:42Z</updated>
+  <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/reddit-commandline.xml" />
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1ytzmfc/i_wrote_a_shell_in_c_with_everything_i_used_to/</id>
+    <title>I wrote a shell in C with everything I used to install via plugins — crush &lt;3</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1ytzmfc/i_wrote_a_shell_in_c_with_everything_i_used_to/" />
+    <updated>2026-12-26T12:41:42Z</updated>
+    <summary type="html">I wrote a shell in C with everything I used to install via plugins — crush &lt;3
+
+I kept assembling the same shell setup everywhere: autosuggestions plugin, syntax highlighting plugin, a prompt theme, an ls replacement, a plugin manager to hold it all together. So I wrote crush, a small C11 shell with the good parts built in and zero dependencies:</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1yty2sg/were_working_on_a_terminal_feature_on_phones_for/</id>
+    <title>We're working on a terminal feature on phones for devs (remote desktop). Looking for honest feedback</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1yty2sg/were_working_on_a_terminal_feature_on_phones_for/" />
+    <updated>2026-12-26T11:04:02Z</updated>
+    <summary type="html">We're working on a terminal feature on phones for devs (remote desktop). Looking for honest feedback</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1ytsamy/whats_the_weirdest_reason_a_script_worked_in_your/</id>
+    <title>what's the weirdest reason a script worked in your terminal but failed in cron?</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1ytsamy/whats_the_weirdest_reason_a_script_worked_in_your/" />
+    <updated>2026-12-26T04:52:10Z</updated>
+    <summary type="html">what's the weirdest reason a script worked in your terminal but failed in cron?
+
+collecting real examples. the usual ones are PATH, the wrong starting folder, and variables that only exist in your shell profile. what's the weirdest one you've hit, and how did you find it?</summary>
+  </entry>
+</feed>

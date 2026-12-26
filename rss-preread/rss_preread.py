@@ -54,6 +54,7 @@ TYPST_EXCLUDE = CTAN_EXCLUDE + (r"\bacademic\b",)
 TYPST_FIRST_RELEASE = {"1.0.0", "0.1.0", "0.0.1"}
 
 NEOVIM_LINK = re.compile(r"^\s*-\s*\[([^\]]+)\]\((https?://[^)]+)\)\s*-\s*(.+)")
+REDDIT_BODY_LIMIT = 300
 
 
 class Feed(NamedTuple):
@@ -252,6 +253,36 @@ def handle_fdroid(feed, known):
         for e in feed.entries
         if not source_known(known, e.link)
     ]
+
+
+def reddit_first_paragraph(raw):
+    for block in re.findall(r"<p\b[^>]*>(.*?)</p>", raw or "", re.S | re.I):
+        text = html.unescape(re.sub(r"<[^>]+>", "", block))
+        text = re.sub(r"\s+", " ", text).strip()
+        if not text or re.match(r"^-\s*\(/u/[^)]+\)", text):
+            continue
+        return text
+    return ""
+
+
+def reddit_summary(title, raw):
+    body = reddit_first_paragraph(raw)
+    if len(body) > REDDIT_BODY_LIMIT:
+        body = body[:REDDIT_BODY_LIMIT].rstrip() + "…"
+    return f"{title}\n\n{body}" if body else title
+
+
+def handle_reddit(feed, known):
+    out = []
+    seen = set()
+    for e in feed.entries:
+        if source_known(known, e.link) or e.link in seen:
+            continue
+        seen.add(e.link)
+        raw = e.content[0].value if e.get("content") else e.get("summary", "")
+        title = e.title.strip()
+        out.append(build(e, e.link, title, e.link, reddit_summary(title, raw)))
+    return out
 
 
 def handle_awesome_ratatui(feed, known):
@@ -459,6 +490,12 @@ FEEDS = [
         handle_fdroid,
     ),
     Feed(
+        "reddit-commandline",
+        "https://openrss.org/feed/www.reddit.com/r/commandline/new/",
+        "Reddit: r/commandline (New)",
+        handle_reddit,
+    ),
+    Feed(
         "awesome-ratatui",
         "https://github.com/ratatui/awesome-ratatui/commits.atom",
         "awesome-ratatui: New Additions",
@@ -614,6 +651,25 @@ def selftest():
     assert first_github(
         "see https://github.com/ratatui/awesome-ratatui/x and https://github.com/v/c"
     ) == ("https://github.com/v/c")
+    assert (
+        reddit_first_paragraph(
+            "<p>Use <code>cd -</code>\n for <strong>speed</strong>.</p><p>Later.</p>"
+        )
+        == "Use cd - for speed."
+    )
+    assert (
+        reddit_first_paragraph(
+            '<p><a href="x"><img src="i"></a></p>'
+            '<p>- (/u/someone) <a href="x">December 25, 2026</a></p>'
+        )
+        == ""
+    )
+    assert reddit_summary("Title", "<p>Body</p>") == "Title\n\nBody"
+    assert reddit_summary("Title", "<p><img src='i'></p>") == "Title"
+    assert reddit_summary("Title", "<p>" + "x" * 400 + "</p>").endswith("…")
+    assert (
+        len(reddit_summary("Title", "<p>" + "x" * 400 + "</p>").split("\n\n")[1]) == 301
+    )
 
     nvim = (
         "- [L/macscroll.nvim](https://github.com/L/macscroll.nvim) - macOS scrolling."

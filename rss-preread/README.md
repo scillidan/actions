@@ -15,6 +15,7 @@ from the feed file.
 | --- | --- |
 | https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/terminal-trove.xml | https://terminaltrove.com/new.xml |
 | https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/fdroid-new-apps.xml | https://newapps.f-droid.othing.xyz/new_apps.en-US.xml |
+| https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/reddit-commandline.xml | https://openrss.org/feed/www.reddit.com/r/commandline/new/ |
 | https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/awesome-ratatui.xml | https://github.com/ratatui/awesome-ratatui/commits.atom |
 | https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/awesome-neovim.xml | https://github.com/rockerBOO/awesome-neovim/commits.atom |
 | https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/ctan-ann.xml | https://www.ctan.org/ctan-ann/atom |
@@ -30,10 +31,15 @@ instead.
 | --- | --- | --- | --- | --- |
 | terminal-trove | all | unchanged | tool repo from the page's JSON-LD (GitHub/Codeberg) | short summary |
 | fdroid-new-apps | all | unchanged | package page | short summary |
+| reddit-commandline | all | unchanged | Reddit post | title + first paragraph (max 300 chars) |
 | awesome-ratatui | `Add ...` commits | `Add xxx (#n)` → `xxx` | "Link to your project" URL | "Description" section |
 | awesome-neovim | `Add ...` commits | link text | URL of the added line | text after ` - ` |
 | ctan-ann | `New on CTAN:` | package name | `https://ctan.org/pkg/...` | `Summary description:` |
 | typst-packages | versions `1.0.0`, `0.1.0`, `0.0.1` | package name | `https://typst.app/universe/package/...` | none |
+
+`reddit-commandline` uses the third-party Open RSS mirror because Reddit no
+longer serves public RSS/JSON feeds. Entries are deduplicated by post URL
+(both against previously published entries and within the same fetch).
 
 CTAN entries are dropped when the package title or its CTAN topics contain
 `thesis`, `university`, `math`, `chemical`, `physics`, `letter`, `resume`, `cv`
