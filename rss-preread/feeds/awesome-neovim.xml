@@ -2,8 +2,43 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>awesome-neovim: New Plugins</title>
   <id>urn:rss-preread:awesome-neovim</id>
-  <updated>2026-12-23T13:35:43Z</updated>
+  <updated>2026-12-25T07:54:52Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/awesome-neovim.xml" />
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/09990b8efc5478085fdd0569f40f939118bf2573#https://github.com/drealform/contrepoint.nvim</id>
+    <title>drealform/contrepoint.nvim</title>
+    <link href="https://github.com/drealform/contrepoint.nvim" />
+    <updated>2026-12-25T07:54:52Z</updated>
+    <summary type="html">Apply AI-generated code from the Contrepoint app one change at a time, so you understand and decide what lands.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/c719c6c2402b3643fcf0ff01344dc0e3ae344ce9#https://github.com/shellheim/ashaar.nvim</id>
+    <title>shellheim/ashaar.nvim</title>
+    <link href="https://github.com/shellheim/ashaar.nvim" />
+    <updated>2026-12-25T07:46:08Z</updated>
+    <summary type="html">Random Urdu couplets in Roman script for the footer of an `alpha` start screen.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/4a631ee7ee47dd713efc9a4c8d20274851c57a90#https://github.com/akyTheDev/iz.nvim</id>
+    <title>akyTheDev/iz.nvim</title>
+    <link href="https://github.com/akyTheDev/iz.nvim" />
+    <updated>2026-12-25T07:42:08Z</updated>
+    <summary type="html">Review loop for AI coding agents: stage hunks to approve them, send line comments to the agent, and check its replies in the diff.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/dbc9e412ae1f54ef69409e75af25158597699785#https://github.com/olimorris/agentsdk.nvim</id>
+    <title>olimorris/agentsdk.nvim</title>
+    <link href="https://github.com/olimorris/agentsdk.nvim" />
+    <updated>2026-12-25T07:39:10Z</updated>
+    <summary type="html">SDK for connecting plugins to LLMs and agents, over HTTP and ACP.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/fe73cdbe40bcc3942d73c7b23443dbda50dc6375#https://github.com/luigimorel/schemalint.nvim</id>
+    <title>luigimorel/schemalint.nvim</title>
+    <link href="https://github.com/luigimorel/schemalint.nvim" />
+    <updated>2026-12-25T07:38:11Z</updated>
+    <summary type="html">An adapter for [schemalint](https://github.com/kristiandupont/schemalint), the PostgreSQL database-schema linter.</summary>
+  </entry>
   <entry>
     <id>https://github.com/rockerBOO/awesome-neovim/commit/5578e975db1c96ae5b32c9b6ee2d9617ee7e8058#https://github.com/vishnupeas/patagonia.nvim</id>
     <title>vishnupeas/patagonia.nvim</title>
