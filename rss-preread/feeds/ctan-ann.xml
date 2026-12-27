@@ -2,8 +2,85 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>CTAN: New Packages</title>
   <id>urn:rss-preread:ctan-ann</id>
-  <updated>2026-12-24T10:50:33Z</updated>
+  <updated>2026-12-26T20:45:20Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/ctan-ann.xml" />
+  <entry>
+    <id>https://www.ctan.org/ctan-ann/id/53e1870f831ef8db@hogwart</id>
+    <title>osgdoc</title>
+    <link href="https://ctan.org/pkg/osgdoc" />
+    <updated>2026-12-26T20:45:20Z</updated>
+    <summary type="html">Small wrapper around cnltx-doc with additional documentation macros</summary>
+  </entry>
+  <entry>
+    <id>https://www.ctan.org/ctan-ann/id/53e1870d2d13933b@hogwart</id>
+    <title>semcat</title>
+    <link href="https://ctan.org/pkg/semcat" />
+    <updated>2026-12-26T20:44:57Z</updated>
+    <summary type="html">Semantic-category markup for passages: inline, block, and floating, with QR annotations</summary>
+  </entry>
+  <entry>
+    <id>https://www.ctan.org/ctan-ann/id/53e1870803854760@hogwart</id>
+    <title>osglistings</title>
+    <link href="https://ctan.org/pkg/osglistings" />
+    <updated>2026-12-26T20:44:47Z</updated>
+    <summary type="html">minted-based code-listing front end for LuaLaTeX with themeable styles and annotations</summary>
+  </entry>
+  <entry>
+    <id>https://www.ctan.org/ctan-ann/id/53e18703bfb13112@hogwart</id>
+    <title>ansiterm</title>
+    <link href="https://ctan.org/pkg/ansiterm" />
+    <updated>2026-12-26T20:44:33Z</updated>
+    <summary type="html">ANSI-aware, optionally executable terminal windows for LuaLaTeX</summary>
+  </entry>
+  <entry>
+    <id>https://www.ctan.org/ctan-ann/id/53e186fedb5059b9@hogwart</id>
+    <title>lttalk-theme-tuc-2019</title>
+    <link href="https://ctan.org/pkg/lttalk-theme-tuc-2019" />
+    <updated>2026-12-26T20:44:21Z</updated>
+    <summary type="html">Unofficial TU Chemnitz presentation theme for the ltx-talk class</summary>
+  </entry>
+  <entry>
+    <id>https://www.ctan.org/ctan-ann/id/53e186f928943a9e@hogwart</id>
+    <title>lttalk-themeengine</title>
+    <link href="https://ctan.org/pkg/lttalk-themeengine" />
+    <updated>2026-12-26T20:44:00Z</updated>
+    <summary type="html">Theme engine for the ltx-talk presentation class: layouts, colours, and fonts</summary>
+  </entry>
+  <entry>
+    <id>https://www.ctan.org/ctan-ann/id/53e186f40b25835a@hogwart</id>
+    <title>osgstyler</title>
+    <link href="https://ctan.org/pkg/osgstyler" />
+    <updated>2026-12-26T20:43:46Z</updated>
+    <summary type="html">Template-based, theme-independent styles for LaTeX: palettes, roles, and decorations</summary>
+  </entry>
+  <entry>
+    <id>https://www.ctan.org/ctan-ann/id/53e186f26ad2ebbb@hogwart</id>
+    <title>langselect</title>
+    <link href="https://ctan.org/pkg/langselect" />
+    <updated>2026-12-26T20:43:32Z</updated>
+    <summary type="html">Several language versions of a document from a single LaTeX source</summary>
+  </entry>
+  <entry>
+    <id>https://www.ctan.org/ctan-ann/id/53e186f0f776e8d8@hogwart</id>
+    <title>tagdirtree</title>
+    <link href="https://ctan.org/pkg/tagdirtree" />
+    <updated>2026-12-26T20:43:22Z</updated>
+    <summary type="html">Accessible directory-tree listings as nested, taggable lists</summary>
+  </entry>
+  <entry>
+    <id>https://www.ctan.org/ctan-ann/id/53e186ebc4df5c45@hogwart</id>
+    <title>tagpax</title>
+    <link href="https://ctan.org/pkg/tagpax" />
+    <updated>2026-12-26T20:43:14Z</updated>
+    <summary type="html">Import tagged PDF documents into a new tagged PDF, preserving their logical structure</summary>
+  </entry>
+  <entry>
+    <id>https://www.ctan.org/ctan-ann/id/53e186e66fcd3473@hogwart</id>
+    <title>osgmodes</title>
+    <link href="https://ctan.org/pkg/osgmodes" />
+    <updated>2026-12-26T20:43:01Z</updated>
+    <summary type="html">Portable document modes for LaTeX: one source for presentations, handouts, scripts, and more</summary>
+  </entry>
   <entry>
     <id>https://www.ctan.org/ctan-ann/id/ayz4-WKnhrG8jTGA@prptp</id>
     <title>enumtable</title>
