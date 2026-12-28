@@ -1,4 +1,6 @@
 bucket,name,latest_update,description
+extras,search-deflector,2021-12-25,A small program that forwards searches from Cortana to your preferred browser and search engine
+extras,superf4,2021-12-25,Force quit apps by pressing Ctrl-Alt-F4
 extras,compatibility-manager,2021-12-24,A Windows app for bulk editing compatibility settings
 extras,gog-galaxy-plugin-downloader,2021-12-17,GOG Galaxy 2.0 plugin downloader
 extras,hourglass,2021-12-13,The simple countdown timer for Windows
@@ -175,7 +177,6 @@ extras,virtualdub,2020-08-23,Video capture/processing utility
 extras,weebp,2020-08-23,"A wallpaper engine, set any window as your wallpaper."
 extras,winyl,2020-08-23,A FOS digital audio player and music library application for organizing and playing audio on Windows.
 extras,wurl,2020-08-23,A console client for websocket protocol
-extras,deadlock,2020-08-19,"Unlock files or folders that cannot be deleted, copied, renamed or moved."
 extras,traymond,2020-07-26,A simple Windows app for minimizing windows to tray icons
 extras,dn-tool-container,2020-07-25,Extendable application which can install multiple tools.
 extras,peerblock,2020-07-12,"An IP filter for Windows 7/10, forked from PeerGuardian 2"

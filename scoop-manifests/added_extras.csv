@@ -854,6 +854,7 @@ hekasoft-backup-restore,2022-08-18,"Hekasoft Backup & Restore provides a reliabl
 kavita,2022-08-18,"Kavita is a fast, feature rich, cross platform reading server. Built with a focus for manga and the goal of being a full solution for all your reading needs."
 vortexdm,2022-08-18,Multi-connections download manager
 authpass,2022-08-15,Open-source password manager compatible with KeePass
+exe-explorer,2022-08-15,"Executable File Explorer for OS/2, NE, PE32, PE32+ and VxD file types"
 gtk-sharp,2022-08-15,Runtime library for Gtk-based applications on Microsoft .NET
 petools,2022-08-15,"Portable executable (PE) manipulation toolkit. Process Viewer and PE files Editor, Dumper, Rebuilder, Comparator, Analyzer are included."
 green-tunnel,2022-08-13,Anti-censorship utility designed to bypass the DPI (Deep Packet Inspection) system that is put in place by various ISPs to block access to certain websites.
@@ -1185,7 +1186,6 @@ wsa-pacman,2021-12-27,A GUI package manager and package installer for Windows Su
 mongodb-compass,2021-12-26,"An interactive tool for querying, optimizing, and analyzing MongoDB data"
 activemq,2021-12-24,Multi-protocol and Java-based message broker
 scoop-completion,2021-12-24,A Scoop tab completion module for PowerShell
-superf4,2021-12-24,Force quit apps by pressing Ctrl-Alt-F4
 video-compare,2021-12-24,Split screen video comparison tool using FFmpeg and SDL2.
 w64devkit,2021-12-24,Portable C and C++ Development Kit for x64 Windows
 clion,2021-12-23,Cross-Platform IDE for C and C++ by JetBrains.
@@ -1805,6 +1805,7 @@ darktable,2019-01-14,Photography workflow application and raw developer. A virtu
 dbeaver,2019-01-14,"Database tool for developers, SQL programmers, database administrators and analysts"
 dbvis,2019-01-14,"A universal database tool for developers, DBAs and analysts."
 ddu,2019-01-14,"Driver removal utility that can help you completely uninstall AMD/NVIDIA graphics card drivers and packages from your system, without leaving leftovers behind (including registry keys, folders and files, driver store)"
+deadlock,2019-01-14,"Unlock files or folders that cannot be deleted, copied, renamed or moved."
 debugviewpp,2019-01-14,"Collect, view and filter application logs."
 deluge,2019-01-14,"Lightweight, free, cross-platform BitTorrent client"
 dependencies,2019-01-14,A rewrite of the old legacy software 'depends.exe' in C# for Windows devs to troubleshoot dll load dependencies issues.

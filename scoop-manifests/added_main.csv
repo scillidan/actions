@@ -1,4 +1,5 @@
 name,added_date,description
+ftlc,2026-12-27,A fast C23 and C++23 compiler with its own runtime and library.
 openal-soft,2026-12-21,A software implementation of the OpenAL 3D audio API
 deskdive,2026-12-20,An open-source alternative to OpenAI Skydive that lets any AI model observe and control your desktop through a native MCP server.
 podlet,2026-12-20,"Podlet generates Podman Quadlet files from a Podman command, compose file, or existing object."
@@ -1489,7 +1490,6 @@ pcregrep,2019-04-22,Regular expression pattern matching utility using the same s
 peco,2019-04-22,Simplistic interactive filtering tool
 perl,2019-04-22,A programming language suitable for writing simple scripts as well as complex applications.
 pester,2019-04-22,Pester is a test and mock framework for PowerShell.
-phantomjs,2019-04-22,A headless web browser scriptable with JavaScript.
 php,2019-04-22,A popular general-purpose scripting language that is especially suited to web development. (thread safe)
 php-nts,2019-04-22,A popular general-purpose scripting language that is especially suited to web development. (non-thread safe)
 plex-server,2019-04-22,"Plex Media Server. Stream content to all of devices, anywhere."
