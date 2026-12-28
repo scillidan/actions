@@ -2,8 +2,35 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Reddit: r/commandline (New)</title>
   <id>urn:rss-preread:reddit-commandline</id>
-  <updated>2026-12-26T12:41:42Z</updated>
+  <updated>2026-12-27T02:46:38Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/reddit-commandline.xml" />
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1yuhh7s/pack%C3%A9mon_packet_generator_and_monitor_%E3%81%A3_%E3%83%BD_%E3%83%BD/</id>
+    <title>Packémon: Packet Generator and Monitor (っ‘-’)╮=͟͟͞͞◒ ヽ( '-'ヽ)</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1yuhh7s/pack%C3%A9mon_packet_generator_and_monitor_%E3%81%A3_%E3%83%BD_%E3%83%BD/" />
+    <updated>2026-12-27T02:46:38Z</updated>
+    <summary type="html">Packémon: Packet Generator and Monitor (っ‘-’)╮=͟͟͞͞◒ ヽ( '-'ヽ)
+
+https://github.com/ddddddO/packemon</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1yugznh/assetwatch_passive_subdomain_discovery_security/</id>
+    <title>AssetWatch — Passive Subdomain Discovery, Security Header Auditing, and Baseline Diffing in Go</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1yugznh/assetwatch_passive_subdomain_discovery_security/" />
+    <updated>2026-12-27T02:20:43Z</updated>
+    <summary type="html">AssetWatch — Passive Subdomain Discovery, Security Header Auditing, and Baseline Diffing in Go
+
+https://github.com/13cast/assetwatch</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1yu40gw/update_netspecterv20_realtime_system_monitoring/</id>
+    <title>Update: NetSpecter-v2.0 - Real-time system monitoring tool for detecting process activity and network exposure!</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1yu40gw/update_netspecterv20_realtime_system_monitoring/" />
+    <updated>2026-12-26T16:19:05Z</updated>
+    <summary type="html">Update: NetSpecter-v2.0 - Real-time system monitoring tool for detecting process activity and network exposure!
+
+https://github.com/MrHackerCharlie/NetSpecter</summary>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/commandline/comments/1ytzmfc/i_wrote_a_shell_in_c_with_everything_i_used_to/</id>
     <title>I wrote a shell in C with everything I used to install via plugins — crush &lt;3</title>

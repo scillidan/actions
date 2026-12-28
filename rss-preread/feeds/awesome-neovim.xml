@@ -2,8 +2,50 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>awesome-neovim: New Plugins</title>
   <id>urn:rss-preread:awesome-neovim</id>
-  <updated>2026-12-25T07:54:52Z</updated>
+  <updated>2026-12-27T20:02:24Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/awesome-neovim.xml" />
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/3a5b7b91db3f1284d646dc509b8c24b744f2f335#https://github.com/cxwx/cxrefine.nvim</id>
+    <title>cxwx/cxrefine.nvim</title>
+    <link href="https://github.com/cxwx/cxrefine.nvim" />
+    <updated>2026-12-27T20:02:24Z</updated>
+    <summary type="html">Grammar and fluency checks with your own OpenAI-compatible endpoint, a free alternative to the `Refine` app.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/c661702780bec228cc47729dfe4d63c31705e793#https://github.com/eddygarcas/zig-did-you-mean.nvim</id>
+    <title>eddygarcas/zig-did-you-mean.nvim</title>
+    <link href="https://github.com/eddygarcas/zig-did-you-mean.nvim" />
+    <updated>2026-12-27T17:28:07Z</updated>
+    <summary type="html">Learn Zig as you write it.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/931758a9346efc7adf1280105c5dacae5620ea36#https://github.com/MarDSoul/sh-runner.nvim</id>
+    <title>MarDSoul/sh-runner.nvim</title>
+    <link href="https://github.com/MarDSoul/sh-runner.nvim" />
+    <updated>2026-12-27T16:50:54Z</updated>
+    <summary type="html">Run code blocks from `.norg` and `.md` files via custom shell scripts.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/b5bdedb1c6b5540e540489dbddcd881eb5a923a9#https://github.com/UniRate-API/unirate.nvim</id>
+    <title>UniRate-API/unirate.nvim</title>
+    <link href="https://github.com/UniRate-API/unirate.nvim" />
+    <updated>2026-12-27T07:29:14Z</updated>
+    <summary type="html">Convert currencies and look up live exchange rates, or replace the number under the cursor with its converted amount, using the [UniRate API](https://unirateapi.com).</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/e7e6e6505e58bf7d92f7ae3802a2017b4695b96a#https://github.com/ajmal-amirzad/neotest-kotlin</id>
+    <title>ajmal-amirzad/neotest-kotlin</title>
+    <link href="https://github.com/ajmal-amirzad/neotest-kotlin" />
+    <updated>2026-12-27T07:28:53Z</updated>
+    <summary type="html">Neotest adapter for running and debugging Kotlin's Kotest, kotlin.test and JUnit tests in Gradle and Maven projects.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/77b2c0a8eb3c10b1f8f5b592954fbe7d8077d506#https://github.com/WINSDK/leaf-md.nvim</id>
+    <title>WINSDK/leaf-md.nvim</title>
+    <link href="https://github.com/WINSDK/leaf-md.nvim" />
+    <updated>2026-12-27T07:28:17Z</updated>
+    <summary type="html">Terminal Markdown reader following the style from `leaf`, with block-letter headings, math formulas, Mermaid diagrams, and images through the kitty graphics protocol.</summary>
+  </entry>
   <entry>
     <id>https://github.com/rockerBOO/awesome-neovim/commit/09990b8efc5478085fdd0569f40f939118bf2573#https://github.com/drealform/contrepoint.nvim</id>
     <title>drealform/contrepoint.nvim</title>
