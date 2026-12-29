@@ -2,8 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>awesome-neovim: New Plugins</title>
   <id>urn:rss-preread:awesome-neovim</id>
-  <updated>2026-12-27T20:02:24Z</updated>
+  <updated>2026-12-28T19:28:52Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/awesome-neovim.xml" />
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/e2a27020532d81d4961c14813ad8d983e0f54ff5#https://github.com/digi-lab-io/neovim-coder</id>
+    <title>digi-lab-io/neovim-coder</title>
+    <link href="https://github.com/digi-lab-io/neovim-coder" />
+    <updated>2026-12-28T19:28:52Z</updated>
+    <summary type="html">Open a [Coder](https://coder.com) workspace: downloads the CLI, starts the workspace, and registers it as an SSH host.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/041d6bda23b4bf031cff7d4eb4e7b059c76cb536#https://github.com/vague-theme/vague.nvim</id>
+    <title>vague-theme/vague.nvim</title>
+    <link href="https://github.com/vague-theme/vague.nvim" />
+    <updated>2026-12-28T19:26:54Z</updated>
+    <summary type="html">**_`[TS][LSP][Lua]`_** Dark, pastel (yet vivid), low-contrast colorscheme.</summary>
+  </entry>
   <entry>
     <id>https://github.com/rockerBOO/awesome-neovim/commit/3a5b7b91db3f1284d646dc509b8c24b744f2f335#https://github.com/cxwx/cxrefine.nvim</id>
     <title>cxwx/cxrefine.nvim</title>

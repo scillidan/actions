@@ -2,8 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Reddit: r/commandline (New)</title>
   <id>urn:rss-preread:reddit-commandline</id>
-  <updated>2026-12-27T02:46:38Z</updated>
+  <updated>2026-12-27T21:52:51Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/reddit-commandline.xml" />
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1yv40ho/portable_a_passwordgated_linux_dev_workspace/</id>
+    <title>PORTABLE - a password-gated Linux dev workspace + security scanner that runs entirely from a USB in RAM</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1yv40ho/portable_a_passwordgated_linux_dev_workspace/" />
+    <updated>2026-12-27T21:52:51Z</updated>
+    <summary type="html">PORTABLE - a password-gated Linux dev workspace + security scanner that runs entirely from a USB in RAM</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1yur0lk/assetwatch_go_cli_for_subdomain_checks_and/</id>
+    <title>AssetWatch - Go CLI for subdomain checks and diffing security headers/TLS</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1yur0lk/assetwatch_go_cli_for_subdomain_checks_and/" />
+    <updated>2026-12-27T12:10:02Z</updated>
+    <summary type="html">AssetWatch - Go CLI for subdomain checks and diffing security headers/TLS</summary>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/commandline/comments/1yuhh7s/pack%C3%A9mon_packet_generator_and_monitor_%E3%81%A3_%E3%83%BD_%E3%83%BD/</id>
     <title>Packémon: Packet Generator and Monitor (っ‘-’)╮=͟͟͞͞◒ ヽ( '-'ヽ)</title>

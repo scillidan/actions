@@ -2,8 +2,43 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>awesome-ratatui: New Additions</title>
   <id>urn:rss-preread:awesome-ratatui</id>
-  <updated>2026-12-25T02:09:55Z</updated>
+  <updated>2026-12-28T22:13:44Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/awesome-ratatui.xml" />
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/5cb014c04138f46090f93807250df0665cc31dfb</id>
+    <title>fast-folder</title>
+    <link href="https://github.com/cristocola/fast-folder" />
+    <updated>2026-12-28T22:13:44Z</updated>
+    <summary type="html">Add fast-folder. It is a terminal tool that creates project folders from templates and finds them again by ID, name or tag, and its interface is built with ratatui. The repository has been public since April 2026, the latest release is 3.23.0, and it runs on Linux and Windows. I am the author.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/182d78ac6748d026deab8edec6da9072668b5892</id>
+    <title>yams-probe to Books, Video, and Creative Media</title>
+    <link href="https://github.com/Leonezz/media-server" />
+    <updated>2026-12-28T22:07:44Z</updated>
+    <summary type="html">- [yams-probe on GitHub](https://github.com/Leonezz/media-server#yams-probe) · [Ratatui implementation](https://github.com/Leonezz/media-server/tree/master/analyzer/tui) - Inspect a video pixel and the pictures used to predict it, locate the original bits of an H.264 field, or select a sample on an audio waveform. Press `y` on a local recording to get the equivalent CLI query.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/40c96bbb65b93edbda5153a5814862c88373609c</id>
+    <title>Elma</title>
+    <link href="https://github.com/roblillack/elma" />
+    <updated>2026-12-28T22:06:51Z</updated>
+    <summary type="html">Elma is a keyboard-driven email client for the terminal. It works with Gmail, Fastmail and other JMAP servers, and nearly every IMAP server, without needing other programs to fetch, index or send mail. It has threads, labels, server-side search, HTML mail rendered as formatted text, Markdown composing, OpenPGP and themes. Runs on Linux, macOS and Windows.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/bf1840765af8950a59872e259b7adeccfb65fb27</id>
+    <title>Pure</title>
+    <link href="https://github.com/roblillack/pure" />
+    <updated>2026-12-28T22:04:27Z</updated>
+    <summary type="html">Pure is a word processor for the terminal. It edits Markdown, AsciiDoc and HTML as structured documents (headings, nested lists, tables, quotes, footnotes) instead of showing the markup, and only rewrites the parts you edit when saving. It has spell checking, find and replace, an outline, mouse support, and "Reveal Codes" as in WordPerfect. Runs on Linux, macOS and Windows.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/36ba71af5a4bb6a2426f5981312dcbeb9f4dd697</id>
+    <title>Rust Commander</title>
+    <link href="https://github.com/ratatui/awesome-ratatui/commit/36ba71af5a4bb6a2426f5981312dcbeb9f4dd697" />
+    <updated>2026-12-28T10:31:41Z</updated>
+    <summary type="html">I maintain Rust Commander. This adds the project under Files, Data, and Documents. I regenerated the README with the repository’s generator and checked the result.</summary>
+  </entry>
   <entry>
     <id>https://github.com/ratatui/awesome-ratatui/commit/f8dc395629b01ef55a3baae5d95f71be950c12ff</id>
     <title>llmrace</title>
