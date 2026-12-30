@@ -2,8 +2,57 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Terminal Trove: New Tools</title>
   <id>urn:rss-preread:terminal-trove</id>
-  <updated>2026-12-23T00:00:00Z</updated>
+  <updated>2026-12-30T12:00:00Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/terminal-trove.xml" />
+  <entry>
+    <id>https://terminaltrove.com/feed/elastop/</id>
+    <title>elastop</title>
+    <link href="https://github.com/acidvegas/elastop" />
+    <updated>2026-12-30T12:00:00Z</updated>
+    <summary type="html">A terminal-based dashboard for monitoring Elasticsearch clusters in real-time.</summary>
+  </entry>
+  <entry>
+    <id>https://terminaltrove.com/feed/firework/</id>
+    <title>firework</title>
+    <link href="https://github.com/Wayoung7/firework-rs" />
+    <updated>2026-12-30T12:00:00Z</updated>
+    <summary type="html">Animated fireworks rendered as ASCII in your terminal.</summary>
+  </entry>
+  <entry>
+    <id>https://terminaltrove.com/feed/zpeek/</id>
+    <title>zpeek</title>
+    <link href="https://github.com/alaleks/zpeek" />
+    <updated>2026-12-30T12:00:00Z</updated>
+    <summary type="html">A lightweight all-in-one database terminal client with inline foreign key previews.</summary>
+  </entry>
+  <entry>
+    <id>https://terminaltrove.com/feed/metropolis/</id>
+    <title>metropolis</title>
+    <link href="https://github.com/5c0/metropolis" />
+    <updated>2026-12-30T12:00:00Z</updated>
+    <summary type="html">A system monitor that turns program metrics into a terminal skyline.</summary>
+  </entry>
+  <entry>
+    <id>https://terminaltrove.com/feed/red/</id>
+    <title>red</title>
+    <link href="https://github.com/codersauce/red" />
+    <updated>2026-12-30T12:00:00Z</updated>
+    <summary type="html">Vim-style modal terminal text-editor in Rust.</summary>
+  </entry>
+  <entry>
+    <id>https://terminaltrove.com/feed/signls/</id>
+    <title>signls</title>
+    <link href="https://github.com/emprcl/signls" />
+    <updated>2026-12-30T12:00:00Z</updated>
+    <summary type="html">A non-linear, generative MIDI sequencer in the terminal.</summary>
+  </entry>
+  <entry>
+    <id>https://terminaltrove.com/feed/lazyframe/</id>
+    <title>lazyframe</title>
+    <link href="https://github.com/programmersd21/lazyframe" />
+    <updated>2026-12-30T12:00:00Z</updated>
+    <summary type="html">A compact terminal video editor powered by ffmpeg.</summary>
+  </entry>
   <entry>
     <id>https://terminaltrove.com/feed/forgejo-cli/</id>
     <title>forgejo-cli</title>
