@@ -2,8 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>CTAN: New Packages</title>
   <id>urn:rss-preread:ctan-ann</id>
-  <updated>2026-12-29T17:54:51Z</updated>
+  <updated>2026-12-30T15:42:33Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/ctan-ann.xml" />
+  <entry>
+    <id>https://www.ctan.org/ctan-ann/id/474373BD-F652-4EE3-A070-31E4072CB029@ctan.org</id>
+    <title>allo-otf</title>
+    <link href="https://ctan.org/pkg/allo-otf" />
+    <updated>2026-12-30T15:42:33Z</updated>
+    <summary type="html">Allo sans-serif fonts</summary>
+  </entry>
   <entry>
     <id>https://www.ctan.org/ctan-ann/id/B32659C9-0F92-4003-B867-CC41B183B823@ctan.org</id>
     <title>tornpaper</title>

@@ -2,8 +2,36 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>awesome-neovim: New Plugins</title>
   <id>urn:rss-preread:awesome-neovim</id>
-  <updated>2026-12-28T19:28:52Z</updated>
+  <updated>2026-12-30T17:13:04Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/awesome-neovim.xml" />
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/10f2f3246ab957f0b483c47e75303b6adbbd5a4f#https://github.com/aekn/shout</id>
+    <title>aekn/shout</title>
+    <link href="https://github.com/aekn/shout" />
+    <updated>2026-12-30T17:13:04Z</updated>
+    <summary type="html">An asynchronous shell command runner.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/d7b2aafc568ec87ed5fa3ad8100b031d4df6630e#https://github.com/lesnik2u/herald.nvim</id>
+    <title>lesnik2u/herald.nvim</title>
+    <link href="https://github.com/lesnik2u/herald.nvim" />
+    <updated>2026-12-30T17:12:42Z</updated>
+    <summary type="html">Floating label with the file name, icon, Git branch and diagnostics in the corner of every window.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/483e2caa120f5362d8a1991520f94e9fd6d3fa01#https://github.com/schleg/agent-send.nvim</id>
+    <title>schleg/agent-send.nvim</title>
+    <link href="https://github.com/schleg/agent-send.nvim" />
+    <updated>2026-12-30T17:12:20Z</updated>
+    <summary type="html">Send code, file paths and LSP diagnostics to an AI agent CLI in a tmux pane or Rex block.</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/61571b655c344da2c8e80cf4ac129d69d00b9303#https://github.com/cxwx/cxbuild.nvim</id>
+    <title>cxwx/cxbuild.nvim</title>
+    <link href="https://github.com/cxwx/cxbuild.nvim" />
+    <updated>2026-12-30T17:12:05Z</updated>
+    <summary type="html">Detect the build system of a project and route your build keys to it through a single free-form dispatch, with per-project pinning.</summary>
+  </entry>
   <entry>
     <id>https://github.com/rockerBOO/awesome-neovim/commit/e2a27020532d81d4961c14813ad8d983e0f54ff5#https://github.com/digi-lab-io/neovim-coder</id>
     <title>digi-lab-io/neovim-coder</title>
