@@ -1,4 +1,7 @@
 bucket,name,latest_update,description
+extras,remove-empty-directories,2021-12-30,"Searches, displays and deletes empty directories recursively"
+extras,xyplorer,2021-12-30,File manager for Windows
+extras,keepass-plugin-keepasshttp,2021-12-29,A plugin for KeePass 2.x and provides a secure means of exposing KeePass entries via HTTP for clients to consume
 extras,search-deflector,2021-12-25,A small program that forwards searches from Cortana to your preferred browser and search engine
 extras,superf4,2021-12-25,Force quit apps by pressing Ctrl-Alt-F4
 extras,compatibility-manager,2021-12-24,A Windows app for bulk editing compatibility settings
@@ -226,6 +229,7 @@ extras,pocketsphinx,2019-07-28,"Lightweight speech recognition engine, specifica
 extras,sphinxtrain,2019-07-28,Open source acoustic model trainer.
 extras,sandman,2019-07-23,An application built with late night developers in mind.
 extras,markn,2019-02-07,Lightweight markdown viewer.
+main,proxychains,2021-12-30,"Windows port of proxychains, based on MinHook and DLL Injection"
 main,dottrace-api,2021-12-23,JetBrains dotTrace Self-profiling API
 main,i2p,2021-12-20,An anonymizing network.
 main,i2p-zero,2021-12-20,"Zero dependency, small footprint, cross-platform I2P Java Router with simple tunnel/socks controller and SAM interface"

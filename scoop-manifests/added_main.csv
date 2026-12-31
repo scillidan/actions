@@ -1,4 +1,13 @@
 name,added_date,description
+emmylua-analyzer-rust,2026-12-30,"High-performance Lua language server, code formatter, linter, and documentation generator."
+gam,2026-12-30,Command line tool for Google Workspace admins to manage domain and user settings
+nebula,2026-12-30,"A scalable overlay networking tool with a focus on performance, simplicity and security"
+brush,2026-12-29,A bash/POSIX-compatible shell implemented in Rust.
+ntttcp,2026-12-29,Multithreaded network throughput measurement tool for Windows.
+sox-ng,2026-12-29,The Swiss Army knife of sound processing utilities (maintained fork of SoX).
+gup,2026-12-28,"Update, export and import binaries installed with 'go install'"
+nano-node,2026-12-28,"Reference node for the Nano (XNO) cryptocurrency: daemon, command-line interface and RPC server"
+svu,2026-12-28,semantic version utility (svu) is a small helper for release scripts and workflows.
 ftlc,2026-12-27,A fast C23 and C++23 compiler with its own runtime and library.
 openal-soft,2026-12-21,A software implementation of the OpenAL 3D audio API
 deskdive,2026-12-20,An open-source alternative to OpenAI Skydive that lets any AI model observe and control your desktop through a native MCP server.
@@ -972,7 +981,6 @@ k0s,2021-01-21,Zero Friction Kubernetes distribution
 czkawka,2021-01-20,"Tool to find duplicates, similar images and music."
 mob,2021-01-20,Smooth git handover with mob
 objconv,2021-01-20,Object file converter and dissassembler
-proxychains,2021-01-20,"Windows port of proxychains, based on MinHook and DLL Injection"
 scoop-search,2021-01-20,Fast scoop search drop-in replacement
 uber-apk-signer,2021-01-20,Signing and zip aligning tool for Android application packages
 wasmer,2021-01-20,The leading WebAssembly Runtime supporting WASI and Emscripten

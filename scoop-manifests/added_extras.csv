@@ -1,4 +1,9 @@
 name,added_date,description
+paperbat,2026-12-31,"Free, 100% offline Adobe Acrobat alternative built in pure Rust (Desktop Studio, 37-command CLI and 24-tool MCP server)."
+tern,2026-12-30,Rust-native terminal workspace with persistent daemon sessions and native blocks
+megabasterd2,2026-12-29,Yet another unofficial cross-platform MEGA downloader/uploader/streaming suite.
+libreget,2026-12-28,"Open-source download manager & offline media toolbox for YouTube, music, social media, learning platforms & 1,800+ sites"
+tailremote,2026-12-28,Native remote desktop host built on Tailscale with a browser-based viewer
 misterdownloadmanager,2026-12-18,The ultimate open-source download manager
 rscode,2026-12-16,A native code editor built with Rust and GPUI that runs Visual Studio Code extensions.
 strata,2026-12-12,"Desktop app for chat, code and image input with OpenAI- and Anthropic-compatible localhost APIs."
@@ -205,7 +210,7 @@ peerbanhelper,2026-04-19,"Automatically block unwanted, leeches and abnormal BT 
 skylark,2026-04-19,High performance text/hex editor with embedded Database-client/Redis-client/Lua-engine.
 zonvie,2026-04-18,"A fast, feature-rich Neovim GUI built with Zig."
 koharu,2026-04-17,"ML-powered manga translator, written in Rust."
-fluenttaskscheduler,2026-04-14,A modern WinUI 3 wrapper for the Windows Task Scheduler.
+fluenttaskscheduler,2026-04-14,"A WinUI 3 app to view, create, run, snooze and manage the tasks of the Windows Task Scheduler."
 vibing,2026-04-13,An intelligent voice input method powered by VibeVoice-ASR.
 zsh-patina,2026-04-12,A blazingly fast Zsh plugin performing syntax highlighting of your command line while you type.
 ffstudio,2026-04-08,Graphical User Interface for FFmpeg with powerful features.
@@ -1111,7 +1116,6 @@ monokle,2022-01-22,"K8s tool for creating, validating, debugging and managing ma
 smartsystemmenu,2022-01-22,A tool extends system menu of all windows in the system.
 musicplayer2,2022-01-21,"Audio player which supports music collection playback, lyrics display, format conversion and many other functions."
 vysor,2022-01-21,Mirror and Control your Phone
-megabasterd,2022-01-20,Yet another unofficial (and ugly) cross-platform MEGA downloader/uploader/streaming suite.
 secureuxtheme,2022-01-20,A secure boot compatible in-memory UxTheme patcher
 kryptor,2022-01-19,An open source encryption and signing tool.
 pure-data,2022-01-19,"The ""vanilla"" distribution of Pure Data (aka Pd Vanilla) is an open source visual programming language for multimedia."
@@ -1163,7 +1167,6 @@ folding-at-home,2021-12-30,Distributed computing project focused on disease rese
 macrocreator,2021-12-30,Automation tool and script generator based on AutoHotkey language
 proxifier,2021-12-30,Allows network applications that do not support working through proxy servers to operate through a SOCKS or HTTPS proxy and chains.
 qtscrcpy,2021-12-30,Display and control Android device via TCP/IP or USB.
-remove-empty-directories,2021-12-30,"Searches, displays and deletes empty directories recursively"
 roslynpad,2021-12-30,A cross-platform C# editor based on Roslyn and AvalonEdit
 shadowsocks-v2ray-plugin,2021-12-30,SIP003 plugin based on v2ray for shadowsocks
 trillian,2021-12-30,Modern and secure instant messaging
@@ -1173,7 +1176,6 @@ xmlnotepad,2021-12-30,Provides a simple intuitive User Interface for browsing an
 avspmod,2021-12-29,An enhanced version of AvsP for editing and previewing AviSynth scripts
 biblioteq,2021-12-29,"Professional archiving, cataloging, and library management suite providing connectivity to PostgreSQL and SQLite."
 impregnate,2021-12-29,"A standalone installer for Cumcord, a Discord client modification that allows you to interface with Discord's internals via plugins."
-keepass-plugin-keepasshttp,2021-12-29,A plugin for KeePass 2.x and provides a secure means of exposing KeePass entries via HTTP for clients to consume
 ultravnc,2021-12-29,UltraVNC Server and Viewer can display the screen of one computer (Server) on the screen of another (Viewer).
 zerobrane-studio,2021-12-29,"Lightweight Lua IDE with code completion, syntax highlighting, live coding, code analyzer and debugging support"
 goneovim,2021-12-28,Neovim GUI which uses a Golang Qt backend
@@ -2121,7 +2123,6 @@ xdman,2019-01-14,"Fast, resumable download accelerator and streaming video downl
 xmedia-recode,2019-01-14,An All-In-One video converter and audio converter tool.
 xmousebuttoncontrol,2019-01-14,Windows tool that allows re-configuration and expand the capabilities of mouse.
 xx-net,2019-01-14,"An HTTP/HTTPS MITM proxy to circumvent Internet censorship, successor of GoAgent"
-xyplorer,2019-01-14,File manager for Windows
 yatqa,2019-01-14,Manage TeamSpeak 3 servers and instances using a query interface
 yed,2019-01-14,Powerful desktop application that can be used to quickly and effectively generate high-quality diagrams.
 youtube-dl-gui,2019-01-14,A cross platform front-end GUI of the popular youtube-dl written in wxPython.

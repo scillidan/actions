@@ -1,4 +1,5 @@
 bucket,name,deprecated_date,description
+extras,megabasterd,2026-12-29,Yet another unofficial (and ugly) cross-platform MEGA downloader/uploader/streaming suite.
 extras,ida-free,2026-12-24,A multi-processor disassembler and debugger that offers so many features it is hard to describe them all
 extras,qq-nt,2026-12-22,An instant messaging software service developed by Tencent
 extras,kanata-cmd,2026-12-17,"A software keyboard remapper, compiled with cmd support."
