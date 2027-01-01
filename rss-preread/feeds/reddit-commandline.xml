@@ -2,8 +2,65 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Reddit: r/commandline (New)</title>
   <id>urn:rss-preread:reddit-commandline</id>
-  <updated>2026-12-27T21:52:51Z</updated>
+  <updated>2026-12-31T03:28:50Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/reddit-commandline.xml" />
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1yxtrmp/bleeding_frog_v011_an_82_mb_headless_site_crawler/</id>
+    <title>Bleeding Frog v0.1.1: an 8.2 MB headless site crawler that writes WAL SQLite snapshots, diffs regressions in CI, and outputs SARIF</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1yxtrmp/bleeding_frog_v011_an_82_mb_headless_site_crawler/" />
+    <updated>2026-12-31T03:28:50Z</updated>
+    <summary type="html">Bleeding Frog v0.1.1: an 8.2 MB headless site crawler that writes WAL SQLite snapshots, diffs regressions in CI, and outputs SARIF</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1yxt1p3/irun_interactive_run_run_commands_from_a_file_one/</id>
+    <title>irun: Interactive Run - Run commands from a file one at a time</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1yxt1p3/irun_interactive_run_run_commands_from_a_file_one/" />
+    <updated>2026-12-31T02:53:19Z</updated>
+    <summary type="html">irun: Interactive Run - Run commands from a file one at a time
+
+I kept having notes full of commands for stuff like setting up/maintaining machines, releasing packages, etc. where running it all as a script felt risky (sometimes you want to look at the output before executing the next command) and copy-pasting got old really fast. So I wrote myself a small bash…</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1yxezb0/ripidle_alternative_idle_daemon_for_linux_written/</id>
+    <title>ripidle: alternative idle daemon for linux, written in rust</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1yxezb0/ripidle_alternative_idle_daemon_for_linux_written/" />
+    <updated>2026-12-30T16:48:58Z</updated>
+    <summary type="html">ripidle: alternative idle daemon for linux, written in rust
+
+I wrote an alternative Wayland idle daemon in Rust (`ripidle`) that:</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1yxdhr5/away_a_cli_for_detecting_machinespecific/</id>
+    <title>Away – A CLI for detecting machine-specific assumptions in source code</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1yxdhr5/away_a_cli_for_detecting_machinespecific/" />
+    <updated>2026-12-30T15:49:46Z</updated>
+    <summary type="html">Away – A CLI for detecting machine-specific assumptions in source code</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1yx8qyp/dimaster_dimash_25_mb_rss_rust_terminal_and_085/</id>
+    <title>DimaSter + DimaSh: 25 MB RSS Rust terminal and 0.85 ms zero-dep shell</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1yx8qyp/dimaster_dimash_25_mb_rss_rust_terminal_and_085/" />
+    <updated>2026-12-30T12:13:22Z</updated>
+    <summary type="html">DimaSter + DimaSh: 25 MB RSS Rust terminal and 0.85 ms zero-dep shell</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1ywqtdc/now_playing_a_cli_and_a_rust_library_that_show/</id>
+    <title>Now playing, a CLI and a Rust library that show and control media players on Windows, macOS, Linux, and the BSDs.</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1ywqtdc/now_playing_a_cli_and_a_rust_library_that_show/" />
+    <updated>2026-12-29T20:45:40Z</updated>
+    <summary type="html">Now playing, a CLI and a Rust library that show and control media players on Windows, macOS, Linux, and the BSDs.
+
+https://github.com/aymanbagabas/nowplaying</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1ywewdz/linux_manpages_project_is_no_longer_maintained/</id>
+    <title>Linux man-pages project is no longer maintained due to a lack of funding</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1ywewdz/linux_manpages_project_is_no_longer_maintained/" />
+    <updated>2026-12-29T12:30:36Z</updated>
+    <summary type="html">Linux man-pages project is no longer maintained due to a lack of funding
+
+https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/</summary>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/commandline/comments/1yv40ho/portable_a_passwordgated_linux_dev_workspace/</id>
     <title>PORTABLE - a password-gated Linux dev workspace + security scanner that runs entirely from a USB in RAM</title>
@@ -69,5 +126,284 @@ I kept assembling the same shell setup everywhere: autosuggestions plugin, synta
     <summary type="html">what's the weirdest reason a script worked in your terminal but failed in cron?
 
 collecting real examples. the usual ones are PATH, the wrong starting folder, and variables that only exist in your shell profile. what's the weirdest one you've hit, and how did you find it?</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1ytny6s/tanko_30_manga_reader_in_the_terminal/</id>
+    <title>Tanko 3.0, manga reader in the terminal</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1ytny6s/tanko_30_manga_reader_in_the_terminal/" />
+    <updated>2026-12-26T00:42:11Z</updated>
+    <summary type="html">Tanko 3.0, manga reader in the terminal</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1yti8u2/treel_an_alternative_to_tree_with_numbered/</id>
+    <title>treel — an alternative to tree with numbered entries. spot a file, then grab its path by number</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1yti8u2/treel_an_alternative_to_tree_with_numbered/" />
+    <updated>2026-12-25T19:46:42Z</updated>
+    <summary type="html">treel — an alternative to tree with numbered entries. spot a file, then grab its path by number</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1yrx2s6/hi_i_wanted_to_talk_about_my_project_segmenta_a/</id>
+    <title>Hi, I wanted to talk about my project- "Segmenta", a command line tool - for summarising and overviewing your project.</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1yrx2s6/hi_i_wanted_to_talk_about_my_project_segmenta_a/" />
+    <updated>2026-12-23T16:10:54Z</updated>
+    <summary type="html">Hi, I wanted to talk about my project- "Segmenta", a command line tool - for summarising and overviewing your project.
+
+Extended title because I reached the max limit-</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1yrv827/zpeek_crossplatform_terminalbased_sql_database/</id>
+    <title>zpeek: Cross-platform terminal-based SQL database client - minimal allocations, no runtime dependencies, single binary</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1yrv827/zpeek_crossplatform_terminalbased_sql_database/" />
+    <updated>2026-12-23T14:53:40Z</updated>
+    <summary type="html">zpeek: Cross-platform terminal-based SQL database client - minimal allocations, no runtime dependencies, single binary</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1yrrqaj/i_made_a_small_cli_that_keeps_apps_and_mods_from/</id>
+    <title>I made a small CLI that keeps apps and mods from GitHub releases up to date</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1yrrqaj/i_made_a_small_cli_that_keeps_apps_and_mods_from/" />
+    <updated>2026-12-23T12:01:57Z</updated>
+    <summary type="html">I made a small CLI that keeps apps and mods from GitHub releases up to date
+
+Some of the stuff I use only gets published on GitHub releases, and I got tired of checking each page for new versions. So I built Reforge, a small open source tool in Go.</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1yroq88/whychanged_a_localfirst_cli_that_compares_failing/</id>
+    <title>WhyChanged – A local-first CLI that compares failing commands with their last successful run</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1yroq88/whychanged_a_localfirst_cli_that_compares_failing/" />
+    <updated>2026-12-23T08:53:52Z</updated>
+    <summary type="html">WhyChanged – A local-first CLI that compares failing commands with their last successful run
+
+I've been building WhyChanged, an open-source Rust CLI for investigating commands that suddenly stop working.</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1yrmkrk/what_command_did_you_find_out_about/</id>
+    <title>What command did you find out about embarrassingly late?</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1yrmkrk/what_command_did_you_find_out_about/" />
+    <updated>2026-12-23T06:36:23Z</updated>
+    <summary type="html">What command did you find out about embarrassingly late?
+
+cd - for me. Can't believe how many times I've typed out an entire path just to get back to the directory I was in a few seconds ago.</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1yrdryt/fst_a_focused_file_manager/</id>
+    <title>f:st - a focused file manager</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1yrdryt/fst_a_focused_file_manager/" />
+    <updated>2026-12-22T22:56:14Z</updated>
+    <summary type="html">f:st - a focused file manager</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1yr7jls/tempest_generate_cozy_rain_and_lightning/</id>
+    <title>Tempest: generate cozy rain and lightning simulations in your terminal</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1yr7jls/tempest_generate_cozy_rain_and_lightning/" />
+    <updated>2026-12-22T18:27:32Z</updated>
+    <summary type="html">Tempest: generate cozy rain and lightning simulations in your terminal</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1yr0qhv/typinggamecli800_command_line_game_to_practice/</id>
+    <title>typing-game-cli@8.0.0 - command line game to practice your typing speed by competing against typer-robot or against your best result</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1yr0qhv/typinggamecli800_command_line_game_to_practice/" />
+    <updated>2026-12-22T13:48:52Z</updated>
+    <summary type="html">typing-game-cli@8.0.0 - command line game to practice your typing speed by competing against typer-robot or against your best result</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1yr0o43/sesam_v033_a_gitnative_secret_manager_feedback/</id>
+    <title>sesam v0.3.3 - a git-native secret manager - feedback wanted!</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1yr0o43/sesam_v033_a_gitnative_secret_manager_feedback/" />
+    <updated>2026-12-22T13:45:40Z</updated>
+    <summary type="html">sesam v0.3.3 - a git-native secret manager - feedback wanted!</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1ynfuuv/your_fzf_tricks_are_awesome/</id>
+    <title>Your Fzf tricks are awesome!</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1ynfuuv/your_fzf_tricks_are_awesome/" />
+    <updated>2026-12-17T22:44:16Z</updated>
+    <summary type="html">Your Fzf tricks are awesome!
+
+https://www.youtube.com/watch?v=Pa-buohyzCA</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1yn5ndj/ive_been_working_on_a_terminal_emulator_and_would/</id>
+    <title>I've been working on a terminal emulator and would love feedback from people who live in the command line</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1yn5ndj/ive_been_working_on_a_terminal_emulator_and_would/" />
+    <updated>2026-12-17T15:40:21Z</updated>
+    <summary type="html">I've been working on a terminal emulator and would love feedback from people who live in the command line</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1yk6oon/jvmwindows_a_native_windows_cli_for_managing_jdks/</id>
+    <title>jvm-windows: a native Windows CLI for managing JDKs and JVM ecosystem tools without WSL</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1yk6oon/jvmwindows_a_native_windows_cli_for_managing_jdks/" />
+    <updated>2026-12-13T22:11:27Z</updated>
+    <summary type="html">jvm-windows: a native Windows CLI for managing JDKs and JVM ecosystem tools without WSL
+
+https://github.com/DiamTek/Java-Version-Manager-Windows</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1yjene7/my_favorite_fzf_combos/</id>
+    <title>My favorite Fzf Combos</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1yjene7/my_favorite_fzf_combos/" />
+    <updated>2026-12-12T21:47:20Z</updated>
+    <summary type="html">My favorite Fzf Combos
+
+https://www.youtube.com/watch?v=L11kfdAtj3I</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1yhwp1r/could_someone_explain_why_i_need_to_use_something/</id>
+    <title>Could someone explain why i need to use something like GNU stow for dot file management</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1yhwp1r/could_someone_explain_why_i_need_to_use_something/" />
+    <updated>2026-12-10T23:27:37Z</updated>
+    <summary type="html">Could someone explain why i need to use something like GNU stow for dot file management
+
+From what i have seen, it just seems to be making symlinks which i could do with some basic bash script. Am i missing something here ? Any feature which would be useful but hard to emulate in few lines of bash??</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1yhc3tc/zlist_an_ls_alternative_in_zig_now_with_gitignore/</id>
+    <title>zlist: an ls alternative in Zig, now with --git-ignore and --jsonl output</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1yhc3tc/zlist_an_ls_alternative_in_zig_now_with_gitignore/" />
+    <updated>2026-12-10T06:35:03Z</updated>
+    <summary type="html">zlist: an ls alternative in Zig, now with --git-ignore and --jsonl output</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1yg707n/collection_of_handy_tools_under_one_simple/</id>
+    <title>Collection of handy tools under one simple command: jzr. No files are sent to third-party servers for processing</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1yg707n/collection_of_handy_tools_under_one_simple/" />
+    <updated>2026-12-08T20:09:00Z</updated>
+    <summary type="html">Collection of handy tools under one simple command: jzr. No files are sent to third-party servers for processing</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1yfzfip/lumon_an_interactive_terminal_game_inspired_by/</id>
+    <title>Lumon - An interactive terminal game inspired by Severance.</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1yfzfip/lumon_an_interactive_terminal_game_inspired_by/" />
+    <updated>2026-12-08T15:03:57Z</updated>
+    <summary type="html">Lumon - An interactive terminal game inspired by Severance.</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1yff9d3/yep_a_game_about_alan_turings_dying_mind/</id>
+    <title>Yep, a game about Alan Turing's dying mind</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1yff9d3/yep_a_game_about_alan_turings_dying_mind/" />
+    <updated>2026-12-07T21:31:46Z</updated>
+    <summary type="html">Yep, a game about Alan Turing's dying mind</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1yf0pzo/libx_browse_and_manage_your_calibre_library_from/</id>
+    <title>Lib-x (Browse and manage your calibre library from the terminal or app launcher)</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1yf0pzo/libx_browse_and_manage_your_calibre_library_from/" />
+    <updated>2026-12-07T11:17:12Z</updated>
+    <summary type="html">Lib-x (Browse and manage your calibre library from the terminal or app launcher)</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1ye3yyw/what_repetitive_terminal_or_workflow_task_do_you/</id>
+    <title>What repetitive terminal or workflow task do you still do manually?</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1ye3yyw/what_repetitive_terminal_or_workflow_task_do_you/" />
+    <updated>2026-12-06T07:15:01Z</updated>
+    <summary type="html">What repetitive terminal or workflow task do you still do manually?
+
+I am a developer looking to build a CLI tool or script that solves a real daily annoyance instead of another generic project.</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1ydfjrh/wordy_wordle_terminal_clone_in_bash_hard_mode/</id>
+    <title>WORDY: WORDLE terminal clone in BASH, Hard Mode option, full mouse support</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1ydfjrh/wordy_wordle_terminal_clone_in_bash_hard_mode/" />
+    <updated>2026-12-05T11:21:30Z</updated>
+    <summary type="html">WORDY: WORDLE terminal clone in BASH, Hard Mode option, full mouse support</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1yd3pio/retry_a_tool_to_retry_your_failing_commands/</id>
+    <title>retry, a tool to retry your failing commands</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1yd3pio/retry_a_tool_to_retry_your_failing_commands/" />
+    <updated>2026-12-05T00:14:37Z</updated>
+    <summary type="html">retry, a tool to retry your failing commands
+
+https://github.com/joshdk/retry</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1yd0z94/fsize_fast_and_dependancy_free_windows_disk_usage/</id>
+    <title>Fsize – Fast and dependancy free Windows disk usage CLI</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1yd0z94/fsize_fast_and_dependancy_free_windows_disk_usage/" />
+    <updated>2026-12-04T22:12:44Z</updated>
+    <summary type="html">Fsize – Fast and dependancy free Windows disk usage CLI
+
+https://github.com/Wozzardman/Fsize</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1ycmb9d/ive_been_working_on_flow_and_it_just_hit_4k/</id>
+    <title>i've been working on flow, and it just hit 4k downloads and 472 stars! :)</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1ycmb9d/ive_been_working_on_flow_and_it_just_hit_4k/" />
+    <updated>2026-12-04T11:54:25Z</updated>
+    <summary type="html">i've been working on flow, and it just hit 4k downloads and 472 stars! :)</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1yc0m2y/your_terminal_can_do_more_than_you_think/</id>
+    <title>Your terminal can do more than you think!</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1yc0m2y/your_terminal_can_do_more_than_you_think/" />
+    <updated>2026-12-03T17:55:10Z</updated>
+    <summary type="html">Your terminal can do more than you think!</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1ybqrkz/lsd_a_file_manager_for_the_terminal_with_real/</id>
+    <title>lsd, a file manager for the terminal with real thumbnails, Quick Look and vim keys</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1ybqrkz/lsd_a_file_manager_for_the_terminal_with_real/" />
+    <updated>2026-12-03T10:27:33Z</updated>
+    <summary type="html">lsd, a file manager for the terminal with real thumbnails, Quick Look and vim keys</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1yb1cdo/a_pet_in_terminal_and_can_play_with_you/</id>
+    <title>a pet in terminal and can play with you</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1yb1cdo/a_pet_in_terminal_and_can_play_with_you/" />
+    <updated>2026-12-02T15:21:58Z</updated>
+    <summary type="html">a pet in terminal and can play with you</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1ya13x4/it_took_me_5_years_to_write_a_vim_manual/</id>
+    <title>It took me 5 years to write a Vim manual</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1ya13x4/it_took_me_5_years_to_write_a_vim_manual/" />
+    <updated>2026-12-01T11:36:34Z</updated>
+    <summary type="html">It took me 5 years to write a Vim manual
+
+I'm happy to announce the release of my new book, Learning to Play Vim! It's a book about using Vim in the terminal, so I thought it could interest some folks around here.</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1y9ym7o/ketodisk_a_rust_cli_that_reclaims_macos_apfs/</id>
+    <title>ketodisk: a Rust CLI that reclaims macOS APFS space without deleting files or zipping anything</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1y9ym7o/ketodisk_a_rust_cli_that_reclaims_macos_apfs/" />
+    <updated>2026-12-01T09:06:10Z</updated>
+    <summary type="html">ketodisk: a Rust CLI that reclaims macOS APFS space without deleting files or zipping anything
+
+Most Mac cleaners just delete caches or point out big folders you already know you can't delete. I wanted a terminal tool that actually shrinks the files I want to keep, losslessly, using what APFS already supports under the hood.</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1y9ljal/a_terminalbased_russian_roulette_game_would_love/</id>
+    <title>A terminal-based Russian Roulette game – would love to hear your feedback</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1y9ljal/a_terminalbased_russian_roulette_game_would_love/" />
+    <updated>2026-11-30T22:11:57Z</updated>
+    <summary type="html">A terminal-based Russian Roulette game – would love to hear your feedback
+
+Hey everyone!</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1y98cv7/why_does_this_makefile_always_run_ld/</id>
+    <title>Why does this Makefile always run ld?</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1y98cv7/why_does_this_makefile_always_run_ld/" />
+    <updated>2026-11-30T13:40:10Z</updated>
+    <summary type="html">Why does this Makefile always run ld?
+
+If I run make after a clean, it compiles and links. Then if I immediately run make a second time, it links again. Shouldn't nothing happen the second time?</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1y983bz/smenu_v160_is_finally_released/</id>
+    <title>smenu v1.6.0 is finally released</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1y983bz/smenu_v160_is_finally_released/" />
+    <updated>2026-11-30T13:27:35Z</updated>
+    <summary type="html">smenu v1.6.0 is finally released
+
+In short: It is a command-line tool that generates visual, interactive user interfaces in a terminal to facilitate user interaction via the keyboard or mouse.</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1y96ckw/why_this_subreddit_detoriated_so_much/</id>
+    <title>Why this subreddit detoriated so much?</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1y96ckw/why_this_subreddit_detoriated_so_much/" />
+    <updated>2026-11-30T11:58:10Z</updated>
+    <summary type="html">Why this subreddit detoriated so much?
+
+I've just published my weekend project which actually solved mess on my disk. I decided to polish it, give it a proper readme file and upload it. When I came here (after a long time) to share it with others my post was removed twice because I had to go thru rules and "agree" with them (which I had t…</summary>
   </entry>
 </feed>

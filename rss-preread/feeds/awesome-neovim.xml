@@ -2,8 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>awesome-neovim: New Plugins</title>
   <id>urn:rss-preread:awesome-neovim</id>
-  <updated>2026-12-30T17:13:04Z</updated>
+  <updated>2026-12-31T12:03:58Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/awesome-neovim.xml" />
+  <entry>
+    <id>https://github.com/rockerBOO/awesome-neovim/commit/630d29cd8552092f4ad5eff59a2651e4f55ae046#https://github.com/mudiadamz/git-monitor.nvim</id>
+    <title>mudiadamz/git-monitor.nvim</title>
+    <link href="https://github.com/mudiadamz/git-monitor.nvim" />
+    <updated>2026-12-31T12:03:58Z</updated>
+    <summary type="html">Floating panel to watch and sync a Git repository and the ones nested in it.</summary>
+  </entry>
   <entry>
     <id>https://github.com/rockerBOO/awesome-neovim/commit/10f2f3246ab957f0b483c47e75303b6adbbd5a4f#https://github.com/aekn/shout</id>
     <title>aekn/shout</title>
