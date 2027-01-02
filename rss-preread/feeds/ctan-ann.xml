@@ -2,8 +2,36 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>CTAN: New Packages</title>
   <id>urn:rss-preread:ctan-ann</id>
-  <updated>2026-12-31T06:58:13Z</updated>
+  <updated>2027-01-01T15:48:42Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/ctan-ann.xml" />
+  <entry>
+    <id>https://www.ctan.org/ctan-ann/id/6e43ae74947942b0@hogwart</id>
+    <title>lua-cldr-langtag</title>
+    <link href="https://ctan.org/pkg/lua-cldr-langtag" />
+    <updated>2027-01-01T15:48:42Z</updated>
+    <summary type="html">BCP 47 language tags (RFC 5646) in Lua</summary>
+  </entry>
+  <entry>
+    <id>https://www.ctan.org/ctan-ann/id/6e43ae6f26faf6dc@hogwart</id>
+    <title>lua-unichardb</title>
+    <link href="https://ctan.org/pkg/lua-unichardb" />
+    <updated>2027-01-01T15:48:01Z</updated>
+    <summary type="html">The Unicode Character Database (UAX #44) for Lua</summary>
+  </entry>
+  <entry>
+    <id>https://www.ctan.org/ctan-ann/id/azednzn-UuSwVuJx@prptp</id>
+    <title>CarnaticNotation</title>
+    <link href="https://ctan.org/pkg/carnaticnotation" />
+    <updated>2027-01-01T12:35:43Z</updated>
+    <summary type="html">Typeset Carnatic music solfa notation</summary>
+  </entry>
+  <entry>
+    <id>https://www.ctan.org/ctan-ann/id/b891bcb0-505f-e7c6-989a-1b7e467e022d@ctan.org</id>
+    <title>tikz-idef0</title>
+    <link href="https://ctan.org/pkg/tikz-idef0" />
+    <updated>2027-01-01T11:20:51Z</updated>
+    <summary type="html">IDEF0 function diagrams with TikZ that follow IEEE 1320.1</summary>
+  </entry>
   <entry>
     <id>https://www.ctan.org/ctan-ann/id/573a300b-f713-4a2e-f7e0-e2f64b080beb@ctan.org</id>
     <title>fluentemoji</title>

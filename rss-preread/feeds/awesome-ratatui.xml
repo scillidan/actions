@@ -2,8 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>awesome-ratatui: New Additions</title>
   <id>urn:rss-preread:awesome-ratatui</id>
-  <updated>2026-12-28T22:13:44Z</updated>
+  <updated>2027-01-01T20:33:15Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/awesome-ratatui.xml" />
+  <entry>
+    <id>https://github.com/ratatui/awesome-ratatui/commit/80ae2cc7ab6b6e2288cb7675287f0c1761a27eba</id>
+    <title>screenshots for the 9 newest entries</title>
+    <link href="https://github.com/ratatui/awesome-ratatui/commit/80ae2cc7ab6b6e2288cb7675287f0c1761a27eba" />
+    <updated>2027-01-01T20:33:15Z</updated>
+    <summary type="html">- The cards of the 9 entries added since #688 have no picture on awesome.ratatui.rs, because `data/screenshots/` has no copy for them yet: elma, fast-folder, fist, llmrace, lumiere, pure, social-terminal-clients, wadkeep and yams-probe.</summary>
+  </entry>
   <entry>
     <id>https://github.com/ratatui/awesome-ratatui/commit/5cb014c04138f46090f93807250df0665cc31dfb</id>
     <title>fast-folder</title>

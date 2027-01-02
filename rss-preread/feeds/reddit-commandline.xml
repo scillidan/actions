@@ -2,8 +2,17 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Reddit: r/commandline (New)</title>
   <id>urn:rss-preread:reddit-commandline</id>
-  <updated>2026-12-31T03:28:50Z</updated>
+  <updated>2026-12-31T16:08:53Z</updated>
   <link rel="self" href="https://raw.githubusercontent.com/scillidan/actions/main/rss-preread/feeds/reddit-commandline.xml" />
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1yy7jsk/crafted_a_cli_validator_for_vector_tiles_and_map/</id>
+    <title>Crafted a CLI validator for Vector tiles and Map styles and presented Internationally (with my own doubt)</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1yy7jsk/crafted_a_cli_validator_for_vector_tiles_and_map/" />
+    <updated>2026-12-31T16:08:53Z</updated>
+    <summary type="html">Crafted a CLI validator for Vector tiles and Map styles and presented Internationally (with my own doubt)
+
+I initially built a browser inspector for TileGuard, my open source QA tool for Mapbox Vector tiles and MapLibre styles. It worked well when I needed to understand why a particular polygon was broken, but I also wanted to validate hundreds of thousands of tiles and catch issues in CI Pipeline withou…</summary>
+  </entry>
   <entry>
     <id>https://www.reddit.com/r/commandline/comments/1yxtrmp/bleeding_frog_v011_an_82_mb_headless_site_crawler/</id>
     <title>Bleeding Frog v0.1.1: an 8.2 MB headless site crawler that writes WAL SQLite snapshots, diffs regressions in CI, and outputs SARIF</title>
@@ -405,5 +414,30 @@ In short: It is a command-line tool that generates visual, interactive user inte
     <summary type="html">Why this subreddit detoriated so much?
 
 I've just published my weekend project which actually solved mess on my disk. I decided to polish it, give it a proper readme file and upload it. When I came here (after a long time) to share it with others my post was removed twice because I had to go thru rules and "agree" with them (which I had t…</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1y95yui/gitlab_a_small_commandline_tool_that_sorts_images/</id>
+    <title>Gitlab - A small command-line tool that sorts images into folders by their pixel dimensions</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1y95yui/gitlab_a_small_commandline_tool_that_sorts_images/" />
+    <updated>2026-11-30T11:35:27Z</updated>
+    <summary type="html">Gitlab - A small command-line tool that sorts images into folders by their pixel dimensions
+
+I created a small CLI tool for sorting images into directories by its dimensions. Useful for tidy up wallpapers directory for example.</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1y84wzl/tui_tutorialguide_for_beginners/</id>
+    <title>TUI Tutorial/Guide for Beginners</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1y84wzl/tui_tutorialguide_for_beginners/" />
+    <updated>2026-11-29T03:52:49Z</updated>
+    <summary type="html">TUI Tutorial/Guide for Beginners
+
+I am trying to do projects on the side and a part of me misses reading through guides (not slop) and tutorials. I have never made TUIs but I am making a very simple puzzle type game for it. Specifically resources that can help me branch out easier make smth that fits to my requirements somewhat. Ple…</summary>
+  </entry>
+  <entry>
+    <id>https://www.reddit.com/r/commandline/comments/1y7weqe/i_missed_the_old_dos_twopanel_file_managers_so_i/</id>
+    <title>I missed the old DOS two-panel file managers, so I made one for the terminal: twinc (macOS, Linux, Windows</title>
+    <link href="https://www.reddit.com/r/commandline/comments/1y7weqe/i_missed_the_old_dos_twopanel_file_managers_so_i/" />
+    <updated>2026-11-28T20:58:39Z</updated>
+    <summary type="html">I missed the old DOS two-panel file managers, so I made one for the terminal: twinc (macOS, Linux, Windows</summary>
   </entry>
 </feed>
